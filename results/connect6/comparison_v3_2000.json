@@ -1,0 +1,374 @@
+{
+  "list_v2scan_2000": {
+    "dev_illegal": [
+      38,
+      300
+    ],
+    "dev_solved": [
+      106,
+      300
+    ],
+    "dev_scan_ok": [
+      132,
+      300
+    ],
+    "dev_tactical": [
+      84,
+      267
+    ],
+    "dev_block": [
+      23,
+      45
+    ],
+    "dev_block2": [
+      16,
+      45
+    ],
+    "dev_force": [
+      6,
+      45
+    ],
+    "dev_play": [
+      29,
+      75
+    ],
+    "dev_race": [
+      12,
+      45
+    ],
+    "dev_win": [
+      20,
+      45
+    ],
+    "early_v3_illegal": [
+      17,
+      200
+    ],
+    "early_v3_solved": [
+      105,
+      200
+    ],
+    "early_v3_scan_ok": [
+      123,
+      200
+    ],
+    "early_v3_tactical": [
+      57,
+      150
+    ],
+    "early_v3_diagonal": [
+      20,
+      100
+    ],
+    "early_v3_diagonal_illegal": [
+      13,
+      100
+    ],
+    "early_v3_diagonal_scan": [
+      36,
+      100
+    ],
+    "early_v3_opening": [
+      48,
+      50
+    ],
+    "early_v3_opening_illegal": [
+      1,
+      50
+    ],
+    "early_v3_opening_scan": [
+      44,
+      50
+    ],
+    "early_v3_straight": [
+      37,
+      50
+    ],
+    "early_v3_straight_illegal": [
+      3,
+      50
+    ],
+    "early_v3_straight_scan": [
+      43,
+      50
+    ],
+    "test_win": [
+      58,
+      100
+    ],
+    "test_block": [
+      65,
+      100
+    ],
+    "test_block2": [
+      37,
+      100
+    ],
+    "test_race": [
+      33,
+      100
+    ],
+    "test_force": [
+      10,
+      100
+    ],
+    "test_total": [
+      203,
+      500
+    ],
+    "test_illegal": [
+      35,
+      500
+    ],
+    "general": [
+      50,
+      50
+    ],
+    "random_assisted": [
+      40,
+      40
+    ],
+    "random_strict": [
+      30,
+      40
+    ],
+    "random_illegal": [
+      13,
+      229
+    ],
+    "random_block": [
+      0,
+      0
+    ],
+    "heuristic_assisted": [
+      0,
+      40
+    ],
+    "heuristic_strict": [
+      0,
+      40
+    ],
+    "heuristic_illegal": [
+      31,
+      164
+    ],
+    "heuristic_block": [
+      22,
+      75
+    ],
+    "search_assisted": [
+      0,
+      40
+    ],
+    "search_strict": [
+      0,
+      40
+    ],
+    "search_illegal": [
+      32,
+      149
+    ],
+    "search_block": [
+      19,
+      66
+    ],
+    "nonrandom_illegal": [
+      63,
+      313
+    ],
+    "nonrandom_blockable": [
+      41,
+      139
+    ],
+    "nonrandom_early_diagonal": [
+      10,
+      53
+    ]
+  },
+  "list_v3scan_2000": {
+    "dev_illegal": [
+      72,
+      300
+    ],
+    "dev_solved": [
+      60,
+      300
+    ],
+    "dev_scan_ok": [
+      88,
+      300
+    ],
+    "dev_tactical": [
+      50,
+      267
+    ],
+    "dev_block": [
+      24,
+      45
+    ],
+    "dev_block2": [
+      6,
+      45
+    ],
+    "dev_force": [
+      3,
+      45
+    ],
+    "dev_play": [
+      11,
+      75
+    ],
+    "dev_race": [
+      9,
+      45
+    ],
+    "dev_win": [
+      7,
+      45
+    ],
+    "early_v3_illegal": [
+      23,
+      200
+    ],
+    "early_v3_solved": [
+      156,
+      200
+    ],
+    "early_v3_scan_ok": [
+      157,
+      200
+    ],
+    "early_v3_tactical": [
+      118,
+      150
+    ],
+    "early_v3_diagonal": [
+      81,
+      100
+    ],
+    "early_v3_diagonal_illegal": [
+      6,
+      100
+    ],
+    "early_v3_diagonal_scan": [
+      83,
+      100
+    ],
+    "early_v3_opening": [
+      38,
+      50
+    ],
+    "early_v3_opening_illegal": [
+      11,
+      50
+    ],
+    "early_v3_opening_scan": [
+      34,
+      50
+    ],
+    "early_v3_straight": [
+      37,
+      50
+    ],
+    "early_v3_straight_illegal": [
+      6,
+      50
+    ],
+    "early_v3_straight_scan": [
+      40,
+      50
+    ],
+    "test_win": [
+      26,
+      100
+    ],
+    "test_block": [
+      43,
+      100
+    ],
+    "test_block2": [
+      36,
+      100
+    ],
+    "test_race": [
+      21,
+      100
+    ],
+    "test_force": [
+      4,
+      100
+    ],
+    "test_total": [
+      130,
+      500
+    ],
+    "test_illegal": [
+      44,
+      500
+    ],
+    "general": [
+      49,
+      50
+    ],
+    "random_assisted": [
+      40,
+      40
+    ],
+    "random_strict": [
+      14,
+      40
+    ],
+    "random_illegal": [
+      36,
+      144
+    ],
+    "random_block": [
+      0,
+      0
+    ],
+    "heuristic_assisted": [
+      1,
+      40
+    ],
+    "heuristic_strict": [
+      0,
+      40
+    ],
+    "heuristic_illegal": [
+      89,
+      238
+    ],
+    "heuristic_block": [
+      51,
+      120
+    ],
+    "search_assisted": [
+      0,
+      40
+    ],
+    "search_strict": [
+      0,
+      40
+    ],
+    "search_illegal": [
+      93,
+      219
+    ],
+    "search_block": [
+      46,
+      113
+    ],
+    "nonrandom_illegal": [
+      182,
+      457
+    ],
+    "nonrandom_blockable": [
+      97,
+      230
+    ],
+    "nonrandom_early_diagonal": [
+      27,
+      38
+    ]
+  }
+}

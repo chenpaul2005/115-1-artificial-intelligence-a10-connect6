@@ -1,0 +1,17 @@
+{
+  "source_sha256": "5fbc76bd7c0e5dafe7bffba12ed2719e52e85290495927ace8ad1ae6f2068009",
+  "trained_sha256": "b2405d883af5eb4a00352c1c0a1b52c6e96586d7ebf3bf9a13e1372e4380b461",
+  "tensors": 248,
+  "changed": 248,
+  "reports": 200,
+  "last": {
+    "iteration": 2000,
+    "train_loss": 0.0784,
+    "learning_rate": 3e-05,
+    "iterations_per_second": 0.0995,
+    "tokens_per_second": 7.923,
+    "trained_tokens": 177470,
+    "peak_memory": 58.5355,
+    "elapsed_s": 21094
+  }
+}

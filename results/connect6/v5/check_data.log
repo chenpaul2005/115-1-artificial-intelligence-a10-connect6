@@ -1,0 +1,3 @@
+train: 2000 筆（block 475、force 237、quiet 842、win 446）
+valid: 60 筆（block 26、force 10、quiet 5、win 19）
+通過：每一筆的著手都合法，而且符合當時的局面

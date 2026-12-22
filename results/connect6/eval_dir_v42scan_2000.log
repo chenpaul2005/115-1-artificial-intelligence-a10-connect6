@@ -1,0 +1,68 @@
+results/connect6/dir_v42scan_2000_all.jsonl：從已完成的 0 筆繼續
+06:46:48 dir_v42scan_2000_all 20/200
+06:48:59 dir_v42scan_2000_all 40/200
+06:51:16 dir_v42scan_2000_all 60/200
+06:53:24 dir_v42scan_2000_all 80/200
+06:55:35 dir_v42scan_2000_all 100/200
+06:57:44 dir_v42scan_2000_all 120/200
+06:59:54 dir_v42scan_2000_all 140/200
+07:02:02 dir_v42scan_2000_all 160/200
+07:04:07 dir_v42scan_2000_all 180/200
+07:06:15 dir_v42scan_2000_all 200/200
+results/connect6/dir_v42scan_2000_v2.jsonl：從已完成的 0 筆繼續
+07:09:00 dir_v42scan_2000_v2 20/300
+07:11:44 dir_v42scan_2000_v2 40/300
+07:14:31 dir_v42scan_2000_v2 60/300
+07:17:13 dir_v42scan_2000_v2 80/300
+07:19:59 dir_v42scan_2000_v2 100/300
+07:22:35 dir_v42scan_2000_v2 120/300
+07:25:08 dir_v42scan_2000_v2 140/300
+07:27:39 dir_v42scan_2000_v2 160/300
+07:30:15 dir_v42scan_2000_v2 180/300
+07:32:46 dir_v42scan_2000_v2 200/300
+07:35:07 dir_v42scan_2000_v2 220/300
+07:37:28 dir_v42scan_2000_v2 240/300
+07:39:51 dir_v42scan_2000_v2 260/300
+07:42:11 dir_v42scan_2000_v2 280/300
+07:44:33 dir_v42scan_2000_v2 300/300
+results/connect6/games_dir_v42scan_2000.jsonl：從已完成的 0 筆繼續
+08:09:33 games_dir_v42scan_2000 20/120
+08:32:02 games_dir_v42scan_2000 40/120
+08:54:16 games_dir_v42scan_2000 60/120
+09:18:35 games_dir_v42scan_2000 80/120
+09:40:56 games_dir_v42scan_2000 100/120
+10:04:19 games_dir_v42scan_2000 120/120
+對 random（40 盤）：寬鬆 40 勝 0 負 0 未分勝負；嚴格 31 勝 9 負 0 未分勝負（9 盤有違規）；模型 308 手、違規 12 手；該贏 32/131、該擋 0/2；每手 6.1 秒
+對 heuristic（40 盤）：寬鬆 1 勝 39 負 0 未分勝負；嚴格 0 勝 40 負 0 未分勝負（35 盤有違規）；模型 504 手、違規 164 手；該贏 0/16、該擋 155/282；每手 7.8 秒
+對 search（40 盤）：寬鬆 0 勝 40 負 0 未分勝負；嚴格 0 勝 40 負 0 未分勝負（29 盤有違規）；模型 352 手、違規 94 手；該贏 0/0、該擋 123/207；每手 7.3 秒
+results/general/dir_v42scan_2000.jsonl：從已完成的 0 筆繼續
+10:05:06 dir_v42scan_2000 20/50
+10:05:48 dir_v42scan_2000 40/50
+10:06:11 dir_v42scan_2000 50/50
+results/connect6/dev_dir_v42scan_2000.jsonl：從已完成的 0 筆繼續
+10:09:16 dev_dir_v42scan_2000 20/300
+10:13:42 dev_dir_v42scan_2000 40/300
+10:18:09 dev_dir_v42scan_2000 60/300
+10:22:52 dev_dir_v42scan_2000 80/300
+10:27:09 dev_dir_v42scan_2000 100/300
+10:31:31 dev_dir_v42scan_2000 120/300
+10:36:15 dev_dir_v42scan_2000 140/300
+10:40:58 dev_dir_v42scan_2000 160/300
+results/connect6/dir_v42scan_2000_all.jsonl：從已完成的 200 筆繼續
+results/connect6/dir_v42scan_2000_v2.jsonl：從已完成的 300 筆繼續
+results/connect6/games_dir_v42scan_2000.jsonl：從已完成的 120 筆繼續
+對 random（40 盤）：寬鬆 40 勝 0 負 0 未分勝負；嚴格 31 勝 9 負 0 未分勝負（9 盤有違規）；模型 308 手、違規 12 手；該贏 32/131、該擋 0/2；每手 6.1 秒
+對 heuristic（40 盤）：寬鬆 1 勝 39 負 0 未分勝負；嚴格 0 勝 40 負 0 未分勝負（35 盤有違規）；模型 504 手、違規 164 手；該贏 0/16、該擋 155/282；每手 7.8 秒
+對 search（40 盤）：寬鬆 0 勝 40 負 0 未分勝負；嚴格 0 勝 40 負 0 未分勝負（29 盤有違規）；模型 352 手、違規 94 手；該贏 0/0、該擋 123/207；每手 7.3 秒
+results/general/dir_v42scan_2000.jsonl：從已完成的 50 筆繼續
+results/connect6/dev_dir_v42scan_2000.jsonl：從已完成的 170 筆繼續
+10:45:16 dev_dir_v42scan_2000 180/300
+10:47:50 dev_dir_v42scan_2000 200/300
+10:50:29 dev_dir_v42scan_2000 220/300
+10:53:14 dev_dir_v42scan_2000 240/300
+10:55:38 dev_dir_v42scan_2000 260/300
+10:58:10 dev_dir_v42scan_2000 280/300
+11:00:46 dev_dir_v42scan_2000 300/300
+results/connect6/early_v3_dir_v42scan_2000.jsonl：從已完成的 171 筆繼續
+11:01:31 early_v3_dir_v42scan_2000 180/200
+11:03:08 early_v3_dir_v42scan_2000 200/200

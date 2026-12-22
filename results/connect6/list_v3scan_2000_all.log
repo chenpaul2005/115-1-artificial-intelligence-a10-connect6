@@ -1,0 +1,203 @@
+settings: {"model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/list_v3scan_2000", "fmt": "list", "test": "data/connect6/test_v1.jsonl", "subset": "all", "max_tokens": 300, "out": "results/connect6/list_v3scan_2000_all.jsonl"}
+t001 win ['Q10', 'Q11']  SOLVED 5.5 s
+t002 win ['I8', 'I9']  SOLVED 5.2 s
+t003 win ['E14', 'F14']  SOLVED 5.5 s
+t004 win ['J13', 'M13']  SOLVED 5.8 s
+t005 win ['K11', 'K12']  - 6.6 s
+t006 win ['F14', 'G14']  - 6.0 s
+t007 win ['P4', 'P6']  SOLVED 5.2 s
+t008 win ['K15', 'Q7']  - 7.2 s
+t009 win ['G1', 'J5']  - 7.7 s
+t010 win ['L5', 'P10'] L5 已有棋子 - 6.4 s
+t011 win ['F11', 'F12']  SOLVED 6.0 s
+t012 win ['Q4', 'Q7']  - 5.4 s
+t013 win ['K6', 'K7']  - 6.6 s
+t014 win ['M7', 'M9']  SOLVED 5.7 s
+t015 win ['B10', 'D10']  - 5.9 s
+t016 win ['P6', 'L5']  - 6.1 s
+t017 win ['K14', 'M15']  - 8.1 s
+t018 win ['L5', 'N5']  - 6.9 s
+t019 win ['M17', 'J16']  - 6.7 s
+t020 win ['K11', 'K12']  SOLVED 6.1 s
+t021 block ['G5', 'N13'] G5 已有棋子 - 6.0 s
+t022 block ['J7', 'J6'] J7 已有棋子 - 6.9 s
+t023 block ['R10', 'J15']  - 7.6 s
+t024 block ['F4', 'L9']  - 5.7 s
+t025 block ['I10', 'I15']  SOLVED 7.8 s
+t026 block ['I4', 'F8']  - 7.2 s
+t027 block ['J6', 'N12']  - 7.5 s
+t028 block ['N8', 'N9']  - 7.2 s
+t029 block ['D6', 'J6']  SOLVED 5.7 s
+t030 block ['G9', 'M12']  - 5.9 s
+t031 block ['F11', 'L15']  - 7.7 s
+t032 block ['I10', 'N15']  SOLVED 6.2 s
+t033 block ['G9', 'K13']  - 8.2 s
+t034 block ['P8', 'L9']  - 7.0 s
+t035 block ['C8', 'H13']  SOLVED 5.9 s
+t036 block ['I16', 'N16']  SOLVED 6.4 s
+t037 block ['F10', 'K10']  SOLVED 6.1 s
+t038 block ['F8', 'D11'] F8 已有棋子 - 7.3 s
+t039 block ['J17', 'K11']  - 8.7 s
+t040 block ['I4', 'N4']  SOLVED 5.6 s
+t041 win ['F9', 'H11']  - 7.7 s
+t042 win ['K16', 'P12']  - 8.2 s
+t043 win ['G8', 'G12']  SOLVED 5.9 s
+t044 win ['E15', 'I15']  SOLVED 6.3 s
+t045 win ['M5', 'M14']  - 8.1 s
+t046 win ['O17', 'Q18']  - 9.2 s
+t047 win ['F12', 'N10']  - 8.4 s
+t048 win ['M13', 'L12']  - 7.0 s
+t049 win ['L16', 'N16'] L16 已有棋子 - 7.0 s
+t050 win ['F13', 'K15']  - 8.3 s
+t051 win ['R8', 'J11']  - 7.9 s
+t052 win ['K8', 'K14']  - 8.1 s
+t053 win ['J7', 'L9']  SOLVED 6.1 s
+t054 win ['Q12', 'Q14']  SOLVED 6.5 s
+t055 win ['N13', 'L13']  - 7.0 s
+t056 win ['D13', 'F12']  - 8.2 s
+t057 win ['H4', 'I5']  - 6.0 s
+t058 win ['L13', 'J13']  - 7.1 s
+t059 win ['E14', 'F14']  SOLVED 6.4 s
+t060 win ['N12', 'F15']  - 8.6 s
+t061 win ['J9', 'H11']  - 6.7 s
+t062 win ['F7', 'F8']  - 6.1 s
+t063 win ['P6', 'O15']  - 6.6 s
+t064 win ['I5', 'N13']  - 8.8 s
+t065 win ['K2', 'K3']  SOLVED 5.6 s
+t066 win ['M7', 'J16']  - 8.0 s
+t067 win ['L10', 'M10']  - 6.9 s
+t068 win ['I5', 'H5'] H5 已有棋子 - 5.6 s
+t069 win ['H1', 'I2']  - 7.8 s
+t070 win ['G10', 'G19']  - 8.6 s
+t071 win ['G10', 'F10']  - 6.6 s
+t072 win ['K5', 'K8']  - 6.0 s
+t073 win ['J7', 'J10']  SOLVED 6.0 s
+t074 win ['J1', 'P7']  - 6.2 s
+t075 win ['N12', 'L16']  - 8.4 s
+t076 win ['I15', 'K13'] I15 已有棋子 - 8.3 s
+t077 win ['C4', 'G7']  - 5.7 s
+t078 win ['I3', 'N8']  - 6.0 s
+t079 win ['M7', 'N8']  - 6.0 s
+t080 win ['J12', 'J11']  - 7.2 s
+t081 win ['K15', 'M15']  - 8.4 s
+t082 win ['F7', 'G8']  SOLVED 6.0 s
+t083 win ['I11', 'G9']  - 8.0 s
+t084 win ['M10', 'H10']  - 7.5 s
+t085 win ['I11', 'I12'] I11 已有棋子 - 7.3 s
+t086 win ['E3', 'N14'] E3 已有棋子 - 6.4 s
+t087 win ['Q10', 'Q11']  SOLVED 6.4 s
+t088 win ['N11', 'N13']  SOLVED 6.6 s
+t089 win ['F4', 'F6']  SOLVED 5.8 s
+t090 win ['K5', 'O15']  - 6.0 s
+t091 win ['C8', 'J12']  - 6.4 s
+t092 win ['I11', 'G11']  - 7.0 s
+t093 win ['G5', 'J6']  - 6.3 s
+t094 win ['F2', 'I11']  - 7.8 s
+t095 win ['E8', 'N4']  - 7.3 s
+t096 win ['L7', 'L11']  - 5.8 s
+t097 win ['I10', 'F10']  - 8.0 s
+t098 win ['M10', 'M12']  - 6.3 s
+t099 win ['M8', 'M11']  SOLVED 6.0 s
+t100 win ['N16', 'L19']  - 8.4 s
+t101 win ['E1', 'E2']  SOLVED 5.7 s
+t102 win ['J4', 'J5']  SOLVED 5.5 s
+t103 win ['E4', 'E7']  SOLVED 5.6 s
+t104 win ['O7', 'H14']  - 6.4 s
+t105 win ['G8', 'I13'] G8 已有棋子 - 7.7 s
+t106 win ['J6', 'N11'] J6 已有棋子 - 7.7 s
+t107 win ['E10', 'E11']  SOLVED 6.3 s
+t108 win ['G3', 'P12']  - 6.2 s
+t109 win ['J2', 'L4']  - 5.8 s
+t110 win ['G6', 'G7']  SOLVED 5.9 s
+t111 win ['L7', 'L11'] L7 已有棋子 - 6.0 s
+t112 win ['I8', 'N13']  SOLVED 6.2 s
+t113 win ['J8', 'L8']  - 5.7 s
+t114 win ['G8', 'I10']  - 8.0 s
+t115 win ['H7', 'F7'] H7 已有棋子 - 6.6 s
+t116 win ['G8', 'D14']  - 7.6 s
+t117 win ['P12', 'O13']  - 7.0 s
+t118 win ['H8', 'H9']  - 6.5 s
+t119 win ['J5', 'N9']  - 7.8 s
+t120 win ['F12', 'G13']  - 7.9 s
+t121 block ['N5', 'H13']  - 6.0 s
+t122 block ['I8', 'N8']  SOLVED 5.6 s
+t123 block ['O13', 'O11'] O11 已有棋子 - 8.1 s
+t124 block ['N9', 'L13']  - 7.7 s
+t125 block ['J4', 'E9'] E9 已有棋子 - 5.7 s
+t126 block ['L15', 'L14']  - 8.2 s
+t127 block ['H8', 'M16']  - 7.4 s
+t128 block ['F11', 'M13']  - 8.3 s
+t129 block ['O3', 'M10']  - 7.7 s
+t130 block ['J9', 'J15']  SOLVED 6.0 s
+t131 block ['F11', 'L13']  - 8.0 s
+t132 block ['O12', 'J17']  SOLVED 8.1 s
+t133 block ['K17', 'Q17']  SOLVED 6.6 s
+t134 block ['J6', 'P6']  SOLVED 5.6 s
+t135 block ['H12', 'J15']  - 8.0 s
+t136 block ['N15', 'H17']  - 8.1 s
+t137 block ['J6', 'J11'] J6 已有棋子 - 7.1 s
+t138 block ['J3', 'P9']  SOLVED 5.8 s
+t139 block ['J9', 'P9']  SOLVED 5.6 s
+t140 block ['I11', 'L12']  - 8.3 s
+t141 block ['L9', 'H8']  - 7.5 s
+t142 block ['G8', 'M8']  SOLVED 5.6 s
+t143 block ['J6', 'P9']  - 5.7 s
+t144 block ['F3', 'L3']  SOLVED 5.6 s
+t145 block ['G8', 'M11']  - 7.9 s
+t146 block ['M9', 'H10']  - 7.4 s
+t147 block ['M17', 'N16']  - 9.5 s
+t148 block ['I12', 'D17']  SOLVED 6.3 s
+t149 block ['J7', 'P15']  - 7.8 s
+t150 block ['J6', 'P6']  SOLVED 5.6 s
+t151 block ['E13', 'H9']  - 7.7 s
+t152 block ['K15', 'N15']  - 8.4 s
+t153 block ['G4', 'M10']  SOLVED 5.8 s
+t154 block ['B3', 'J13']  - 6.4 s
+t155 block ['I14', 'P11']  - 8.1 s
+t156 block ['K16', 'K17']  - 8.1 s
+t157 block ['I5', 'L13']  - 7.3 s
+t158 block ['H13', 'I13']  - 8.1 s
+t159 block ['R6', 'L12']  SOLVED 5.9 s
+t160 block ['M2', 'G9'] M2 已有棋子 - 5.7 s
+t161 block ['I6', 'D11']  SOLVED 5.9 s
+t162 block ['J14', 'O14']  SOLVED 6.2 s
+t163 block ['F8', 'K8']  SOLVED 5.6 s
+t164 block ['J9', 'O14']  SOLVED 6.2 s
+t165 block ['H11', 'L15']  - 8.5 s
+t166 block ['B13', 'G8']  - 6.0 s
+t167 block ['I12', 'D17']  SOLVED 6.4 s
+t168 block ['J3', 'K4']  - 5.9 s
+t169 block ['L10', 'Q10']  SOLVED 6.3 s
+t170 block ['F4', 'L4']  SOLVED 5.6 s
+t171 block ['C7', 'M12']  - 7.5 s
+t172 block ['F11', 'L11']  SOLVED 6.2 s
+t173 block ['M2', 'H7']  SOLVED 5.7 s
+t174 block ['F6', 'L6']  SOLVED 5.7 s
+t175 block ['N7', 'H13']  SOLVED 6.0 s
+t176 block ['J6', 'O11']  SOLVED 6.0 s
+t177 block ['G8', 'N8']  - 6.1 s
+t178 block ['J3', 'P3'] J3 已有棋子 - 5.6 s
+t179 block ['L7', 'G7']  SOLVED 7.6 s
+t180 block ['C3', 'H3']  SOLVED 5.6 s
+t181 block ['J11', 'L12']  - 8.2 s
+t182 block ['C3', 'H3']  SOLVED 5.6 s
+t183 block ['F10', 'K14']  - 8.2 s
+t184 block ['N10', 'K11']  - 7.9 s
+t185 block ['N14', 'M9']  - 7.9 s
+t186 block ['L17', 'K9']  - 7.7 s
+t187 block ['I11', 'P15'] P15 已有棋子 - 7.4 s
+t188 block ['L12', 'M15']  - 9.1 s
+t189 block ['D3', 'J3']  SOLVED 5.6 s
+t190 block ['J14', 'P14']  SOLVED 6.2 s
+t191 block ['C2', 'C7']  SOLVED 5.7 s
+t192 block ['I11', 'L10']  - 7.5 s
+t193 block ['F3', 'K8']  SOLVED 5.6 s
+t194 block ['N4', 'N5']  - 5.8 s
+t195 block ['F5', 'L11']  SOLVED 5.9 s
+t196 block ['J6', 'P6']  SOLVED 5.7 s
+t197 block ['F9', 'L9']  SOLVED 5.6 s
+t198 block ['D17', 'J17']  SOLVED 6.3 s
+t199 block ['P4', 'J9']  - 5.7 s
+t200 block ['P5', 'P4']  - 7.2 s
+win 26/100  block 43/100  illegal 19/200  solved 69/200
+total 1357 s, peak memory 15.5 GB

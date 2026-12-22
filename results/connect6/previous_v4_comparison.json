@@ -1,0 +1,62 @@
+{
+  "v4": {
+    "random": {
+      "games": 40,
+      "turns": 199,
+      "illegal": 18,
+      "reused_previous": 4,
+      "win": 22
+    },
+    "heuristic": {
+      "games": 40,
+      "turns": 132,
+      "lose": 3,
+      "illegal": 37,
+      "reused_previous": 30
+    },
+    "search": {
+      "games": 40,
+      "turns": 133,
+      "illegal": 37,
+      "reused_previous": 29,
+      "lose": 3
+    },
+    "nonrandom": {
+      "games": 80,
+      "turns": 265,
+      "lose": 6,
+      "illegal": 74,
+      "reused_previous": 59
+    }
+  },
+  "v4_previous": {
+    "random": {
+      "games": 40,
+      "turns": 156,
+      "win": 20,
+      "illegal": 20,
+      "reused_previous": 2
+    },
+    "heuristic": {
+      "games": 40,
+      "turns": 147,
+      "illegal": 35,
+      "reused_previous": 27,
+      "lose": 5
+    },
+    "search": {
+      "games": 40,
+      "turns": 128,
+      "illegal": 36,
+      "reused_previous": 29,
+      "lose": 4
+    },
+    "nonrandom": {
+      "games": 80,
+      "turns": 275,
+      "illegal": 71,
+      "reused_previous": 56,
+      "lose": 9
+    }
+  }
+}

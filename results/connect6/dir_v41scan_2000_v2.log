@@ -1,0 +1,1 @@
+settings: {"test": "data/connect6/test_v2.jsonl", "fmt": "occupancy", "subset": "all", "model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/dir_v41scan_2000", "max_tokens": 300, "out": "results/connect6/dir_v41scan_2000_v2.jsonl"}

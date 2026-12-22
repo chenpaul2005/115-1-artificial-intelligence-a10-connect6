@@ -1,0 +1,10 @@
+12-14 23:45:25 attempt 1 starts, free 67 GB, checkpoint: none
+12-15 03:39:41 attempt 1 ended with code 0: total 14054s, peak memory 47.3 GB
+12-15 03:39:41 TRAINING DONE
+12-15 04:13:24 results/connect6/dev_list_v31scan_2000.jsonl try 1: tactical 93/267  all 111/300  illegal 37/300  scan correct 127/300 total 1959 s, peak memory 16.1 GB 
+12-15 04:35:33 results/connect6/list_v31scan_2000_all.jsonl try 1: win 64/100  block 63/100  illegal 6/200  solved 127/200 total 1267 s, peak memory 15.6 GB 
+12-15 05:11:18 results/connect6/list_v31scan_2000_v2.jsonl try 1: block2 36/100  race 42/100  force 9/100  illegal 25/300  solved 87/300 total 2083 s, peak memory 15.6 GB 
+12-15 05:14:19 results/general/list_v31scan_2000.jsonl try 1: 常識 10/10  數學 10/10  邏輯推理 10/10  語文 10/10  程式與 AI 9/10  total 49/50 total 119 s, peak memory 14.8 GB 
+12-15 05:34:16 results/connect6/early_v3_list_v31scan_2000.jsonl try 1: tactical 122/150  all 169/200  illegal 14/200  scan correct 167/200 total 1135 s, peak memory 15.3 GB 
+12-15 06:44:36 results/connect6/games_list_v31scan_2000.jsonl try 1: 對 heuristic（40 盤）：寬鬆 1 勝 39 負 0 未分勝負；嚴格 0 勝 40 負 0 未分勝負（26 盤有違規）；模型 253 手、違規 65 手；該贏 0/7、該擋 55/118；每手 5.8 秒 對 search（40 盤）：寬鬆 1 勝 39 負 0 未分勝負；嚴格 0 勝 40 負 0 未分勝負（27 盤有違規）；模型 259 手、違規 63 手；該贏 0/1、該擋 77/141；每手 5.9 秒 
+12-15 06:44:36 ALL DONE

@@ -1,0 +1,16 @@
+Trainable parameters: 0.108% (29.182M/26895.994M)
+tokens per example: 341
+VAL {"iteration": 0, "val_loss": 2.074, "val_time": 67.4238}
+{"iteration": 20, "train_loss": 0.5311, "learning_rate": 0.0001, "iterations_per_second": 0.1814, "tokens_per_second": 9.6935, "trained_tokens": 1069, "peak_memory": 22.721, "elapsed_s": 178}
+{"iteration": 40, "train_loss": 0.1516, "learning_rate": 0.0001, "iterations_per_second": 0.1901, "tokens_per_second": 9.9052, "trained_tokens": 2111, "peak_memory": 22.721, "elapsed_s": 283}
+{"iteration": 60, "train_loss": 0.1927, "learning_rate": 0.0001, "iterations_per_second": 0.179, "tokens_per_second": 9.2089, "trained_tokens": 3140, "peak_memory": 22.7212, "elapsed_s": 395}
+{"iteration": 80, "train_loss": 0.126, "learning_rate": 0.0001, "iterations_per_second": 0.1784, "tokens_per_second": 9.2035, "trained_tokens": 4172, "peak_memory": 22.7212, "elapsed_s": 507}
+VAL {"iteration": 99, "val_loss": 0.1083, "val_time": 73.5872}
+{"iteration": 100, "train_loss": 0.1207, "learning_rate": 0.0001, "iterations_per_second": 0.179, "tokens_per_second": 9.2702, "trained_tokens": 5208, "peak_memory": 22.7212, "elapsed_s": 692}
+{"iteration": 120, "train_loss": 0.1053, "learning_rate": 0.0001, "iterations_per_second": 0.1763, "tokens_per_second": 9.2458, "trained_tokens": 6257, "peak_memory": 22.7212, "elapsed_s": 806}
+{"iteration": 140, "train_loss": 0.1571, "learning_rate": 0.0001, "iterations_per_second": 0.1825, "tokens_per_second": 9.3785, "trained_tokens": 7285, "peak_memory": 22.7214, "elapsed_s": 915}
+{"iteration": 160, "train_loss": 0.0816, "learning_rate": 0.0001, "iterations_per_second": 0.1847, "tokens_per_second": 9.3815, "trained_tokens": 8301, "peak_memory": 22.7214, "elapsed_s": 1024}
+{"iteration": 180, "train_loss": 0.0964, "learning_rate": 0.0001, "iterations_per_second": 0.1846, "tokens_per_second": 9.6553, "trained_tokens": 9347, "peak_memory": 22.7214, "elapsed_s": 1132}
+VAL {"iteration": 199, "val_loss": 0.0629, "val_time": 72.4219}
+{"iteration": 200, "train_loss": 0.0869, "learning_rate": 0.0001, "iterations_per_second": 0.184, "tokens_per_second": 9.5146, "trained_tokens": 10381, "peak_memory": 22.7214, "elapsed_s": 1313}
+total 1314s, peak memory 22.7 GB

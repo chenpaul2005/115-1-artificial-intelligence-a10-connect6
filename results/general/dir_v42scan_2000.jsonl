@@ -1,0 +1,50 @@
+{"id": "g01", "output": "臺灣最高的山是玉山，其海拔高度為3,952公尺，是臺灣的屋脊，也是中國東部地區的最高峰。\n答案：玉山", "seconds": 2.2, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g02", "output": "水的化學式是 H₂O，代表每個水分子由兩個氫原子和一個氧原子組成。\n答案：H₂O", "seconds": 1.8, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g03", "output": "太陽系中最大的行星是木星。它不僅是體積最大的行星，也是質量最大的，其體積約是地球的一千三百倍。\n答案：木星", "seconds": 2.1, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g04", "output": "植物在進行光合作用時，主要吸收二氧化碳（CO₂），並釋放氧氣。\n答案：二氧化碳", "seconds": 1.5, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g05", "output": "日本的首都是東京。\n答案：東京", "seconds": 0.9, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g06", "output": "標準的西洋棋棋盤由 8 行和 8 列組成，因此總共有 64 個格子。\n答案：64", "seconds": 2.0, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g07", "output": "人體血液中負責運送氧氣的是紅血球（也稱為紅血細胞）。它含有血紅蛋白，能與氧氣結合並將其運送到全身各處。\n\n答案：紅血球", "seconds": 2.4, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g08", "output": "地球繞太陽公轉一圈大約需要 365.25 天，通常我們說是一年有 365 天，每四年加一天（閏年）來補足多出的時間。\n答案：365.25 天", "seconds": 3.1, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g09", "output": "不能。聲音的傳播需要介質（如空氣、水或固體），而真空中沒有物質粒子來傳遞振動，因此聲音無法在真空中傳播。\n答案：不能", "seconds": 2.4, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g10", "output": "將攝氏溫度轉換為華氏溫度的公式是：華氏度 = (攝氏度 × 9/5) + 32。\n\n代入 0 度：(0 × 9/5) + 32 = 32。\n\n答案：32 度", "seconds": 3.4, "category": "常識", "correct": true, "has_answer_line": true}
+{"id": "g11", "output": "17 乘以 23 的計算過程如下：17 × 23 = 391。\n答案：391", "seconds": 1.9, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g12", "output": "144 的平方根是 12，因為 12 乘以 12 等於 144。\n\n答案：12", "seconds": 2.0, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g13", "output": "2 的 10 次方是 1024。\n答案：1024", "seconds": 1.6, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g14", "output": "計算 200 的 15%，就是將 200 乘以 0.15。\n\n200 × 0.15 = 30\n\n答案：30", "seconds": 2.5, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g15", "output": "在平面幾何中，三角形的三個內角和固定為 180 度。\n答案：180度", "seconds": 1.7, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g16", "output": "從 1 加到 100 的總和可以用等差數列求和公式計算：$n(n+1)/2$，其中 $n=100$。代入公式得 $100 \\times 101 / 2 = 5050$。\n\n答案：5050", "seconds": 3.8, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g17", "output": "長方形的面積計算公式是長乘以寬。將給定的數值代入：8 公分 × 5 公分 = 40 平方公分。\n\n答案：40", "seconds": 2.6, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g18", "output": "將分數 3/4 換算成小數，就是用分子 3 除以分母 4。\n\n計算過程：3 ÷ 4 = 0.75\n\n答案：0.75", "seconds": 2.7, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g19", "output": "小於 20 的質數有：2、3、5、7、11、13、17、19。其中最大的是 19。\n\n答案：19", "seconds": 2.5, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g20", "output": "解方程式的步驟如下：\n1. 將等式兩邊同時減去 6：2x = 20 - 6\n2. 計算得到：2x = 14\n3. 將等式兩邊同時除以 2：x = 14 / 2\n4. 得出結果：x = 7\n\n答案：7", "seconds": 4.2, "category": "數學", "correct": true, "has_answer_line": true}
+{"id": "g21", "output": "根據題目描述，小明比小華高，小華比小美高，因此身高順序為：小明 > 小華 > 小美。所以最矮的是小美。\n\n答案：小美", "seconds": 2.8, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g22", "output": "10 天後是星期六。\n答案：星期六", "seconds": 1.0, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g23", "output": "這個數列的規律是每個數都是前一個數的兩倍（即公比為 2 的等比數列）。因此，16 的兩倍是 32。\n\n答案：32", "seconds": 2.6, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g24", "output": "根據邏輯推理，既然所有的貓都是動物，而咪咪是一隻貓，那麼咪咪必然屬於動物。\n答案：動物", "seconds": 1.9, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g25", "output": "一打是 12 顆，三打半就是 3.5 打。計算方式為 12 乘以 3.5，等於 42 顆。\n答案：42", "seconds": 2.6, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g26", "output": "設 x 年後爸爸的年齡是兒子的 3 倍。\n目前爸爸 40 歲，兒子 10 歲。\nx 年後，爸爸的年齡為 40 + x，兒子的年齡為 10 + x。\n根據题意：40 + x = 3(10 + x)\n40 + x = 30 + 3x\n10 = 2x\nx = 5\n所以 5 年後，爸爸 45 歲，兒子 15 歲，45 是 15 的 3 倍。\n\n答案：5 年", "seconds": 7.0, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g27", "output": "袋子裡總共有 3 顆紅球和 2 顆藍球，所以球的總數是 3 + 2 = 5 顆。\n拿到紅球的機率就是紅球數量除以總球數，即 3/5。\n\n答案：3/5", "seconds": 3.5, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g28", "output": "已知乙比甲快，所以乙不是最後一名。甲也不是最後一名。在三人中，排除甲和乙，剩下的丙就是最後一名。\n答案：丙", "seconds": 2.3, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g29", "output": "剪 3 刀會把繩子分成 4 段。\n答案：4 段", "seconds": 1.4, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g30", "output": "根據邏輯推理，如果所有 A 都是 B，且所有 B 都是 C，那麼所有 A 必然也是 C。\n答案：C", "seconds": 2.0, "category": "邏輯推理", "correct": true, "has_answer_line": true}
+{"id": "g31", "output": "成語「畫蛇添足」比喻做了多餘的事，反而把事情弄糟，或指多此一舉、畫蛇添足。\n答案：多此一舉，反而弄巧成拙", "seconds": 2.4, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g32", "output": "「上升」的反義詞是「下降」。\n答案：下降", "seconds": 1.2, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g33", "output": "英文單字 apple 的中文意思是蘋果。\n答案：蘋果", "seconds": 1.2, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g34", "output": "「謝謝你」的英文是 Thank you。\n答案：Thank you", "seconds": 1.1, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g35", "output": "成語「一石二鳥」比喻做一件事達到兩個目的。\n答案：鳥", "seconds": 1.3, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g36", "output": "這句話的主詞是「他」。\n答案：他", "seconds": 1.0, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g37", "output": "「快樂」的同義詞有很多，例如：喜悅、歡欣、愉悅。\n答案：喜悅", "seconds": 1.5, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g38", "output": "將英文句子 \"I like cats.\" 翻譯成中文是：我喜歡貓。\n\n答案：我喜歡貓。", "seconds": 1.6, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g39", "output": "唐詩「春眠不覺曉」的下一句是「處處聞啼鳥」。\n\n答案：處處聞啼鳥", "seconds": 1.7, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g40", "output": "「床前明月光，疑是地上霜」出自唐代詩人李白的《靜夜思》。\n答案：李白", "seconds": 1.8, "category": "語文", "correct": true, "has_answer_line": true}
+{"id": "g41", "output": "`len(\"hello\")` 的結果是 5，因為字串 \"hello\" 包含五個字符。\n\n答案：5", "seconds": 1.8, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g42", "output": "二進位數 1010 換算成十進位的計算方式如下：\n1×2³ + 0×2² + 1×2¹ + 0×2⁰\n= 8 + 0 + 2 + 0\n= 10\n\n答案：10", "seconds": 3.5, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g43", "output": "HTTP 狀態碼 404 代表「未找到」（Not Found），表示伺服器無法找到客戶端所請求的資源，通常因為 URL 錯誤、資源已被刪除或從未存在。\n\n答案：未找到（Not Found）", "seconds": 2.8, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g44", "output": "這種現象叫做「過擬合」（Overfitting）。它是指模型在訓練資料上學到了太多細節和雜訊，導致其泛化能力下降，在未曾見過的新資料上表現不佳。\n\n答案：過擬合", "seconds": 3.0, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g45", "output": "在 Python 中，`//` 是整除（地板除）運算符，它會返回商的整數部分。\n\n計算 `3 // 2`：\n3 除以 2 等於 1.5，取整數部分後為 1。\n\n答案：1", "seconds": 3.4, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g46", "output": "1 個位元組（byte）等於 8 個位元（bit）。\n答案：8", "seconds": 1.6, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g47", "output": "在 Python 中，使用 `def` 關鍵字來定義函式。\n\n答案：def", "seconds": 1.4, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g48", "output": "在資料結構中，「後進先出」（Last In, First Out，簡稱 LIFO）的結構叫做**堆疊**（Stack）。\n\n答案：堆疊", "seconds": 2.1, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g49", "output": "LLM 是 Large Language Model 的縮寫，中文通常翻譯為「大型語言模型」。\n答案：Large Language Model", "seconds": 1.7, "category": "程式與 AI", "correct": true, "has_answer_line": true}
+{"id": "g50", "output": "合併排序在平均情況下的時間複雜度是 O(n log n)。\n答案：O(n log n)", "seconds": 1.5, "category": "程式與 AI", "correct": true, "has_answer_line": true}

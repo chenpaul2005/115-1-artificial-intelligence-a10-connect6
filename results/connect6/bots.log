@@ -1,0 +1,38 @@
+# eval_bot --bot heuristic --test data/connect6/test_v1.jsonl
+pilot40（40 題）
+  win   : 啟發式 20/20
+  block : 啟發式 14/20
+new（160 題）
+  win   : 啟發式 80/80
+  block : 啟發式 57/80
+all（200 題）
+  win   : 啟發式 100/100
+  block : 啟發式 71/100
+# eval_bot --bot search --test data/connect6/test_v1.jsonl
+pilot40（40 題）
+  win   : 搜尋 20/20
+  block : 搜尋 20/20
+new（160 題）
+  win   : 搜尋 80/80
+  block : 搜尋 80/80
+all（200 題）
+  win   : 搜尋 100/100
+  block : 搜尋 100/100
+# eval_bot --bot heuristic --test data/connect6/test_v2.jsonl
+v2（300 題）
+  block2: 啟發式 87/100
+  race  : 啟發式 100/100
+  force : 啟發式 21/100
+# eval_bot --bot search --test data/connect6/test_v2.jsonl
+v2（300 題）
+  block2: 搜尋 100/100
+  race  : 搜尋 100/100
+  force : 搜尋 100/100
+# play --games 100 --seed 0
+heuristic 對 random：100 勝 0 負 0 未分勝負（100 盤，1 秒）
+search 對 random：100 勝 0 負 0 未分勝負（100 盤，2 秒）
+search 對 heuristic：93 勝 3 負 4 未分勝負（100 盤，14 秒）
+# play --games 100 --seed 1
+heuristic 對 random：100 勝 0 負 0 未分勝負（100 盤，1 秒）
+search 對 random：100 勝 0 負 0 未分勝負（100 盤，2 秒）
+search 對 heuristic：98 勝 2 負 0 未分勝負（100 盤，12 秒）

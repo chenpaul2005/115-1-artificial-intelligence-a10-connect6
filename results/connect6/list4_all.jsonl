@@ -1,0 +1,200 @@
+{"id": "t001", "source": "pilot40", "type": "win", "move": ["Q10", "Q11"], "illegal": null, "solved": true, "seconds": 5.2, "output": "理由：我方在直線上已有四子（Q12、Q13、Q14、Q15），補上 Q10、Q11 連成六子獲勝。\n落子：Q10 Q11"}
+{"id": "t002", "source": "pilot40", "type": "win", "move": ["I9", "I14"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：我方在直線上已有四子（I10、I11、I12、I13），補上 I9、I14 連成六子獲勝。\n落子：I9 I14"}
+{"id": "t003", "source": "pilot40", "type": "win", "move": ["E14", "F14"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：我方在橫線上已有四子（G14、H14、I14、J14），補上 E14、F14 連成六子獲勝。\n落子：E14 F14"}
+{"id": "t004", "source": "pilot40", "type": "win", "move": ["M13", "J13"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：我方在橫線上已有四子（K13、L13、N13、O13），補上 M13、J13 連成六子獲勝。\n落子：M13 J13"}
+{"id": "t005", "source": "pilot40", "type": "win", "move": ["J10", "L10"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：我方在橫線上已有四子（K10、M10、N10、P10），補上 J10、L10 連成六子獲勝。\n落子：J10 L10"}
+{"id": "t006", "source": "pilot40", "type": "win", "move": ["F14", "G14"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（H14、I14、J14、L14），補上 F14、G14 連成六子獲勝。\n落子：F14 G14"}
+{"id": "t007", "source": "pilot40", "type": "win", "move": ["P4", "P10"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：對手在直線上已有四子（P5、P7、P8、P9），擋在 P4、P10，對手就無法連成六子。\n落子：P4 P10"}
+{"id": "t008", "source": "pilot40", "type": "win", "move": ["K7", "K12"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在直線上已有四子（K6、K13、K18），補上 K7、K12 連成六子獲勝。\n落子：K7 K12"}
+{"id": "t009", "source": "pilot40", "type": "win", "move": ["J9", "N10"], "illegal": "J9 已有棋子", "solved": false, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（M6、L5、K5、I4），補上 J9、N10 連成六子獲勝。\n落子：J9 N10"}
+{"id": "t010", "source": "pilot40", "type": "win", "move": ["J5", "K5"], "illegal": null, "solved": true, "seconds": 4.9, "output": "理由：我方在橫線上已有四子（L5、M5、N5、O5），補上 J5、K5 連成六子獲勝。\n落子：J5 K5"}
+{"id": "t011", "source": "pilot40", "type": "win", "move": ["F11", "F17"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：我方在直線上已有四子（F13、F14、F15、F16），補上 F11、F17 連成六子獲勝。\n落子：F11 F17"}
+{"id": "t012", "source": "pilot40", "type": "win", "move": ["M6", "H12"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：對手在左上斜線上已有四子（L7、K9、J10、I11），擋在 M6、H12，對手就無法連成六子。\n落子：M6 H12"}
+{"id": "t013", "source": "pilot40", "type": "win", "move": ["K6", "K8"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（K4、K5、K10、L9），補上 K6、K8 連成六子獲勝。\n落子：K6 K8"}
+{"id": "t014", "source": "pilot40", "type": "win", "move": ["M7", "M12"], "illegal": "M12 已有棋子", "solved": false, "seconds": 5.0, "output": "理由：我方在直線上已有四子（M8、M10、M11、M9），補上 M7、M12 連成六子獲勝。\n落子：M7 M12"}
+{"id": "t015", "source": "pilot40", "type": "win", "move": ["D10", "F10"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：我方在橫線上已有四子（C10、E10、G10、H10），補上 D10、F10 連成六子獲勝。\n落子：D10 F10"}
+{"id": "t016", "source": "pilot40", "type": "win", "move": ["M5", "L5"], "illegal": null, "solved": true, "seconds": 4.8, "output": "理由：我方在橫線上已有四子（K5、N5、O5、P5），補上 M5、L5 連成六子獲勝。\n落子：M5 L5"}
+{"id": "t017", "source": "pilot40", "type": "win", "move": ["J6", "L8"], "illegal": null, "solved": true, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（I5、K7、M9、O5），補上 J6、L8 連成六子獲勝。\n落子：J6 L8"}
+{"id": "t018", "source": "pilot40", "type": "win", "move": ["M5", "L3"], "illegal": "L3 已有棋子", "solved": false, "seconds": 4.9, "output": "理由：我方在左上斜線上已有四子（P6、O4、N6、C4），補上 M5、L3 連成六子獲勝。\n落子：M5 L3"}
+{"id": "t019", "source": "pilot40", "type": "win", "move": ["E9", "F9"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在橫線上已有四子（G9、J9，加上 H9、I9），補上 E9、F9 連成六子獲勝。\n落子：E9 F9"}
+{"id": "t020", "source": "pilot40", "type": "win", "move": ["K11", "K12"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：我方在直線上已有四子（K13、K14、K15、K16），補上 K11、K12 連成六子獲勝。\n落子：K11 K12"}
+{"id": "t021", "source": "pilot40", "type": "block", "move": ["G6", "G9"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在直線上已有四子（G4、G5、G8、G12），補上 G6、G9 連成六子獲勝。\n落子：G6 G9"}
+{"id": "t022", "source": "pilot40", "type": "block", "move": ["I10", "N10"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（J10、K10、L10、M10），補上 I10、N10 連成六子獲勝。\n落子：I10 N10"}
+{"id": "t023", "source": "pilot40", "type": "block", "move": ["L12", "L14"], "illegal": null, "solved": false, "seconds": 6.2, "output": "理由：對手在直線上已有四子（L11、L13、L17，缺 L12、L14），擋在 L12、L14，對手就無法連成六子。\n落子：L12 L14"}
+{"id": "t024", "source": "pilot40", "type": "block", "move": ["J9", "G7"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在左上斜線上已有四子（I4、H8、C10、C14），補上 J9、G7 連成六子獲勝。\n落子：J9 G7"}
+{"id": "t025", "source": "pilot40", "type": "block", "move": ["I9", "I15"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在直線上已有四子（I11、I12、I13、I14），擋在 I9、I15，對手就無法連成六子。\n落子：I9 I15"}
+{"id": "t026", "source": "pilot40", "type": "block", "move": ["F8", "K3"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在直線上已有四子（H6、I5、J4、J2），擋在 F8、K3，對手就無法連成六子。\n落子：F8 K3"}
+{"id": "t027", "source": "pilot40", "type": "block", "move": ["Q7", "Q13"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在直線上已有四子（Q9、Q10、Q11、Q12），擋在 Q7、Q13，對手就無法連成六子。\n落子：Q7 Q13"}
+{"id": "t028", "source": "pilot40", "type": "block", "move": ["C10", "G10"], "illegal": "G10 已有棋子", "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（D10、H8、K5、M6），補上 C10、G10 連成六子獲勝。\n落子：C10 G10"}
+{"id": "t029", "source": "pilot40", "type": "block", "move": ["D6", "E6"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（F6、G6、H6、I6），補上 D6、E6 連成六子獲勝。\n落子：D6 E6"}
+{"id": "t030", "source": "pilot40", "type": "block", "move": ["C9", "E9"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（D9、D10、L8、P7），補上 C9、E9 連成六子獲勝。\n落子：C9 E9"}
+{"id": "t031", "source": "pilot40", "type": "block", "move": ["P10", "L11"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在左上斜線上已有四子（O12、N11、K12、M13），補上 P10、L11 連成六子獲勝。\n落子：P10 L11"}
+{"id": "t032", "source": "pilot40", "type": "block", "move": ["I10", "G9"], "illegal": null, "solved": false, "seconds": 5.9, "output": "理由：我方在左上斜線上已有四子（J14、H11、C12、B18），補上 I10、G9 連成六子獲勝。\n落子：I10 G9"}
+{"id": "t033", "source": "pilot40", "type": "block", "move": ["G8", "G14"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：對手在直線上已有四子（G10、G11、G12、G13），擋在 G8、G14，對手就無法連成六子。\n落子：G8 G14"}
+{"id": "t034", "source": "pilot40", "type": "block", "move": ["L3", "L9"], "illegal": null, "solved": true, "seconds": 5.0, "output": "理由：對手在直線上已有四子（L5、L6、L7、L8），擋在 L3、L9，對手就無法連成六子。\n落子：L3 L9"}
+{"id": "t035", "source": "pilot40", "type": "block", "move": ["C12", "F12"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（D12、H12、J12、P12），補上 C12、F12 連成六子獲勝。\n落子：C12 F12"}
+{"id": "t036", "source": "pilot40", "type": "block", "move": ["H16", "N16"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：對手在橫線上已有四子（J16、K16、L16、M16），擋在 H16、N16，對手就無法連成六子。\n落子：H16 N16"}
+{"id": "t037", "source": "pilot40", "type": "block", "move": ["D9", "G9"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（C9、H9、I9、J9），補上 D9、G9 連成六子獲勝。\n落子：D9 G9"}
+{"id": "t038", "source": "pilot40", "type": "block", "move": ["E9", "I4"], "illegal": "E9 已有棋子", "solved": false, "seconds": 5.1, "output": "理由：對手在左上斜線上已有四子（G7、H6、L6、K5），擋在 E9、I4，對手就無法連成六子。\n落子：E9 I4"}
+{"id": "t039", "source": "pilot40", "type": "block", "move": ["I17", "O17"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在橫線上已有四子（K17、L17、M17、N17），擋在 I17、O17，對手就無法連成六子。\n落子：I17 O17"}
+{"id": "t040", "source": "pilot40", "type": "block", "move": ["H4", "N4"], "illegal": "H4 已有棋子", "solved": false, "seconds": 5.3, "output": "理由：對手在橫線上已有四子（J4、K4、L4、M4），擋在 H4、N4，對手就無法連成六子。\n落子：H4 N4"}
+{"id": "t041", "source": "new", "type": "win", "move": ["J9", "L12"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在左上斜線上已有四子（M10、N11、K8、G8），補上 J9、L12 連成六子獲勝。\n落子：J9 L12"}
+{"id": "t042", "source": "new", "type": "win", "move": ["O14", "P11"], "illegal": null, "solved": false, "seconds": 5.7, "output": "理由：我方在直線上已有四子（O11、O12、O13、O15），補上 O14 連成六子獲勝。\n落子：O14 P11"}
+{"id": "t043", "source": "new", "type": "win", "move": ["G8", "G12"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：我方在直線上已有四子（G9、G10、G11、G13），補上 G8、G12 連成六子獲勝。\n落子：G8 G12"}
+{"id": "t044", "source": "new", "type": "win", "move": ["E15", "I15"], "illegal": null, "solved": true, "seconds": 5.9, "output": "理由：我方在橫線上已有四子（F15、G15、H15、J15），補上 E15、I15 連成六子獲勝。\n落子：E15 I15"}
+{"id": "t045", "source": "new", "type": "win", "move": ["F13", "G13"], "illegal": null, "solved": false, "seconds": 5.7, "output": "理由：我方在橫線上已有四子（H13、I13、J13、K13），補上 F13、G13 連成六子獲勝。\n落子：F13 G13"}
+{"id": "t046", "source": "new", "type": "win", "move": ["L15", "N15"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：我方在橫線上已有四子（M15、O15、P15、Q15），補上 L15、N15 連成六子獲勝。\n落子：L15 N15"}
+{"id": "t047", "source": "new", "type": "win", "move": ["H5", "N5"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（J5、K5、L5、M5），補上 H5、N5 連成六子獲勝。\n落子：H5 N5"}
+{"id": "t048", "source": "new", "type": "win", "move": ["M13", "J10"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在橫線上已有四子（K13、L13、N13、O13），補上 M13 連成六子獲勝。\n落子：M13 J10"}
+{"id": "t049", "source": "new", "type": "win", "move": ["J16", "N16"], "illegal": null, "solved": false, "seconds": 6.0, "output": "理由：我方在橫線上已有四子（L16、M16、O16、P16），補上 J16、N16 連成六子獲勝。\n落子：J16 N16"}
+{"id": "t050", "source": "new", "type": "win", "move": ["P9", "L14"], "illegal": "L14 已有棋子", "solved": false, "seconds": 5.7, "output": "理由：我方在左上斜線上已有四子（O10、N11、M12、I13），補上 P9、L14 連成六子獲勝。\n落子：P9 L14"}
+{"id": "t051", "source": "new", "type": "win", "move": ["E12", "F12"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（G12、H12、I12、K12），補上 E12、F12 連成六子獲勝。\n落子：E12 F12"}
+{"id": "t052", "source": "new", "type": "win", "move": ["E15", "H15"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：我方在橫線上已有四子（F15、G15、I15），補上 E15、H15 連成六子獲勝。\n落子：E15 H15"}
+{"id": "t053", "source": "new", "type": "win", "move": ["H15", "C13"], "illegal": null, "solved": false, "seconds": 5.9, "output": "理由：對手在左上斜線上已有四子（F7、G14、E13、D14），擋在 H15、C13，對手就無法連成六子。\n落子：H15 C13"}
+{"id": "t054", "source": "new", "type": "win", "move": ["J4", "K9"], "illegal": "J4 已有棋子", "solved": false, "seconds": 5.3, "output": "理由：對手在左上斜線上已有四子（M7、L5、F5、C6），擋在 J4、K9，對手就無法連成六子。\n落子：J4 K9"}
+{"id": "t055", "source": "new", "type": "win", "move": ["I12", "K12"], "illegal": null, "solved": true, "seconds": 6.0, "output": "理由：我方在橫線上已有四子（J12、L12、M12、N12），補上 I12、K12 連成六子獲勝。\n落子：I12 K12"}
+{"id": "t056", "source": "new", "type": "win", "move": ["H7", "M7"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（J7、K7、L7、N7），補上 H7、M7 連成六子獲勝。\n落子：H7 M7"}
+{"id": "t057", "source": "new", "type": "win", "move": ["J5", "O11"], "illegal": "O11 已有棋子", "solved": false, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（K6、L8、M9、N10），補上 J5、O11 連成六子獲勝。\n落子：J5 O11"}
+{"id": "t058", "source": "new", "type": "win", "move": ["F15", "G13"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：我方在橫線上已有四子（H15、I14、J15、K12），補上 F15、G13 連成六子獲勝。\n落子：F15 G13"}
+{"id": "t059", "source": "new", "type": "win", "move": ["E14", "F14"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：我方在橫線上已有四子（G14、H14、I14），補上 E14、F14 連成六子獲勝。\n落子：E14 F14"}
+{"id": "t060", "source": "new", "type": "win", "move": ["C6", "C8"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：我方在直線上已有四子（C3、C4、C5、C7），補上 C6、C8 連成六子獲勝。\n落子：C6 C8"}
+{"id": "t061", "source": "new", "type": "win", "move": ["J11", "G15"], "illegal": null, "solved": false, "seconds": 6.0, "output": "理由：對手在左上斜線上已有四子（I10、H16、F14、D12），擋在 J11、G15，對手就無法連成六子。\n落子：J11 G15"}
+{"id": "t062", "source": "new", "type": "win", "move": ["F8", "F12"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：我方在直線上已有四子（F9、F10、F11、F13），補上 F8、F12 連成六子獲勝。\n落子：F8 F12"}
+{"id": "t063", "source": "new", "type": "win", "move": ["J9", "L9"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（M9、N9、O11、P7），補上 J9、L9 連成六子獲勝。\n落子：J9 L9"}
+{"id": "t064", "source": "new", "type": "win", "move": ["L11", "O11"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：對手在橫線上已有四子（M11、N11、J11），擋在 L11、O11，對手就無法連成六子。\n落子：L11 O11"}
+{"id": "t065", "source": "new", "type": "win", "move": ["K2", "K8"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在直線上已有四子（K4、K5、K6、K7），補上 K2、K8 連成六子獲勝。\n落子：K2 K8"}
+{"id": "t066", "source": "new", "type": "win", "move": ["C10", "E10"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（D10、F10），補上 C10、E10 連成六子獲勝。\n落子：C10 E10"}
+{"id": "t067", "source": "new", "type": "win", "move": ["M3", "N4"], "illegal": "N4 已有棋子", "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（L3、P3、Q4、R3），補上 M3、N4 連成六子獲勝。\n落子：M3 N4"}
+{"id": "t068", "source": "new", "type": "win", "move": ["H5", "N5"], "illegal": "H5 已有棋子", "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（J5、K5、L5、M5），補上 H5、N5 連成六子獲勝。\n落子：H5 N5"}
+{"id": "t069", "source": "new", "type": "win", "move": ["H14", "K14"], "illegal": null, "solved": false, "seconds": 6.0, "output": "理由：我方在橫線上已有四子（I14、J10、N14、P10），補上 H14、K14 連成六子獲勝。\n落子：H14 K14"}
+{"id": "t070", "source": "new", "type": "win", "move": ["E5", "J5"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在橫線上已有四子（F5、G5、H5、K5），補上 E5、J5 連成六子獲勝。\n落子：E5 J5"}
+{"id": "t071", "source": "new", "type": "win", "move": ["J10", "E13"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在左上斜線上已有四子（H7、G9、F11、I12），補上 J10、E13 連成六子獲勝。\n落子：J10 E13"}
+{"id": "t072", "source": "new", "type": "win", "move": ["K7", "K12"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：我方在直線上已有四子（K9、K10、K11），補上 K7、K12 連成六子獲勝。\n落子：K7 K12"}
+{"id": "t073", "source": "new", "type": "win", "move": ["J10", "J13"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：我方在直線上已有四子（J8、J9、J11、J12），補上 J10、J13 連成六子獲勝。\n落子：J10 J13"}
+{"id": "t074", "source": "new", "type": "win", "move": ["D6", "D8"], "illegal": null, "solved": true, "seconds": 5.0, "output": "理由：我方在直線上已有四子（D4、D5、D7、D9），補上 D6、D8 連成六子獲勝。\n落子：D6 D8"}
+{"id": "t075", "source": "new", "type": "win", "move": ["E10", "E12"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在直線上已有四子（E9、E11、E16），補上 E10、E12 連成六子獲勝。\n落子：E10 E12"}
+{"id": "t076", "source": "new", "type": "win", "move": ["P5", "R5"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（O5、Q5、Q6），補上 P5、R5 連成六子獲勝。\n落子：P5 R5"}
+{"id": "t077", "source": "new", "type": "win", "move": ["J11", "G8"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（I10、H9、E6、D5），補上 J11、G8 連成六子獲勝。\n落子：J11 G8"}
+{"id": "t078", "source": "new", "type": "win", "move": ["M10", "N10"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：我方在橫線上已有四子（K10、L10、O10、P10），補上 M10、N10 連成六子獲勝。\n落子：M10 N10"}
+{"id": "t079", "source": "new", "type": "win", "move": ["J6", "N6"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（L6、M6、O6、P6），補上 J6、N6 連成六子獲勝。\n落子：J6 N6"}
+{"id": "t080", "source": "new", "type": "win", "move": ["M8", "L12"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在左上斜線上已有四子（J10、K9、I11、H13），補上 M8、L12 連成六子獲勝。\n落子：M8 L12"}
+{"id": "t081", "source": "new", "type": "win", "move": ["H13", "N14"], "illegal": null, "solved": false, "seconds": 5.7, "output": "理由：對手在橫線上已有四子（I13、J14、L16、M13），擋在 H13、N14，對手就無法連成六子。\n落子：H13 N14"}
+{"id": "t082", "source": "new", "type": "win", "move": ["H10", "L11"], "illegal": null, "solved": false, "seconds": 6.0, "output": "理由：我方在橫線上已有四子（I10、J11、K12、P12），補上 H10、L11 連成六子獲勝。\n落子：H10 L11"}
+{"id": "t083", "source": "new", "type": "win", "move": ["O6", "O9"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：我方在直線上已有四子（O5、O7、O8、O10），補上 O6、O9 連成六子獲勝。\n落子：O6 O9"}
+{"id": "t084", "source": "new", "type": "win", "move": ["F10", "H10"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：我方在橫線上已有四子（G10、I10、K10、L10），補上 F10、H10 連成六子獲勝。\n落子：F10 H10"}
+{"id": "t085", "source": "new", "type": "win", "move": ["H11", "K11"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（I11、J11），補上 H11、K11 連成六子獲勝。\n落子：H11 K11"}
+{"id": "t086", "source": "new", "type": "win", "move": ["H14", "I14"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在直線上已有四子（H11、H12、H13、H15），補上 H14 連成六子獲勝。\n落子：H14 I14"}
+{"id": "t087", "source": "new", "type": "win", "move": ["Q10", "Q11"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：我方在直線上已有四子（Q9、Q12、Q13、Q14），補上 Q10、Q11 連成六子獲勝。\n落子：Q10 Q11"}
+{"id": "t088", "source": "new", "type": "win", "move": ["N11", "N13"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：我方在直線上已有四子（N9、N10、N12、N14），補上 N11、N13 連成六子獲勝。\n落子：N11 N13"}
+{"id": "t089", "source": "new", "type": "win", "move": ["F6", "F10"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：我方在直線上已有四子（F5、F7、F8、F9），補上 F6、F10 連成六子獲勝。\n落子：F6 F10"}
+{"id": "t090", "source": "new", "type": "win", "move": ["F9", "G9"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：我方在橫線上已有四子（H9、H10、I11、J12），補上 F9、G9 連成六子獲勝。\n落子：F9 G9"}
+{"id": "t091", "source": "new", "type": "win", "move": ["M15", "N16"], "illegal": "M15 已有棋子", "solved": false, "seconds": 5.8, "output": "理由：我方在左上斜線上已有四子（L14、K13、J12、I11），補上 M15、N16 連成六子獲勝。\n落子：M15 N16"}
+{"id": "t092", "source": "new", "type": "win", "move": ["G9", "G11"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在直線上已有四子（G8、G10、G12、H10），補上 G9、G11 連成六子獲勝。\n落子：G9 G11"}
+{"id": "t093", "source": "new", "type": "win", "move": ["E6", "F6"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（G6、H6、I6、K6），補上 E6、F6 連成六子獲勝。\n落子：E6 F6"}
+{"id": "t094", "source": "new", "type": "win", "move": ["I11", "L14"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：我方在橫線上已有四子（H10、J12、K13、P15），補上 I11、L14 連成六子獲勝。\n落子：I11 L14"}
+{"id": "t095", "source": "new", "type": "win", "move": ["I17", "N17"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：我方在橫線上已有四子（J17、K17、L17、M17），補上 I17、N17 連成六子獲勝。\n落子：I17 N17"}
+{"id": "t096", "source": "new", "type": "win", "move": ["D9", "M11"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：對手在直線上已有四子（C11、H8、K3、L10），擋在 D9、M11，對手就無法連成六子。\n落子：D9 M11"}
+{"id": "t097", "source": "new", "type": "win", "move": ["E11", "I11"], "illegal": "E11 已有棋子", "solved": false, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（G11、H11、J11、K11），補上 E11、I11 連成六子獲勝。\n落子：E11 I11"}
+{"id": "t098", "source": "new", "type": "win", "move": ["M12", "M14"], "illegal": null, "solved": true, "seconds": 5.8, "output": "理由：我方在直線上已有四子（M11、M13、M15、M16），補上 M12、M14 連成六子獲勝。\n落子：M12 M14"}
+{"id": "t099", "source": "new", "type": "win", "move": ["M11", "M14"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：我方在直線上已有四子（M9、M10、M12、M13），補上 M11、M14 連成六子獲勝。\n落子：M11 M14"}
+{"id": "t100", "source": "new", "type": "win", "move": ["J14", "G14"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（H14、I14、K14、L14），補上 J14、G14 連成六子獲勝。\n落子：J14 G14"}
+{"id": "t101", "source": "new", "type": "win", "move": ["E1", "E7"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在直線上已有四子（E3、E4、E5、E6），補上 E1、E7 連成六子獲勝。\n落子：E1 E7"}
+{"id": "t102", "source": "new", "type": "win", "move": ["J4", "J10"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在直線上已有四子（J6、J7、J8、J9），補上 J4、J10 連成六子獲勝。\n落子：J4 J10"}
+{"id": "t103", "source": "new", "type": "win", "move": ["E4", "E7"], "illegal": null, "solved": true, "seconds": 5.0, "output": "理由：我方在直線上已有四子（E5、E6、E8、E9），補上 E4、E7 連成六子獲勝。\n落子：E4 E7"}
+{"id": "t104", "source": "new", "type": "win", "move": ["H14", "H16"], "illegal": null, "solved": false, "seconds": 5.7, "output": "理由：我方在直線上已有四子（H12、H13、H15、H19），補上 H14、H16 連成六子獲勝。\n落子：H14 H16"}
+{"id": "t105", "source": "new", "type": "win", "move": ["F11", "G11"], "illegal": null, "solved": false, "seconds": 5.7, "output": "理由：我方在橫線上已有四子（H12、I13、J14、M12），補上 F11、G11 連成六子獲勝。\n落子：F11 G11"}
+{"id": "t106", "source": "new", "type": "win", "move": ["E6", "J6"], "illegal": "J6 已有棋子", "solved": false, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（G6、H6、I6、O6），擋在 E6、J6，對手就無法連成六子。\n落子：E6 J6"}
+{"id": "t107", "source": "new", "type": "win", "move": ["E10", "E16"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：我方在直線上已有四子（E12、E13、E14、E15），補上 E10、E16 連成六子獲勝。\n落子：E10 E16"}
+{"id": "t108", "source": "new", "type": "win", "move": ["J9", "M9"], "illegal": "M9 已有棋子", "solved": false, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（K9、L9、N9、P9），擋在 J9、M9，對手就無法連成六子。\n落子：J9 M9"}
+{"id": "t109", "source": "new", "type": "win", "move": ["P7", "L12"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（Q6、O5、N14、M13），補上 P7、L12 連成六子獲勝。\n落子：P7 L12"}
+{"id": "t110", "source": "new", "type": "win", "move": ["G6", "G7"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：我方在直線上已有四子（G8、G9、G10、G11），補上 G6、G7 連成六子獲勝。\n落子：G6 G7"}
+{"id": "t111", "source": "new", "type": "win", "move": ["L11", "L12"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：我方在直線上已有四子（L8、L9、L10、L13），補上 L11、L12 連成六子獲勝。\n落子：L11 L12"}
+{"id": "t112", "source": "new", "type": "win", "move": ["M10", "I8"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在左上斜線上已有四子（L11、K10、J9、G12），補上 M10、I8 連成六子獲勝。\n落子：M10 I8"}
+{"id": "t113", "source": "new", "type": "win", "move": ["J8", "L8"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在橫線上已有四子（K8、M8、O8、P8），補上 J8、L8 連成六子獲勝。\n落子：J8 L8"}
+{"id": "t114", "source": "new", "type": "win", "move": ["M3", "L5"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：對手在左上斜線上已有四子（P9、Q8、O7、N4），擋在 M3、L5，對手就無法連成六子。\n落子：M3 L5"}
+{"id": "t115", "source": "new", "type": "win", "move": ["D7", "F7"], "illegal": null, "solved": true, "seconds": 4.9, "output": "理由：我方在橫線上已有四子（C7、E7、G7、H7），補上 D7、F7 連成六子獲勝。\n落子：D7 F7"}
+{"id": "t116", "source": "new", "type": "win", "move": ["H14", "L14"], "illegal": "H14 已有棋子", "solved": false, "seconds": 5.5, "output": "理由：我方在橫線上已有四子（I14、J14、K14），補上 H14、L14 連成六子獲勝。\n落子：H14 L14"}
+{"id": "t117", "source": "new", "type": "win", "move": ["Q12", "L17"], "illegal": "L17 已有棋子", "solved": false, "seconds": 5.8, "output": "理由：我方在左上斜線上已有四子（P13、O14、N16、M17），補上 Q12、L15 連成六子獲勝。\n落子：Q12 L17"}
+{"id": "t118", "source": "new", "type": "win", "move": ["E7", "F7"], "illegal": null, "solved": true, "seconds": 5.2, "output": "理由：我方在橫線上已有四子（G7、H7、I7、J7），補上 E7、F7 連成六子獲勝。\n落子：E7 F7"}
+{"id": "t119", "source": "new", "type": "win", "move": ["C9", "F9"], "illegal": null, "solved": false, "seconds": 5.0, "output": "理由：我方在橫線上已有四子（D9、E9、G9、I9），補上 C9、F9 連成六子獲勝。\n落子：C9 F9"}
+{"id": "t120", "source": "new", "type": "win", "move": ["F14", "G14"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（H14、I14、J14、K14），補上 F14、G14 連成六子獲勝。\n落子：F14 G14"}
+{"id": "t121", "source": "new", "type": "block", "move": ["J8", "M12"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：對手在直線上已有四子（J10、J11、K10、L9），擋在 J8、M12，對手就無法連成六子。\n落子：J8 M12"}
+{"id": "t122", "source": "new", "type": "block", "move": ["H8", "N8"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（J8、K8、L8、M8），擋在 H8、N8，對手就無法連成六子。\n落子：H8 N8"}
+{"id": "t123", "source": "new", "type": "block", "move": ["O7", "O13"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：對手在直線上已有四子（O9、O10、O11、O12），擋在 O7、O13，對手就無法連成六子。\n落子：O7 O13"}
+{"id": "t124", "source": "new", "type": "block", "move": ["M5", "H11"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（L6、K8、J9、I10），補上 M5、H11 連成六子獲勝。\n落子：M5 H11"}
+{"id": "t125", "source": "new", "type": "block", "move": ["J4", "E9"], "illegal": "E9 已有棋子", "solved": false, "seconds": 5.1, "output": "理由：對手在左上斜線上已有四子（I5、H6、G7、F8），擋在 J4、E9，對手就無法連成六子。\n落子：J4 E9"}
+{"id": "t126", "source": "new", "type": "block", "move": ["G8", "G14"], "illegal": null, "solved": true, "seconds": 5.7, "output": "理由：對手在直線上已有四子（G10、G11、G12、G13），擋在 G8、G14，對手就無法連成六子。\n落子：G8 G14"}
+{"id": "t127", "source": "new", "type": "block", "move": ["H2", "H8"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在直線上已有四子（H4、H5、H6、H7），擋在 H2、H8，對手就無法連成六子。\n落子：H2 H8"}
+{"id": "t128", "source": "new", "type": "block", "move": ["O10", "O12"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：我方在直線上已有四子（O8、O9、O11、O14），補上 O10、O12 連成六子獲勝。\n落子：O10 O12"}
+{"id": "t129", "source": "new", "type": "block", "move": ["J11", "O10"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：對手在橫線上已有四子（L11、M5、N4、P9），擋在 J11、O10，對手就無法連成六子。\n落子：J11 O10"}
+{"id": "t130", "source": "new", "type": "block", "move": ["J9", "J15"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：對手在直線上已有四子（J11、J12、J13、J14），擋在 J9、J15，對手就無法連成六子。\n落子：J9 J15"}
+{"id": "t131", "source": "new", "type": "block", "move": ["F5", "F11"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在直線上已有四子（F7、F8、F9、F10），擋在 F5、F11，對手就無法連成六子。\n落子：F5 F11"}
+{"id": "t132", "source": "new", "type": "block", "move": ["J9", "F13"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（I3、H8、G14、A14），補上 J9、F13 連成六子獲勝。\n落子：J9 F13"}
+{"id": "t133", "source": "new", "type": "block", "move": ["M4", "M9"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在直線上已有四子（M3、M8、M10、M18），補上 M4、M9 連成六子獲勝。\n落子：M4 M9"}
+{"id": "t134", "source": "new", "type": "block", "move": ["S12", "P14"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在左上斜線上已有四子（R13、Q15、O16、L19），補上 S12、P14 連成六子獲勝。\n落子：S12 P14"}
+{"id": "t135", "source": "new", "type": "block", "move": ["I10", "M13"], "illegal": null, "solved": false, "seconds": 5.7, "output": "理由：我方在左上斜線上已有四子（J12、K9、L15、O11），補上 I10、M13 連成六子獲勝。\n落子：I10 M13"}
+{"id": "t136", "source": "new", "type": "block", "move": ["N9", "N15"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：對手在直線上已有四子（N11、N12、N13、N14），擋在 N9、N15，對手就無法連成六子。\n落子：N9 N15"}
+{"id": "t137", "source": "new", "type": "block", "move": ["E10", "K10"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在橫線上已有四子（G10、H10、I10、J10），擋在 E10、K10，對手就無法連成六子。\n落子：E10 K10"}
+{"id": "t138", "source": "new", "type": "block", "move": ["F11", "G11"], "illegal": null, "solved": false, "seconds": 5.4, "output": "理由：我方在橫線上已有四子（H11、I11、J11、K11），補上 F11、G11 連成六子獲勝。\n落子：F11 G11"}
+{"id": "t139", "source": "new", "type": "block", "move": ["J9", "P9"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（L9、M9、N9、O9），擋在 J9、P9，對手就無法連成六子。\n落子：J9 P9"}
+{"id": "t140", "source": "new", "type": "block", "move": ["H15", "L15"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：對手在左上斜線上已有四子（I12、J13、K14、G16），擋在 H15、L15，對手就無法連成六子。\n落子：H15 L15"}
+{"id": "t141", "source": "new", "type": "block", "move": ["L9", "L14"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：我方在直線上已有四子（L10、L11、L12、L13），補上 L9、L14 連成六子獲勝。\n落子：L9 L14"}
+{"id": "t142", "source": "new", "type": "block", "move": ["H8", "M8"], "illegal": null, "solved": true, "seconds": 5.2, "output": "理由：對手在橫線上已有四子（I8、J8、K8、L8），擋在 H8、M8，對手就無法連成六子。\n落子：H8 M8"}
+{"id": "t143", "source": "new", "type": "block", "move": ["J8", "P8"], "illegal": null, "solved": true, "seconds": 5.2, "output": "理由：對手在橫線上已有四子（L8、M8、N8、O8），擋在 J8、P8，對手就無法連成六子。\n落子：J8 P8"}
+{"id": "t144", "source": "new", "type": "block", "move": ["E4", "F9"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在左上斜線上已有四子（D5、C6、B7、A8），補上 E4、F9 連成六子獲勝。\n落子：E4 F9"}
+{"id": "t145", "source": "new", "type": "block", "move": ["G7", "G13"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在直線上已有四子（G9、G10、G11、G12），擋在 G7、G13，對手就無法連成六子。\n落子：G7 G13"}
+{"id": "t146", "source": "new", "type": "block", "move": ["M3", "M9"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：我方在直線上已有四子（M5、M6、M7、M8），補上 M3、M9 連成六子獲勝。\n落子：M3 M9"}
+{"id": "t147", "source": "new", "type": "block", "move": ["M4", "N11"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在左上斜線上已有四子（L5、K12、J13、I9），補上 M4、N11 連成六子獲勝。\n落子：M4 N11"}
+{"id": "t148", "source": "new", "type": "block", "move": ["Q14", "Q15"], "illegal": null, "solved": false, "seconds": 5.5, "output": "理由：我方在直線上已有四子（Q13、Q16、Q17、R2），補上 Q14、Q15 連成六子獲勝。\n落子：Q14 Q15"}
+{"id": "t149", "source": "new", "type": "block", "move": ["D8", "J8"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在橫線上已有四子（F8、G8、H8、I8），擋在 D8、J8，對手就無法連成六子。\n落子：D8 J8"}
+{"id": "t150", "source": "new", "type": "block", "move": ["I6", "O6"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：對手在橫線上已有四子（K6、L6、M6、N6），擋在 I6、O6，對手就無法連成六子。\n落子：I6 O6"}
+{"id": "t151", "source": "new", "type": "block", "move": ["E7", "E13"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在直線上已有四子（E9、E10、E11、E12），擋在 E7、E13，對手就無法連成六子。\n落子：E7 E13"}
+{"id": "t152", "source": "new", "type": "block", "move": ["E15", "K15"], "illegal": null, "solved": true, "seconds": 5.9, "output": "理由：對手在橫線上已有四子（G15、H15、I15、J15），擋在 E15、K15，對手就無法連成六子。\n落子：E15 K15"}
+{"id": "t153", "source": "new", "type": "block", "move": ["H5", "M10"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在左上斜線上已有四子（J7、K8、L9、O7），擋在 H5、M10，對手就無法連成六子。\n落子：H5 M10"}
+{"id": "t154", "source": "new", "type": "block", "move": ["D7", "J13"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在橫線上已有四子（F9、G10、H11、I12），擋在 D7、J13，對手就無法連成六子。\n落子：D7 J13"}
+{"id": "t155", "source": "new", "type": "block", "move": ["I8", "I14"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在直線上已有四子（I10、I11、I12、I13），擋在 I8、I14，對手就無法連成六子。\n落子：I8 I14"}
+{"id": "t156", "source": "new", "type": "block", "move": ["D2", "C2"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在橫線上已有四子（E2、F2、G2、H2），補上 D2、C2 連成六子獲勝。\n落子：D2 C2"}
+{"id": "t157", "source": "new", "type": "block", "move": ["O5", "O11"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：對手在直線上已有四子（O7、O8、O9、O10），擋在 O5、O11，對手就無法連成六子。\n落子：O5 O11"}
+{"id": "t158", "source": "new", "type": "block", "move": ["H12", "H18"], "illegal": null, "solved": true, "seconds": 5.8, "output": "理由：對手在直線上已有四子（H14、H15、H16、H17），擋在 H12、H18，對手就無法連成六子。\n落子：H12 H18"}
+{"id": "t159", "source": "new", "type": "block", "move": ["I12", "Q7"], "illegal": "Q7 已有棋子", "solved": false, "seconds": 5.5, "output": "理由：對手在橫線上已有四子（K11、N10、O9、P8），擋在 I12、Q7，對手就無法連成六子。\n落子：I12 Q7"}
+{"id": "t160", "source": "new", "type": "block", "move": ["M8", "G5"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在左上斜線上已有四子（O3、H6、J9、I14），補上 M8、G5 連成六子獲勝。\n落子：M8 G5"}
+{"id": "t161", "source": "new", "type": "block", "move": ["C8", "F10"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在左上斜線上已有四子（D9、G9、J13、M15），補上 C8、F10 連成六子獲勝。\n落子：C8 F10"}
+{"id": "t162", "source": "new", "type": "block", "move": ["I14", "O14"], "illegal": null, "solved": true, "seconds": 5.8, "output": "理由：對手在橫線上已有四子（K14、L14、M14、N14），擋在 I14、O14，對手就無法連成六子。\n落子：I14 O14"}
+{"id": "t163", "source": "new", "type": "block", "move": ["E8", "K8"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在橫線上已有四子（G8、H8、I8、J8），擋在 E8、K8，對手就無法連成六子。\n落子：E8 K8"}
+{"id": "t164", "source": "new", "type": "block", "move": ["I11", "O11"], "illegal": "I11 已有棋子", "solved": false, "seconds": 6.1, "output": "理由：對手在橫線上已有四子（K11、L11、M11、N13），擋在 I11、O11，對手就無法連成六子。\n落子：I11 O11"}
+{"id": "t165", "source": "new", "type": "block", "move": ["F5", "F11"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：對手在直線上已有四子（F7、F8、F9、F10），擋在 F5、F11，對手就無法連成六子。\n落子：F5 F11"}
+{"id": "t166", "source": "new", "type": "block", "move": ["J5", "K10"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（I5、L11、O1、Q17），補上 J5、K10 連成六子獲勝。\n落子：J5 K10"}
+{"id": "t167", "source": "new", "type": "block", "move": ["I9", "J14"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：對手在左上斜線上已有四子（G10、H13、F15、E16），擋在 I9、J14，對手就無法連成六子。\n落子：I9 J14"}
+{"id": "t168", "source": "new", "type": "block", "move": ["J8", "P8"], "illegal": null, "solved": true, "seconds": 4.9, "output": "理由：對手在橫線上已有四子（L8、M8、N8、O8），擋在 J8、P8，對手就無法連成六子。\n落子：J8 P8"}
+{"id": "t169", "source": "new", "type": "block", "move": ["J10", "Q10"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：對手在橫線上已有四子（M10、N10、O10、P10），擋在 J10、Q10，對手就無法連成六子。\n落子：J10 Q10"}
+{"id": "t170", "source": "new", "type": "block", "move": ["F4", "L4"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（H4、I4、J4、K4），擋在 F4、L4，對手就無法連成六子。\n落子：F4 L4"}
+{"id": "t171", "source": "new", "type": "block", "move": ["C1", "C7"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在直線上已有四子（C3、C4、C5、C6），擋在 C1、C7，對手就無法連成六子。\n落子：C1 C7"}
+{"id": "t172", "source": "new", "type": "block", "move": ["F11", "L11"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在橫線上已有四子（H11、I11、J11、K11），擋在 F11、L11，對手就無法連成六子。\n落子：F11 L11"}
+{"id": "t173", "source": "new", "type": "block", "move": ["D3", "D6"], "illegal": null, "solved": false, "seconds": 4.9, "output": "理由：我方在直線上已有四子（D2、D4、D7、E5），補上 D3、D6 連成六子獲勝。\n落子：D3 D6"}
+{"id": "t174", "source": "new", "type": "block", "move": ["F6", "L6"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（H6、I6、J6、K6），擋在 F6、L6，對手就無法連成六子。\n落子：F6 L6"}
+{"id": "t175", "source": "new", "type": "block", "move": ["M9", "N9"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在橫線上已有四子（O9、P9、Q10、R14），補上 M9、N9 連成六子獲勝。\n落子：M9 N9"}
+{"id": "t176", "source": "new", "type": "block", "move": ["J9", "K11"], "illegal": null, "solved": false, "seconds": 5.3, "output": "理由：我方在橫線上已有四子（L9、M12、N19、R10），補上 J9、K11 連成六子獲勝。\n落子：J9 K11"}
+{"id": "t177", "source": "new", "type": "block", "move": ["H8", "N8"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（J8、K8、L8、M8），擋在 H8、N8，對手就無法連成六子。\n落子：H8 N8"}
+{"id": "t178", "source": "new", "type": "block", "move": ["P2", "K10"], "illegal": "P2 已有棋子", "solved": false, "seconds": 5.2, "output": "理由：對手在左上斜線上已有四子（O3、N5、L9、I14），擋在 P2、K10，對手就無法連成六子。\n落子：P2 K10"}
+{"id": "t179", "source": "new", "type": "block", "move": ["F7", "L7"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：對手在橫線上已有四子（H7、I7、J7、K7），擋在 F7、L7，對手就無法連成六子。\n落子：F7 L7"}
+{"id": "t180", "source": "new", "type": "block", "move": ["B3", "H3"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（D3、E3、F3、G3），擋在 B3、H3，對手就無法連成六子。\n落子：B3 H3"}
+{"id": "t181", "source": "new", "type": "block", "move": ["K11", "K17"], "illegal": null, "solved": true, "seconds": 5.5, "output": "理由：對手在直線上已有四子（K13、K14、K15、K16），擋在 K11、K17，對手就無法連成六子。\n落子：K11 K17"}
+{"id": "t182", "source": "new", "type": "block", "move": ["C6", "E6"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（D6、F12、G4、I8），補上 C6、E6 連成六子獲勝。\n落子：C6 E6"}
+{"id": "t183", "source": "new", "type": "block", "move": ["C10", "F10"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在直線上已有四子（D10、G10、H10、I10），補上 C10、F10 連成六子獲勝。\n落子：C10 F10"}
+{"id": "t184", "source": "new", "type": "block", "move": ["H10", "N10"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在橫線上已有四子（J10、K10、L10、M10），擋在 H10、N10，對手就無法連成六子。\n落子：H10 N10"}
+{"id": "t185", "source": "new", "type": "block", "move": ["N8", "N14"], "illegal": null, "solved": true, "seconds": 5.4, "output": "理由：對手在直線上已有四子（N10、N11、N12、N13），擋在 N8、N14，對手就無法連成六子。\n落子：N8 N14"}
+{"id": "t186", "source": "new", "type": "block", "move": ["I9", "J9"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：我方在橫線上已有四子（H9、K10、L9、S9），補上 I9、J9 連成六子獲勝。\n落子：I9 J9"}
+{"id": "t187", "source": "new", "type": "block", "move": ["I5", "I11"], "illegal": null, "solved": true, "seconds": 5.3, "output": "理由：對手在直線上已有四子（I7、I8、I9、I10），擋在 I5、I11，對手就無法連成六子。\n落子：I5 I11"}
+{"id": "t188", "source": "new", "type": "block", "move": ["I14", "O14"], "illegal": null, "solved": true, "seconds": 5.6, "output": "理由：對手在橫線上已有四子（K14、L14、M14、N14），擋在 I14、O14，對手就無法連成六子。\n落子：I14 O14"}
+{"id": "t189", "source": "new", "type": "block", "move": ["H14", "K14"], "illegal": null, "solved": false, "seconds": 5.6, "output": "理由：我方在橫線上已有四子（I14、J14、L14、O14），補上 H14、K14 連成六子獲勝。\n落子：H14 K14"}
+{"id": "t190", "source": "new", "type": "block", "move": ["M1", "K1"], "illegal": null, "solved": false, "seconds": 4.9, "output": "理由：我方在橫線上已有四子（N1、J1、L1、I1），補上 M1、K1 連成六子獲勝。\n落子：M1 K1"}
+{"id": "t191", "source": "new", "type": "block", "move": ["C1", "C7"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在直線上已有四子（C3、C4、C5、C6），擋在 C1、C7，對手就無法連成六子。\n落子：C1 C7"}
+{"id": "t192", "source": "new", "type": "block", "move": ["I5", "I11"], "illegal": null, "solved": true, "seconds": 5.2, "output": "理由：對手在直線上已有四子（I7、I8、I9、J10），擋在 I5、I11，對手就無法連成六子。\n落子：I5 I11"}
+{"id": "t193", "source": "new", "type": "block", "move": ["J6", "F3"], "illegal": null, "solved": false, "seconds": 5.1, "output": "理由：對手在左上斜線上已有四子（I4、H5、K5、G4），擋在 J6、F3，對手就無法連成六子。\n落子：J6 F3"}
+{"id": "t194", "source": "new", "type": "block", "move": ["N4", "N10"], "illegal": null, "solved": true, "seconds": 5.0, "output": "理由：對手在直線上已有四子（N6、N7、N8、N9），擋在 N4、N10，對手就無法連成六子。\n落子：N4 N10"}
+{"id": "t195", "source": "new", "type": "block", "move": ["E11", "F11"], "illegal": null, "solved": false, "seconds": 5.8, "output": "理由：我方在橫線上已有四子（C11、D11、J11、L11），補上 E11、F11 連成六子獲勝。\n落子：E11 F11"}
+{"id": "t196", "source": "new", "type": "block", "move": ["I6", "O6"], "illegal": null, "solved": true, "seconds": 5.0, "output": "理由：對手在橫線上已有四子（K6、L6、M6、N6），擋在 I6、O6，對手就無法連成六子。\n落子：I6 O6"}
+{"id": "t197", "source": "new", "type": "block", "move": ["F9", "L9"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在橫線上已有四子（H9、I9、J9、K9），擋在 F9、L9，對手就無法連成六子。\n落子：F9 L9"}
+{"id": "t198", "source": "new", "type": "block", "move": ["M4", "O4"], "illegal": null, "solved": false, "seconds": 4.7, "output": "理由：我方在橫線上已有四子（L4、N4、P4），補上 M4、O4 連成六子獲勝。\n落子：M4 O4"}
+{"id": "t199", "source": "new", "type": "block", "move": ["H6", "G3"], "illegal": null, "solved": false, "seconds": 5.2, "output": "理由：我方在左上斜線上已有四子（I7、J4、C5、B5），補上 H6、G3 連成六子獲勝。\n落子：H6 G3"}
+{"id": "t200", "source": "new", "type": "block", "move": ["Q2", "Q8"], "illegal": null, "solved": true, "seconds": 5.1, "output": "理由：對手在直線上已有四子（Q4、Q5、Q6、Q7），擋在 Q2、Q8，對手就無法連成六子。\n落子：Q2 Q8"}

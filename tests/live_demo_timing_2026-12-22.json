@@ -1,0 +1,322 @@
+[
+ {
+  "pos": "search-0@3",
+  "mode": "V5-assisted",
+  "visible": 4.239,
+  "proposal": [
+   "M11",
+   "M12"
+  ],
+  "move": [
+   "M11",
+   "M12"
+  ],
+  "override": null,
+  "generate": 4.2,
+  "search": 0.01
+ },
+ {
+  "pos": "search-0@3",
+  "mode": "V5",
+  "visible": 4.234,
+  "proposal": [
+   "M11",
+   "M12"
+  ],
+  "move": [
+   "M11",
+   "M12"
+  ],
+  "override": null,
+  "generate": 4.21,
+  "search": 0
+ },
+ {
+  "pos": "search-4@5",
+  "mode": "V5",
+  "visible": 4.671,
+  "proposal": [
+   "L8",
+   "N8"
+  ],
+  "move": [
+   "L8",
+   "N8"
+  ],
+  "override": null,
+  "generate": 4.65,
+  "search": 0
+ },
+ {
+  "pos": "search-4@5",
+  "mode": "V5-assisted",
+  "visible": 4.879,
+  "proposal": [
+   "L8",
+   "N8"
+  ],
+  "move": [
+   "L8",
+   "N8"
+  ],
+  "override": null,
+  "generate": 4.84,
+  "search": 0.01
+ },
+ {
+  "pos": "search-8@7",
+  "mode": "V5-assisted",
+  "visible": 7.296,
+  "proposal": [
+   "O10",
+   "J15"
+  ],
+  "move": [
+   "O10",
+   "J15"
+  ],
+  "override": null,
+  "generate": 7.26,
+  "search": 0.01
+ },
+ {
+  "pos": "search-8@7",
+  "mode": "V5",
+  "visible": 7.488,
+  "proposal": [
+   "O10",
+   "J15"
+  ],
+  "move": [
+   "O10",
+   "J15"
+  ],
+  "override": null,
+  "generate": 7.46,
+  "search": 0
+ },
+ {
+  "pos": "search-12@9",
+  "mode": "V5",
+  "visible": 6.437,
+  "proposal": [
+   "M10",
+   "M12"
+  ],
+  "move": [
+   "M10",
+   "M12"
+  ],
+  "override": null,
+  "generate": 6.4,
+  "search": 0
+ },
+ {
+  "pos": "search-12@9",
+  "mode": "V5-assisted",
+  "visible": 6.345,
+  "proposal": [
+   "M10",
+   "M12"
+  ],
+  "move": [
+   "M10",
+   "M12"
+  ],
+  "override": null,
+  "generate": 6.3,
+  "search": 0.01
+ },
+ {
+  "pos": "search-16@11",
+  "mode": "V5-assisted",
+  "visible": 6.521,
+  "proposal": [
+   "K10",
+   "K11"
+  ],
+  "move": [
+   "I11",
+   "K11"
+  ],
+  "override": "force",
+  "generate": 6.48,
+  "search": 0.01
+ },
+ {
+  "pos": "search-16@11",
+  "mode": "V5",
+  "visible": 6.629,
+  "proposal": [
+   "K10",
+   "K11"
+  ],
+  "move": [
+   "K10",
+   "K11"
+  ],
+  "override": null,
+  "generate": 6.59,
+  "search": 0
+ },
+ {
+  "pos": "search-20@3",
+  "mode": "V5",
+  "visible": 4.929,
+  "proposal": [
+   "H10",
+   "H11"
+  ],
+  "move": [
+   "H10",
+   "H11"
+  ],
+  "override": null,
+  "generate": 4.91,
+  "search": 0
+ },
+ {
+  "pos": "search-20@3",
+  "mode": "V5-assisted",
+  "visible": 4.99,
+  "proposal": [
+   "H10",
+   "H11"
+  ],
+  "move": [
+   "H11",
+   "I12"
+  ],
+  "override": "develop",
+  "generate": 4.95,
+  "search": 0.01
+ },
+ {
+  "pos": "search-24@5",
+  "mode": "V5-assisted",
+  "visible": 5.554,
+  "proposal": [
+   "K12",
+   "K13"
+  ],
+  "move": [
+   "K12",
+   "K13"
+  ],
+  "override": null,
+  "generate": 5.52,
+  "search": 0.01
+ },
+ {
+  "pos": "search-24@5",
+  "mode": "V5",
+  "visible": 5.577,
+  "proposal": [
+   "K12",
+   "K13"
+  ],
+  "move": [
+   "K12",
+   "K13"
+  ],
+  "override": null,
+  "generate": 5.55,
+  "search": 0
+ },
+ {
+  "pos": "search-28@7",
+  "mode": "V5",
+  "visible": 5.855,
+  "proposal": [
+   "H9",
+   "H12"
+  ],
+  "move": [
+   "H9",
+   "H12"
+  ],
+  "override": null,
+  "generate": 5.82,
+  "search": 0
+ },
+ {
+  "pos": "search-28@7",
+  "mode": "V5-assisted",
+  "visible": 5.886,
+  "proposal": [
+   "H9",
+   "H12"
+  ],
+  "move": [
+   "H9",
+   "H12"
+  ],
+  "override": null,
+  "generate": 5.84,
+  "search": 0.02
+ },
+ {
+  "pos": "search-32@9",
+  "mode": "V5-assisted",
+  "visible": 6.162,
+  "proposal": [
+   "I9",
+   "I10"
+  ],
+  "move": [
+   "I11",
+   "J12"
+  ],
+  "override": "attack",
+  "generate": 6.12,
+  "search": 0.01
+ },
+ {
+  "pos": "search-32@9",
+  "mode": "V5",
+  "visible": 6.212,
+  "proposal": [
+   "I9",
+   "I10"
+  ],
+  "move": [
+   "I9",
+   "I10"
+  ],
+  "override": null,
+  "generate": 6.17,
+  "search": 0
+ },
+ {
+  "pos": "search-36@11",
+  "mode": "V5",
+  "visible": 6.578,
+  "proposal": [
+   "M11",
+   "M12"
+  ],
+  "move": [
+   "M11",
+   "M12"
+  ],
+  "override": null,
+  "generate": 6.54,
+  "search": 0
+ },
+ {
+  "pos": "search-36@11",
+  "mode": "V5-assisted",
+  "visible": 6.729,
+  "proposal": [
+   "M11",
+   "M12"
+  ],
+  "move": [
+   "J9",
+   "J13"
+  ],
+  "override": "chain",
+  "generate": 6.59,
+  "search": 0.11
+ }
+]

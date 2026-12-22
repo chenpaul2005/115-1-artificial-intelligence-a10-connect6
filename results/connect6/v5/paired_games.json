@@ -1,0 +1,14 @@
+{
+  "random": {
+    "win_to_win": 40
+  },
+  "heuristic": {
+    "win_to_win": 40
+  },
+  "search": {
+    "win_to_win": 33,
+    "win_to_lose": 2,
+    "lose_to_lose": 2,
+    "lose_to_win": 3
+  }
+}

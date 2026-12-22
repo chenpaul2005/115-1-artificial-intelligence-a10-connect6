@@ -1,0 +1,6 @@
+2026-12-17T00:35:49 train 第 1 次，空閒 75.7 GiB
+2026-12-17T00:35:49 pid=31697 → results/connect6/train_dir_v41scan_2000.log
+2026-12-17T06:53:46 train 完成
+2026-12-17T06:53:56 eval 第 1 次，空閒 92.3 GiB
+2026-12-17T06:53:56 pid=79853 → results/connect6/eval_dir_v41scan_2000.log
+2026-12-17T10:18:25 eval 完成

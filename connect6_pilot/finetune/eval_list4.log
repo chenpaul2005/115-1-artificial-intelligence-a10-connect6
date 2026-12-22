@@ -1,0 +1,41 @@
+0 win ['Q10', 'Q11']  SOLVED 3.7 s
+1 win ['I9', 'I14']  SOLVED 4.2 s
+2 win ['E14', 'F14']  SOLVED 4.5 s
+3 win ['M13', 'J13']  SOLVED 4.5 s
+4 win ['J10', 'L10']  - 4.5 s
+5 win ['F14', 'G14']  - 4.5 s
+6 win ['P4', 'P10']  - 4.1 s
+7 win ['K7', 'K12']  - 4.1 s
+8 win ['J9', 'N10'] J9 已有棋子 - 4.2 s
+9 win ['J5', 'K5']  SOLVED 4.1 s
+10 win ['F11', 'F17']  - 4.4 s
+11 win ['M6', 'H12']  - 4.2 s
+12 win ['K6', 'K8']  - 4.1 s
+13 win ['M7', 'M12'] M12 已有棋子 - 4.0 s
+14 win ['D10', 'F10']  SOLVED 4.4 s
+15 win ['M5', 'L5']  SOLVED 3.9 s
+16 win ['J6', 'L8']  SOLVED 4.0 s
+17 win ['M5', 'L3'] L3 已有棋子 - 3.9 s
+18 win ['E9', 'F9']  - 4.0 s
+19 win ['K11', 'K12']  SOLVED 4.4 s
+20 block ['G6', 'G9']  - 3.9 s
+21 block ['I10', 'N10']  - 4.2 s
+22 block ['L12', 'L14']  - 4.5 s
+23 block ['J9', 'G7']  - 4.0 s
+24 block ['I9', 'I15']  SOLVED 4.1 s
+25 block ['F8', 'K3']  SOLVED 3.9 s
+26 block ['Q7', 'Q13']  SOLVED 4.1 s
+27 block ['C10', 'G10'] G10 已有棋子 - 4.1 s
+28 block ['D6', 'E6']  - 3.8 s
+29 block ['C9', 'E9']  - 3.8 s
+30 block ['P10', 'L11']  - 4.2 s
+31 block ['I10', 'G9']  - 4.3 s
+32 block ['G8', 'G14']  SOLVED 4.1 s
+33 block ['L3', 'L9']  SOLVED 3.9 s
+34 block ['C12', 'F12']  - 4.2 s
+35 block ['H16', 'N16']  SOLVED 4.2 s
+36 block ['D9', 'G9']  - 3.8 s
+37 block ['E9', 'I4'] E9 已有棋子 - 3.9 s
+38 block ['I17', 'O17']  SOLVED 4.2 s
+39 block ['H4', 'N4'] H4 已有棋子 - 3.9 s
+win 9/20  block 7/20  illegal 6/40

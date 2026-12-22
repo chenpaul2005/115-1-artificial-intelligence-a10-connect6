@@ -1,0 +1,22 @@
+2026-12-21T00:32:31 teacher 開始，可用記憶體 77.5 GiB
+2026-12-21T00:32:31 pid=64491 → results/connect6/v5/teacher.log
+2026-12-21T00:32:40 已停止 pid=64491
+2026-12-21T00:32:40 已暫停
+2026-12-21T00:32:47 teacher 開始，可用記憶體 77.6 GiB
+2026-12-21T00:32:47 pid=64765 → results/connect6/v5/teacher.log
+2026-12-21T03:45:54 teacher 完成
+2026-12-21T03:45:55 check_data 開始，可用記憶體 78.4 GiB
+2026-12-21T03:45:55 pid=90916 → results/connect6/v5/check_data.log
+2026-12-21T03:45:58 check_data 完成
+2026-12-21T03:45:58 check_overlap 開始，可用記憶體 78.4 GiB
+2026-12-21T03:45:58 pid=90928 → results/connect6/v5/check_overlap.log
+2026-12-21T03:45:59 check_overlap 完成
+2026-12-21T03:45:59 train 開始，可用記憶體 78.4 GiB
+2026-12-21T03:45:59 pid=90933 → results/connect6/v5/train.log
+2026-12-21T09:37:49 train 完成
+2026-12-21T09:37:49 eval 開始，可用記憶體 94.3 GiB
+2026-12-21T09:37:49 pid=36344 → results/connect6/v5/eval.log
+2026-12-21T14:43:37 eval 完成
+2026-12-21T14:43:37 compare 開始，可用記憶體 83.1 GiB
+2026-12-21T14:43:37 pid=90542 → results/connect6/v5/compare.log
+2026-12-21T14:44:47 compare 完成

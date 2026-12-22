@@ -1,0 +1,204 @@
+settings: {"model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/list_v2scan_2000", "data": "data/connect6/early_v3.jsonl", "max_tokens": 300, "out": "results/connect6/early_v3_list_v2scan_2000.jsonl"}
+e001 diagonal block ['I14', 'H10']  -
+e002 diagonal block ['J11', 'J10']  -
+e003 diagonal block ['K9', 'G13']  -
+e004 diagonal block ['K9', 'Q15']  SOLVED
+e005 diagonal block ['E8', 'J14']  -
+e006 diagonal block ['H7', 'O15']  -
+e007 diagonal block ['M6', 'H11'] H11 已有棋子 -
+e008 diagonal block ['J13', 'J12']  -
+e009 diagonal block ['J6', 'J6'] 重複座標 -
+e010 diagonal block ['J10', 'J11']  -
+e011 diagonal block ['J11', 'J9']  -
+e012 diagonal block ['G6', 'M12']  SOLVED
+e013 diagonal block ['K7', 'E13']  SOLVED
+e014 diagonal block ['F14', 'F13']  -
+e015 diagonal block ['J12', 'I11']  -
+e016 diagonal block ['J12', 'J11']  -
+e017 diagonal block ['H4', 'O11']  -
+e018 diagonal block ['J10', 'E15']  SOLVED
+e019 diagonal block ['J14', 'J16']  -
+e020 diagonal block ['J11', 'J10']  -
+e021 diagonal block ['H4', 'O11']  -
+e022 diagonal block ['J11', 'J13']  -
+e023 diagonal block ['P10', 'P9']  -
+e024 diagonal block ['M6', 'G12']  SOLVED
+e025 diagonal block ['L6', 'I7']  -
+e026 diagonal block ['J6', 'J7']  -
+e027 diagonal block ['I11', 'I10']  -
+e028 diagonal block ['G7', 'M13']  SOLVED
+e029 diagonal block ['N6', 'I11'] I11 已有棋子 -
+e030 diagonal block ['J12', 'J11']  -
+e031 diagonal block ['I9', 'I11']  -
+e032 diagonal block ['J6', 'J8']  -
+e033 diagonal block ['J13', 'J14']  -
+e034 diagonal block ['K11', 'K9']  -
+e035 diagonal block ['L4', 'G9'] G9 已有棋子 -
+e036 diagonal block ['N5', 'H11']  SOLVED
+e037 diagonal block ['E9', 'K15']  SOLVED
+e038 diagonal block ['K4', 'F9'] F9 已有棋子 -
+e039 diagonal block ['J10', 'J9']  -
+e040 diagonal block ['L11', 'I12']  -
+e041 diagonal block ['F4', 'L10']  SOLVED
+e042 diagonal block ['M6', 'H10'] H10 已有棋子 -
+e043 diagonal block ['N8', 'I14']  -
+e044 diagonal block ['J14', 'J15']  -
+e045 diagonal block ['L13', 'L12']  -
+e046 diagonal block ['J14', 'J15']  -
+e047 diagonal block ['H9', 'M14'] M14 已有棋子 -
+e048 diagonal block ['J9', 'J11']  -
+e049 diagonal block ['J15', 'J16']  -
+e050 diagonal block ['L12', 'L11']  -
+e051 diagonal block ['J5', 'E10']  SOLVED
+e052 diagonal block ['I10', 'H10']  -
+e053 diagonal block ['O8', 'I14']  SOLVED
+e054 diagonal block ['O6', 'I12']  SOLVED
+e055 diagonal block ['N11', 'N9']  -
+e056 diagonal block ['O7', 'I14']  -
+e057 diagonal block ['O3', 'I9']  SOLVED
+e058 diagonal block ['J10', 'J8']  -
+e059 diagonal block ['H5', 'O12']  -
+e060 diagonal block ['K7', 'E14']  -
+e061 diagonal block ['J11', 'J13']  -
+e062 diagonal block ['I5', 'C11']  SOLVED
+e063 diagonal block ['J11', 'J10']  -
+e064 diagonal block ['G6', 'M12']  SOLVED
+e065 diagonal block ['M8', 'G14']  SOLVED
+e066 diagonal block ['J13', 'J12']  -
+e067 diagonal block ['D4', 'J10'] J10 已有棋子 -
+e068 diagonal block ['J12', 'J14']  -
+e069 diagonal block ['J12', 'J14']  -
+e070 diagonal block ['K8', 'E14']  SOLVED
+e071 diagonal block ['K6', 'K8']  -
+e072 diagonal block ['O10', 'O9']  -
+e073 diagonal block ['I11', 'I13']  -
+e074 diagonal block ['J14', 'J13']  -
+e075 diagonal block ['K5', 'F10'] F10 已有棋子 -
+e076 diagonal block ['L11', 'L12']  -
+e077 diagonal block ['J11', 'J10']  -
+e078 diagonal block ['J10', 'J13']  -
+e079 diagonal block ['J10', 'J8']  -
+e080 diagonal block ['I10', 'O16'] I10 已有棋子 -
+e081 diagonal block ['J14', 'J16']  -
+e082 diagonal block ['F8', 'L13']  -
+e083 diagonal block ['N6', 'I11'] I11 已有棋子 -
+e084 diagonal block ['J11', 'J9']  -
+e085 diagonal block ['J13', 'J12']  -
+e086 diagonal block ['J13', 'J12']  -
+e087 diagonal block ['L14', 'L12']  -
+e088 diagonal block ['J6', 'J7']  -
+e089 diagonal block ['J9', 'E14']  SOLVED
+e090 diagonal block ['I13', 'I12']  -
+e091 diagonal block ['J6', 'J7']  -
+e092 diagonal block ['H5', 'N11']  SOLVED
+e093 diagonal block ['I11', 'I13']  -
+e094 diagonal block ['E10', 'J14'] J14 已有棋子 -
+e095 diagonal block ['J13', 'J12']  -
+e096 diagonal block ['L14', 'L11']  -
+e097 diagonal block ['K9', 'C17']  -
+e098 diagonal block ['G9', 'M11'] M11 已有棋子 -
+e099 diagonal block ['N4', 'H10']  SOLVED
+e100 diagonal block ['O6', 'I12']  -
+e101 straight block ['J6', 'J12']  SOLVED
+e102 straight block ['M6', 'M12']  SOLVED
+e103 straight block ['D12', 'K12']  -
+e104 straight block ['L10', 'J12']  SOLVED
+e105 straight block ['I8', 'I14']  SOLVED
+e106 straight block ['F13', 'L13']  SOLVED
+e107 straight block ['K5', 'K11']  SOLVED
+e108 straight block ['J11', 'N11']  SOLVED
+e109 straight block ['K9', 'K15']  SOLVED
+e110 straight block ['M9', 'M15']  SOLVED
+e111 straight block ['H11', 'J11']  SOLVED
+e112 straight block ['H10', 'O10']  -
+e113 straight block ['J13', 'J14']  -
+e114 straight block ['J11', 'J9']  -
+e115 straight block ['H9', 'N9']  SOLVED
+e116 straight block ['H12', 'O12']  -
+e117 straight block ['E12', 'K12']  SOLVED
+e118 straight block ['M8', 'K10']  SOLVED
+e119 straight block ['I9', 'J9']  SOLVED
+e120 straight block ['I8', 'I14']  SOLVED
+e121 straight block ['L6', 'L12']  SOLVED
+e122 straight block ['F11', 'L11']  SOLVED
+e123 straight block ['I7', 'I13']  SOLVED
+e124 straight block ['I8', 'H8']  -
+e125 straight block ['H7', 'M7']  SOLVED
+e126 straight block ['L5', 'L11']  SOLVED
+e127 straight block ['K11', 'L12']  SOLVED
+e128 straight block ['H13', 'I13']  SOLVED
+e129 straight block ['L10', 'L15'] L10 已有棋子 -
+e130 straight block ['H13', 'M13']  SOLVED
+e131 straight block ['E11', 'K11'] K11 已有棋子 -
+e132 straight block ['F12', 'L12']  SOLVED
+e133 straight block ['J12', 'J14']  -
+e134 straight block ['H11', 'M17'] H11 已有棋子 -
+e135 straight block ['H5', 'H11']  SOLVED
+e136 straight block ['J5', 'J10']  SOLVED
+e137 straight block ['J9', 'J10']  -
+e138 straight block ['I13', 'P13']  -
+e139 straight block ['I6', 'I12']  SOLVED
+e140 straight block ['H12', 'N12']  SOLVED
+e141 straight block ['G6', 'G12']  SOLVED
+e142 straight block ['I13', 'I14']  -
+e143 straight block ['J4', 'J9']  SOLVED
+e144 straight block ['H7', 'N7']  SOLVED
+e145 straight block ['F13', 'L13']  SOLVED
+e146 straight block ['K6', 'K12']  SOLVED
+e147 straight block ['H9', 'N9']  SOLVED
+e148 straight block ['H9', 'M9']  SOLVED
+e149 straight block ['H13', 'N13']  SOLVED
+e150 straight block ['G13', 'L13']  SOLVED
+e151 opening quiet ['J9', 'J10']  SOLVED
+e152 opening quiet ['H10', 'H13']  SOLVED
+e153 opening quiet ['J6', 'J12']  SOLVED
+e154 opening quiet ['I10', 'I8']  SOLVED
+e155 opening quiet ['J11', 'J10']  SOLVED
+e156 opening quiet ['K11', 'K9']  SOLVED
+e157 opening quiet ['J10', 'J9']  SOLVED
+e158 opening quiet ['J10', 'J9']  SOLVED
+e159 opening quiet ['J12', 'J10']  SOLVED
+e160 opening quiet ['L13', 'L12']  SOLVED
+e161 opening quiet ['I14', 'I15']  SOLVED
+e162 opening quiet ['L9', 'L7']  SOLVED
+e163 opening quiet ['J11', 'J10']  SOLVED
+e164 opening quiet ['J14', 'J13']  SOLVED
+e165 opening quiet ['J11', 'J9']  SOLVED
+e166 opening quiet ['J14', 'J16']  SOLVED
+e167 opening quiet ['I10', 'H11']  SOLVED
+e168 opening quiet ['I11', 'I9']  SOLVED
+e169 opening quiet ['J11', 'J10']  SOLVED
+e170 opening quiet ['J4', 'J5']  SOLVED
+e171 opening quiet ['J13', 'J11']  SOLVED
+e172 opening quiet ['K11', 'K9']  SOLVED
+e173 opening quiet ['L7', 'L13']  SOLVED
+e174 opening quiet ['J12', 'J10']  SOLVED
+e175 opening quiet ['J13', 'J12']  SOLVED
+e176 opening quiet ['K13', 'K12']  SOLVED
+e177 opening quiet ['L13', 'L12']  SOLVED
+e178 opening quiet ['L13', 'L12']  SOLVED
+e179 opening quiet ['J11', 'J13']  -
+e180 opening quiet ['F14', 'F13']  SOLVED
+e181 opening quiet ['N5', 'J9']  SOLVED
+e182 opening quiet ['L12', 'J12']  SOLVED
+e183 opening quiet ['L13', 'I10']  SOLVED
+e184 opening quiet ['J11', 'J9']  SOLVED
+e185 opening quiet ['I11', 'I10']  SOLVED
+e186 opening quiet ['K10', 'K9']  SOLVED
+e187 opening quiet ['J11', 'J10']  SOLVED
+e188 opening quiet ['J12', 'J11']  SOLVED
+e189 opening quiet ['I13', 'I14']  SOLVED
+e190 opening quiet ['G10', 'M8']  SOLVED
+e191 opening quiet ['I12', 'I14']  SOLVED
+e192 opening quiet ['D7', 'D6']  SOLVED
+e193 opening quiet ['K10', 'K14']  SOLVED
+e194 opening quiet ['H11', 'H13']  SOLVED
+e195 opening quiet ['J5', 'J9']  SOLVED
+e196 opening quiet ['I6', 'I9'] I9 已有棋子 -
+e197 opening quiet ['J11', 'J10']  SOLVED
+e198 opening quiet ['F10', 'F12']  SOLVED
+e199 opening quiet ['I11', 'I9']  SOLVED
+e200 opening quiet ['J10', 'H10']  SOLVED
+diagonal 20/100  straight 37/50  opening 48/50
+tactical 57/150  all 105/200  illegal 17/200  scan correct 123/200
+total 1014 s, peak memory 15.3 GB

@@ -1,0 +1,24 @@
+Trainable parameters: 0.108% (29.182M/26895.994M)
+tokens per example: 376
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m   1[0m    [1;35mval[0m [1m1.607[0m    [38;5;244m151.76s[0m
+VAL {"iteration": 0, "val_loss": 1.6066, "val_time": 151.7614}
+  [38;5;244m  50[0m    [1;32m0.399 ▼[0m    [1m    5[0m    [38;5;244m  4.8k[0m
+{"iteration": 50, "train_loss": 0.3987, "learning_rate": 0.0001, "iterations_per_second": 0.0482, "tokens_per_second": 4.647, "trained_tokens": 4824, "peak_memory": 43.339, "elapsed_s": 1190}
+  [38;5;244m 100[0m    [1;32m0.155 ▼[0m    [1m    4[0m    [38;5;244m  9.7k[0m
+{"iteration": 100, "train_loss": 0.1547, "learning_rate": 0.0001, "iterations_per_second": 0.04, "tokens_per_second": 3.8966, "trained_tokens": 9691, "peak_memory": 43.339, "elapsed_s": 2439}
+  [38;5;244m 150[0m    [1;32m0.117 ▼[0m    [1m    8[0m    [38;5;244m 14.8k[0m
+{"iteration": 150, "train_loss": 0.1171, "learning_rate": 0.0001, "iterations_per_second": 0.0776, "tokens_per_second": 7.8643, "trained_tokens": 14757, "peak_memory": 43.339, "elapsed_s": 3084}
+  [38;5;244m 200[0m    [1;33m0.129 ▲[0m    [1m    7[0m    [38;5;244m 19.5k[0m
+{"iteration": 200, "train_loss": 0.1292, "learning_rate": 0.0001, "iterations_per_second": 0.0775, "tokens_per_second": 7.3046, "trained_tokens": 19472, "peak_memory": 43.339, "elapsed_s": 3729}
+[1;34mtrain[0m [34m███[0m[34m▏[0m[38;5;244m░░░░░░░░░░░░░░░░░░░░░░░░░░[0m [1;34m 11%[0m [38;5;244m·[0m [1;34m  212[0m[38;5;244m/2,000[0m
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "connect6/train_lora.py", line 123, in <module>
+    main()
+  File "connect6/train_lora.py", line 111, in main
+    train(
+  File ".venv-mlx/lib/python3.12/site-packages/mlx_lm/tuner/trainer.py", line 331, in train
+    mx.eval(state, losses, n_tokens, grad_accum)
+RuntimeError: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory).

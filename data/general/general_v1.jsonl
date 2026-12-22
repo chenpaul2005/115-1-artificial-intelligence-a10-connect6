@@ -1,0 +1,50 @@
+{"id": "g01", "category": "常識", "question": "臺灣最高的山是哪一座？", "answers": ["玉山"]}
+{"id": "g02", "category": "常識", "question": "水的化學式是什麼？", "answers": ["H2O", "H_2O", "H₂O"]}
+{"id": "g03", "category": "常識", "question": "太陽系中最大的行星是哪一顆？", "answers": ["木星"]}
+{"id": "g04", "category": "常識", "question": "植物行光合作用時，主要吸收哪一種氣體？", "answers": ["二氧化碳", "CO2", "CO_2", "CO₂"]}
+{"id": "g05", "category": "常識", "question": "日本的首都是哪一個城市？", "answers": ["東京"]}
+{"id": "g06", "category": "常識", "question": "一個標準的西洋棋棋盤共有幾個格子？", "answers": ["64", "六十四"]}
+{"id": "g07", "category": "常識", "question": "人體血液中負責運送氧氣的是哪一種血球？", "answers": ["紅血球"]}
+{"id": "g08", "category": "常識", "question": "地球繞太陽公轉一圈大約需要多少天？", "answers": ["365", "365.25", "365.24", "365.2422", "365.256", "三百六十五"]}
+{"id": "g09", "category": "常識", "question": "聲音能不能在真空中傳播？", "answers": ["不能", "無法", "不可以", "不行", "不會"]}
+{"id": "g10", "category": "常識", "question": "攝氏 0 度等於華氏幾度？", "answers": ["32", "三十二"]}
+{"id": "g11", "category": "數學", "question": "17 乘以 23 等於多少？", "answers": ["391"]}
+{"id": "g12", "category": "數學", "question": "144 的平方根是多少？", "answers": ["12", "十二"]}
+{"id": "g13", "category": "數學", "question": "2 的 10 次方是多少？", "answers": ["1024"]}
+{"id": "g14", "category": "數學", "question": "200 的 15% 是多少？", "answers": ["30", "三十"]}
+{"id": "g15", "category": "數學", "question": "三角形的三個內角和是幾度？", "answers": ["180"]}
+{"id": "g16", "category": "數學", "question": "從 1 加到 100 的總和是多少？", "answers": ["5050"]}
+{"id": "g17", "category": "數學", "question": "一個長方形長 8 公分、寬 5 公分，面積是多少平方公分？", "answers": ["40", "四十"]}
+{"id": "g18", "category": "數學", "question": "分數 3/4 換算成小數是多少？", "answers": ["0.75"]}
+{"id": "g19", "category": "數學", "question": "小於 20 的最大質數是多少？", "answers": ["19", "十九"]}
+{"id": "g20", "category": "數學", "question": "解方程式 2x + 6 = 20，x 等於多少？", "answers": ["7", "七"]}
+{"id": "g21", "category": "邏輯推理", "question": "小明比小華高，小華比小美高。三個人當中誰最矮？", "answers": ["小美"]}
+{"id": "g22", "category": "邏輯推理", "question": "今天是星期三，10 天後是星期幾？", "answers": ["星期六", "週六", "禮拜六", "周六"]}
+{"id": "g23", "category": "邏輯推理", "question": "數列 2、4、8、16 的下一個數是多少？", "answers": ["32", "三十二"]}
+{"id": "g24", "category": "邏輯推理", "question": "所有的貓都是動物，咪咪是一隻貓。根據這兩句話，咪咪屬於「動物」還是「植物」？", "answers": ["動物"]}
+{"id": "g25", "category": "邏輯推理", "question": "一打雞蛋有 12 顆，三打半共有幾顆？", "answers": ["42", "四十二"]}
+{"id": "g26", "category": "邏輯推理", "question": "爸爸今年 40 歲，兒子今年 10 歲。幾年後爸爸的年齡剛好是兒子的 3 倍？", "answers": ["5", "五"]}
+{"id": "g27", "category": "邏輯推理", "question": "袋子裡有 3 顆紅球和 2 顆藍球，隨機拿出一顆，拿到紅球的機率是多少？", "answers": ["3/5", "0.6", "60%", "五分之三", "frac{3}{5}"]}
+{"id": "g28", "category": "邏輯推理", "question": "甲、乙、丙三人賽跑。甲不是最後一名，乙比甲快。誰是最後一名？", "answers": ["丙"]}
+{"id": "g29", "category": "邏輯推理", "question": "一根繩子剪 3 刀，會變成幾段？", "answers": ["4", "四"]}
+{"id": "g30", "category": "邏輯推理", "question": "如果所有 A 都是 B，而且所有 B 都是 C，那麼所有 A 都是什麼？請回答一個字母。", "answers": ["C"]}
+{"id": "g31", "category": "語文", "question": "成語「畫蛇添足」比喻什麼？", "answers": ["多餘", "多此一舉", "不必要", "弄巧成拙"]}
+{"id": "g32", "category": "語文", "question": "「上升」的反義詞是什麼？", "answers": ["下降"]}
+{"id": "g33", "category": "語文", "question": "英文單字 apple 的中文意思是什麼？", "answers": ["蘋果"]}
+{"id": "g34", "category": "語文", "question": "請把「謝謝你」翻譯成英文。", "answers": ["thank"]}
+{"id": "g35", "category": "語文", "question": "成語填空：「一石二＿」，空格裡是哪一個字？", "answers": ["鳥"]}
+{"id": "g36", "category": "語文", "question": "「他昨天去圖書館借了三本書。」這句話的主詞是什麼？", "answers": ["他"]}
+{"id": "g37", "category": "語文", "question": "請舉出一個「快樂」的同義詞。", "answers": ["高興", "開心", "愉快", "喜悅", "歡樂", "歡喜", "愉悅", "快活", "歡欣", "欣喜", "喜樂"]}
+{"id": "g38", "category": "語文", "question": "請把英文句子 \"I like cats.\" 翻譯成中文。", "answers": ["喜歡貓", "愛貓"]}
+{"id": "g39", "category": "語文", "question": "唐詩「春眠不覺曉」的下一句是什麼？", "answers": ["處處聞啼鳥"]}
+{"id": "g40", "category": "語文", "question": "「床前明月光，疑是地上霜」這首詩的作者是誰？", "answers": ["李白"]}
+{"id": "g41", "category": "程式與 AI", "question": "Python 中 len(\"hello\") 的結果是多少？", "answers": ["5", "五"]}
+{"id": "g42", "category": "程式與 AI", "question": "二進位數 1010 換算成十進位是多少？", "answers": ["10", "十"]}
+{"id": "g43", "category": "程式與 AI", "question": "HTTP 狀態碼 404 代表什麼意思？", "answers": ["找不到", "notfound", "不存在", "未找到"]}
+{"id": "g44", "category": "程式與 AI", "question": "在機器學習中，模型在訓練資料上表現很好、在新資料上卻表現很差，這種現象叫什麼？", "answers": ["過度擬合", "過擬合", "overfitting", "過度配適", "過適"]}
+{"id": "g45", "category": "程式與 AI", "question": "Python 中 3 // 2 的結果是多少？", "answers": ["1"]}
+{"id": "g46", "category": "程式與 AI", "question": "1 個位元組（byte）等於幾個位元（bit）？", "answers": ["8", "八"]}
+{"id": "g47", "category": "程式與 AI", "question": "在 Python 中，用哪一個關鍵字定義函式？", "answers": ["def"]}
+{"id": "g48", "category": "程式與 AI", "question": "資料結構中，「後進先出」的結構叫什麼？", "answers": ["堆疊", "stack", "棧"]}
+{"id": "g49", "category": "程式與 AI", "question": "LLM 是哪三個英文單字的縮寫？", "answers": ["largelanguagemodel"]}
+{"id": "g50", "category": "程式與 AI", "question": "合併排序（merge sort）的平均時間複雜度是多少？請用大 O 表示。", "answers": ["nlogn", "nlog(n)", "nlog_2n", "nlog2n"]}

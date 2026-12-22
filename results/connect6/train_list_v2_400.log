@@ -1,0 +1,55 @@
+Trainable parameters: 0.108% (29.182M/26895.994M)
+tokens per example: 341
+  [1miter   train_loss     tok/s     tokens[0m
+  [38;5;244m   1[0m    [1;35mval[0m [1m2.196[0m    [38;5;244m122.59s[0m
+VAL {"iteration": 0, "val_loss": 2.1961, "val_time": 122.5942}
+  [38;5;244m  20[0m    [1;32m0.794 ▼[0m    [1m    6[0m    [38;5;244m  1.2k[0m
+{"iteration": 20, "train_loss": 0.7942, "learning_rate": 0.0001, "iterations_per_second": 0.1077, "tokens_per_second": 6.2203, "trained_tokens": 1155, "peak_memory": 31.2309, "elapsed_s": 308}
+  [38;5;244m  40[0m    [1;32m0.399 ▼[0m    [1m    7[0m    [38;5;244m  2.2k[0m
+{"iteration": 40, "train_loss": 0.3986, "learning_rate": 0.0001, "iterations_per_second": 0.1259, "tokens_per_second": 6.8608, "trained_tokens": 2245, "peak_memory": 41.4081, "elapsed_s": 467}
+  [38;5;244m  60[0m    [1;32m0.247 ▼[0m    [1m    9[0m    [38;5;244m  3.5k[0m
+{"iteration": 60, "train_loss": 0.2468, "learning_rate": 0.0001, "iterations_per_second": 0.1358, "tokens_per_second": 8.5488, "trained_tokens": 3504, "peak_memory": 43.3389, "elapsed_s": 615}
+  [38;5;244m  80[0m    [1;33m0.268 ▲[0m    [1m    8[0m    [38;5;244m  4.6k[0m
+{"iteration": 80, "train_loss": 0.2677, "learning_rate": 0.0001, "iterations_per_second": 0.1429, "tokens_per_second": 8.1015, "trained_tokens": 4638, "peak_memory": 45.2706, "elapsed_s": 755}
+  [38;5;244m 100[0m    [1;35mval[0m [1m0.230[0m    [38;5;244m109.67s[0m
+VAL {"iteration": 99, "val_loss": 0.2303, "val_time": 109.6675}
+  [38;5;244m 100[0m    [1;32m0.200 ▼[0m    [1m   10[0m    [38;5;244m  5.8k[0m
+{"iteration": 100, "train_loss": 0.2003, "learning_rate": 0.0001, "iterations_per_second": 0.1806, "tokens_per_second": 10.4454, "trained_tokens": 5795, "peak_memory": 45.2706, "elapsed_s": 975}
+  [38;5;244m 120[0m    [1;33m0.221 ▲[0m    [1m    9[0m    [38;5;244m  7.0k[0m
+{"iteration": 120, "train_loss": 0.2209, "learning_rate": 0.0001, "iterations_per_second": 0.139, "tokens_per_second": 8.5497, "trained_tokens": 7025, "peak_memory": 45.2706, "elapsed_s": 1119}
+  [38;5;244m 140[0m    [1;33m0.223 ▲[0m    [1m   11[0m    [38;5;244m  8.3k[0m
+{"iteration": 140, "train_loss": 0.2231, "learning_rate": 0.0001, "iterations_per_second": 0.1725, "tokens_per_second": 11.0771, "trained_tokens": 8309, "peak_memory": 45.2706, "elapsed_s": 1235}
+  [38;5;244m 160[0m    [1;32m0.216 ▼[0m    [1m   11[0m    [38;5;244m  9.6k[0m
+{"iteration": 160, "train_loss": 0.2156, "learning_rate": 0.0001, "iterations_per_second": 0.1663, "tokens_per_second": 10.8832, "trained_tokens": 9618, "peak_memory": 45.2706, "elapsed_s": 1355}
+  [38;5;244m 180[0m    [1;32m0.177 ▼[0m    [1m    8[0m    [38;5;244m 10.8k[0m
+{"iteration": 180, "train_loss": 0.1765, "learning_rate": 0.0001, "iterations_per_second": 0.1435, "tokens_per_second": 8.4831, "trained_tokens": 10800, "peak_memory": 45.2706, "elapsed_s": 1494}
+  [38;5;244m 200[0m    [1;35mval[0m [1m0.192[0m    [38;5;244m110.90s[0m
+VAL {"iteration": 199, "val_loss": 0.1917, "val_time": 110.9015}
+  [38;5;244m 200[0m    [1;33m0.209 ▲[0m    [1m    9[0m    [38;5;244m 12.0k[0m
+{"iteration": 200, "train_loss": 0.2086, "learning_rate": 0.0001, "iterations_per_second": 0.156, "tokens_per_second": 9.0658, "trained_tokens": 11962, "peak_memory": 45.2706, "elapsed_s": 1734}
+  [38;5;244m 220[0m    [1;32m0.169 ▼[0m    [1m   10[0m    [38;5;244m 13.1k[0m
+{"iteration": 220, "train_loss": 0.1694, "learning_rate": 0.0001, "iterations_per_second": 0.1701, "tokens_per_second": 9.8639, "trained_tokens": 13122, "peak_memory": 45.2706, "elapsed_s": 1851}
+  [38;5;244m 240[0m    [1;32m0.168 ▼[0m    [1m    8[0m    [38;5;244m 14.2k[0m
+{"iteration": 240, "train_loss": 0.1684, "learning_rate": 0.0001, "iterations_per_second": 0.1527, "tokens_per_second": 8.2831, "trained_tokens": 14207, "peak_memory": 45.2706, "elapsed_s": 1982}
+  [38;5;244m 260[0m    [1;33m0.219 ▲[0m    [1m    7[0m    [38;5;244m 15.4k[0m
+{"iteration": 260, "train_loss": 0.2186, "learning_rate": 0.0001, "iterations_per_second": 0.1262, "tokens_per_second": 7.4914, "trained_tokens": 15394, "peak_memory": 45.2706, "elapsed_s": 2141}
+  [38;5;244m 280[0m    [1;32m0.197 ▼[0m    [1m    9[0m    [38;5;244m 16.6k[0m
+{"iteration": 280, "train_loss": 0.1975, "learning_rate": 0.0001, "iterations_per_second": 0.1514, "tokens_per_second": 9.0628, "trained_tokens": 16591, "peak_memory": 45.2706, "elapsed_s": 2273}
+  [38;5;244m 300[0m    [1;35mval[0m [1m0.173[0m    [38;5;244m118.02s[0m
+VAL {"iteration": 299, "val_loss": 0.1731, "val_time": 118.0187}
+  [38;5;244m 300[0m    [1;32m0.172 ▼[0m    [1m    9[0m    [38;5;244m 17.8k[0m
+{"iteration": 300, "train_loss": 0.1722, "learning_rate": 0.0001, "iterations_per_second": 0.1507, "tokens_per_second": 9.2509, "trained_tokens": 17819, "peak_memory": 45.2706, "elapsed_s": 2523}
+  [38;5;244m 320[0m    [1;33m0.179 ▲[0m    [1m   10[0m    [38;5;244m 19.0k[0m
+{"iteration": 320, "train_loss": 0.1785, "learning_rate": 0.0001, "iterations_per_second": 0.1595, "tokens_per_second": 9.8007, "trained_tokens": 19048, "peak_memory": 45.2706, "elapsed_s": 2649}
+  [38;5;244m 340[0m    [1;32m0.165 ▼[0m    [1m    9[0m    [38;5;244m 20.3k[0m
+{"iteration": 340, "train_loss": 0.1652, "learning_rate": 0.0001, "iterations_per_second": 0.1435, "tokens_per_second": 8.7156, "trained_tokens": 20263, "peak_memory": 45.2706, "elapsed_s": 2788}
+  [38;5;244m 360[0m    [1;32m0.162 ▼[0m    [1m   10[0m    [38;5;244m 21.5k[0m
+{"iteration": 360, "train_loss": 0.1619, "learning_rate": 0.0001, "iterations_per_second": 0.1636, "tokens_per_second": 10.4535, "trained_tokens": 21541, "peak_memory": 45.2706, "elapsed_s": 2911}
+  [38;5;244m 380[0m    [1;32m0.135 ▼[0m    [1m    8[0m    [38;5;244m 22.7k[0m
+{"iteration": 380, "train_loss": 0.1352, "learning_rate": 0.0001, "iterations_per_second": 0.1337, "tokens_per_second": 7.6299, "trained_tokens": 22682, "peak_memory": 45.2706, "elapsed_s": 3060}
+  [38;5;244m 400[0m    [1;35mval[0m [1m0.177[0m    [38;5;244m114.77s[0m
+VAL {"iteration": 399, "val_loss": 0.1765, "val_time": 114.7719}
+  [38;5;244m 400[0m    [1;33m0.173 ▲[0m    [1m   10[0m    [38;5;244m 23.9k[0m
+{"iteration": 400, "train_loss": 0.1731, "learning_rate": 0.0001, "iterations_per_second": 0.1637, "tokens_per_second": 9.8816, "trained_tokens": 23889, "peak_memory": 45.2706, "elapsed_s": 3297}
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m  400[0m[38;5;244m/400[0m
+total 3305s, peak memory 45.3 GB

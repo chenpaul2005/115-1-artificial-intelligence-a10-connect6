@@ -1,0 +1,1 @@
+{"game": ["heuristic", 0], "answers": {"a9ece845056021d9e60723e017d51b1ba1323e316a6770a6bbec37f0f676b41f": {"output": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 I12、I13 發展我方的連線並限制對手。\n落子：I12 I13", "changes": [], "forced_line": null}}}

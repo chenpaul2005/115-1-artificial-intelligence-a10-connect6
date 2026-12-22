@@ -1,0 +1,1 @@
+settings: {"data": "data/connect6/dev_v2.jsonl", "fmt": "compact", "modes": ["A", "B"], "model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/dir_v42scan_2000", "max_tokens": 300, "out": "results/connect6/v43/dev.jsonl"}

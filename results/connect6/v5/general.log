@@ -1,0 +1,1 @@
+settings: {"questions": "data/general/general_v1.jsonl", "model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/dir_v5scan_2000", "max_tokens": 300, "out": "results/connect6/v5/general.jsonl"}

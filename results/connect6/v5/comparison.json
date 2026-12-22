@@ -1,0 +1,866 @@
+{
+  "V4.3A": {
+    "test_total": [
+      395,
+      500
+    ],
+    "test_win": [
+      84,
+      100
+    ],
+    "test_masked": [
+      14,
+      500
+    ],
+    "test_overrides": [
+      0,
+      500
+    ],
+    "test_illegal": [
+      0,
+      500
+    ],
+    "test_block": [
+      94,
+      100
+    ],
+    "test_block2": [
+      79,
+      100
+    ],
+    "test_race": [
+      70,
+      100
+    ],
+    "test_force": [
+      68,
+      100
+    ],
+    "dev_solved": [
+      219,
+      300
+    ],
+    "dev_tactical": [
+      190,
+      267
+    ],
+    "dev_masked": [
+      42,
+      300
+    ],
+    "dev_overrides": [
+      0,
+      300
+    ],
+    "dev_illegal": [
+      0,
+      300
+    ],
+    "early_v3_solved": [
+      192,
+      200
+    ],
+    "early_masked": [
+      6,
+      200
+    ],
+    "early_overrides": [
+      0,
+      200
+    ],
+    "early_illegal": [
+      0,
+      200
+    ],
+    "random_wins": [
+      40,
+      40
+    ],
+    "random_draws": [
+      0,
+      40
+    ],
+    "random_wins_with_override": [
+      0,
+      40
+    ],
+    "heuristic_wins": [
+      0,
+      40
+    ],
+    "heuristic_draws": [
+      0,
+      40
+    ],
+    "heuristic_wins_with_override": [
+      0,
+      40
+    ],
+    "search_wins": [
+      0,
+      40
+    ],
+    "search_draws": [
+      0,
+      40
+    ],
+    "search_wins_with_override": [
+      0,
+      40
+    ],
+    "before_repair_illegal": [
+      0,
+      620
+    ],
+    "before_repair_blockable": [
+      296,
+      347
+    ],
+    "before_repair_win": [
+      0,
+      6
+    ],
+    "threat_from_quiet_legal": [
+      11,
+      239
+    ],
+    "nonrandom_masked": [
+      124,
+      620
+    ],
+    "nonrandom_win_overrides": [
+      0,
+      620
+    ],
+    "nonrandom_block_overrides": [
+      0,
+      620
+    ],
+    "all_overrides": [
+      0,
+      933
+    ],
+    "general": [
+      50,
+      50
+    ]
+  },
+  "V5": {
+    "test_total": [
+      382,
+      500
+    ],
+    "test_win": [
+      87,
+      100
+    ],
+    "test_masked": [
+      19,
+      500
+    ],
+    "test_overrides": [
+      0,
+      500
+    ],
+    "test_illegal": [
+      0,
+      500
+    ],
+    "test_block": [
+      96,
+      100
+    ],
+    "test_block2": [
+      77,
+      100
+    ],
+    "test_race": [
+      82,
+      100
+    ],
+    "test_force": [
+      40,
+      100
+    ],
+    "dev_solved": [
+      211,
+      300
+    ],
+    "dev_tactical": [
+      184,
+      267
+    ],
+    "dev_masked": [
+      30,
+      300
+    ],
+    "dev_overrides": [
+      0,
+      300
+    ],
+    "dev_illegal": [
+      0,
+      300
+    ],
+    "early_v3_solved": [
+      190,
+      200
+    ],
+    "early_masked": [
+      3,
+      200
+    ],
+    "early_overrides": [
+      0,
+      200
+    ],
+    "early_illegal": [
+      0,
+      200
+    ],
+    "random_wins": [
+      40,
+      40
+    ],
+    "random_draws": [
+      0,
+      40
+    ],
+    "random_wins_with_override": [
+      0,
+      40
+    ],
+    "heuristic_wins": [
+      1,
+      40
+    ],
+    "heuristic_draws": [
+      0,
+      40
+    ],
+    "heuristic_wins_with_override": [
+      0,
+      40
+    ],
+    "search_wins": [
+      0,
+      40
+    ],
+    "search_draws": [
+      0,
+      40
+    ],
+    "search_wins_with_override": [
+      0,
+      40
+    ],
+    "before_repair_illegal": [
+      0,
+      605
+    ],
+    "before_repair_blockable": [
+      260,
+      319
+    ],
+    "before_repair_win": [
+      1,
+      11
+    ],
+    "threat_from_quiet_legal": [
+      26,
+      257
+    ],
+    "nonrandom_masked": [
+      66,
+      605
+    ],
+    "nonrandom_win_overrides": [
+      0,
+      605
+    ],
+    "nonrandom_block_overrides": [
+      0,
+      605
+    ],
+    "all_overrides": [
+      0,
+      761
+    ],
+    "random_first_threat": [
+      40,
+      40
+    ],
+    "random_counter_when_one_suffices": [
+      0,
+      0
+    ],
+    "random_final_move_overridden_in_wins": [
+      0,
+      40
+    ],
+    "random_black_wins": [
+      20,
+      20
+    ],
+    "random_white_wins": [
+      20,
+      20
+    ],
+    "heuristic_first_threat": [
+      1,
+      40
+    ],
+    "heuristic_counter_when_one_suffices": [
+      13,
+      54
+    ],
+    "heuristic_final_move_overridden_in_wins": [
+      0,
+      1
+    ],
+    "heuristic_black_wins": [
+      1,
+      20
+    ],
+    "heuristic_white_wins": [
+      0,
+      20
+    ],
+    "search_first_threat": [
+      1,
+      40
+    ],
+    "search_counter_when_one_suffices": [
+      7,
+      30
+    ],
+    "search_final_move_overridden_in_wins": [
+      0,
+      0
+    ],
+    "search_black_wins": [
+      0,
+      20
+    ],
+    "search_white_wins": [
+      0,
+      20
+    ],
+    "all_attack_overrides": [
+      0,
+      761
+    ],
+    "all_counter_overrides": [
+      0,
+      761
+    ],
+    "all_develop_overrides": [
+      0,
+      761
+    ],
+    "all_chain_overrides": [
+      0,
+      761
+    ],
+    "all_force_overrides": [
+      0,
+      761
+    ],
+    "all_prevent_overrides": [
+      0,
+      761
+    ],
+    "all_win_overrides": [
+      0,
+      761
+    ],
+    "all_block_overrides": [
+      0,
+      761
+    ],
+    "general": [
+      50,
+      50
+    ]
+  },
+  "V4.5": {
+    "test_total": [
+      500,
+      500
+    ],
+    "test_win": [
+      100,
+      100
+    ],
+    "test_masked": [
+      14,
+      500
+    ],
+    "test_overrides": [
+      164,
+      500
+    ],
+    "test_illegal": [
+      0,
+      500
+    ],
+    "test_block": [
+      100,
+      100
+    ],
+    "test_block2": [
+      100,
+      100
+    ],
+    "test_race": [
+      100,
+      100
+    ],
+    "test_force": [
+      100,
+      100
+    ],
+    "dev_solved": [
+      296,
+      300
+    ],
+    "dev_tactical": [
+      267,
+      267
+    ],
+    "dev_masked": [
+      42,
+      300
+    ],
+    "dev_overrides": [
+      149,
+      300
+    ],
+    "dev_illegal": [
+      0,
+      300
+    ],
+    "early_v3_solved": [
+      199,
+      200
+    ],
+    "early_masked": [
+      6,
+      200
+    ],
+    "early_overrides": [
+      88,
+      200
+    ],
+    "early_illegal": [
+      0,
+      200
+    ],
+    "random_wins": [
+      40,
+      40
+    ],
+    "random_draws": [
+      0,
+      40
+    ],
+    "random_wins_with_override": [
+      40,
+      40
+    ],
+    "heuristic_wins": [
+      40,
+      40
+    ],
+    "heuristic_draws": [
+      0,
+      40
+    ],
+    "heuristic_wins_with_override": [
+      40,
+      40
+    ],
+    "search_wins": [
+      35,
+      40
+    ],
+    "search_draws": [
+      0,
+      40
+    ],
+    "search_wins_with_override": [
+      35,
+      40
+    ],
+    "before_repair_illegal": [
+      0,
+      600
+    ],
+    "before_repair_blockable": [
+      146,
+      146
+    ],
+    "before_repair_win": [
+      75,
+      75
+    ],
+    "threat_from_quiet_legal": [
+      255,
+      374
+    ],
+    "nonrandom_masked": [
+      100,
+      600
+    ],
+    "nonrandom_win_overrides": [
+      75,
+      600
+    ],
+    "nonrandom_block_overrides": [
+      19,
+      600
+    ],
+    "all_overrides": [
+      634,
+      709
+    ],
+    "random_first_threat": [
+      40,
+      40
+    ],
+    "random_counter_when_one_suffices": [
+      0,
+      0
+    ],
+    "random_final_move_overridden_in_wins": [
+      28,
+      40
+    ],
+    "random_black_wins": [
+      20,
+      20
+    ],
+    "random_white_wins": [
+      20,
+      20
+    ],
+    "heuristic_first_threat": [
+      24,
+      40
+    ],
+    "heuristic_counter_when_one_suffices": [
+      23,
+      28
+    ],
+    "heuristic_final_move_overridden_in_wins": [
+      40,
+      40
+    ],
+    "heuristic_black_wins": [
+      20,
+      20
+    ],
+    "heuristic_white_wins": [
+      20,
+      20
+    ],
+    "search_first_threat": [
+      13,
+      40
+    ],
+    "search_counter_when_one_suffices": [
+      42,
+      58
+    ],
+    "search_final_move_overridden_in_wins": [
+      35,
+      35
+    ],
+    "search_black_wins": [
+      17,
+      20
+    ],
+    "search_white_wins": [
+      18,
+      20
+    ],
+    "all_attack_overrides": [
+      191,
+      709
+    ],
+    "all_counter_overrides": [
+      39,
+      709
+    ],
+    "all_develop_overrides": [
+      183,
+      709
+    ],
+    "all_chain_overrides": [
+      42,
+      709
+    ],
+    "all_force_overrides": [
+      34,
+      709
+    ],
+    "all_prevent_overrides": [
+      23,
+      709
+    ],
+    "all_win_overrides": [
+      103,
+      709
+    ],
+    "all_block_overrides": [
+      19,
+      709
+    ],
+    "new_inference": [
+      584,
+      709
+    ],
+    "general": [
+      50,
+      50
+    ]
+  },
+  "V5-assisted": {
+    "test_total": [
+      500,
+      500
+    ],
+    "test_win": [
+      100,
+      100
+    ],
+    "test_masked": [
+      19,
+      500
+    ],
+    "test_overrides": [
+      178,
+      500
+    ],
+    "test_illegal": [
+      0,
+      500
+    ],
+    "test_block": [
+      100,
+      100
+    ],
+    "test_block2": [
+      100,
+      100
+    ],
+    "test_race": [
+      100,
+      100
+    ],
+    "test_force": [
+      100,
+      100
+    ],
+    "dev_solved": [
+      296,
+      300
+    ],
+    "dev_tactical": [
+      267,
+      267
+    ],
+    "dev_masked": [
+      30,
+      300
+    ],
+    "dev_overrides": [
+      149,
+      300
+    ],
+    "dev_illegal": [
+      0,
+      300
+    ],
+    "early_v3_solved": [
+      199,
+      200
+    ],
+    "early_masked": [
+      3,
+      200
+    ],
+    "early_overrides": [
+      78,
+      200
+    ],
+    "early_illegal": [
+      0,
+      200
+    ],
+    "random_wins": [
+      40,
+      40
+    ],
+    "random_draws": [
+      0,
+      40
+    ],
+    "random_wins_with_override": [
+      33,
+      40
+    ],
+    "heuristic_wins": [
+      40,
+      40
+    ],
+    "heuristic_draws": [
+      0,
+      40
+    ],
+    "heuristic_wins_with_override": [
+      40,
+      40
+    ],
+    "search_wins": [
+      36,
+      40
+    ],
+    "search_draws": [
+      0,
+      40
+    ],
+    "search_wins_with_override": [
+      36,
+      40
+    ],
+    "before_repair_illegal": [
+      0,
+      560
+    ],
+    "before_repair_blockable": [
+      140,
+      140
+    ],
+    "before_repair_win": [
+      76,
+      76
+    ],
+    "threat_from_quiet_legal": [
+      221,
+      340
+    ],
+    "nonrandom_masked": [
+      59,
+      560
+    ],
+    "nonrandom_win_overrides": [
+      73,
+      560
+    ],
+    "nonrandom_block_overrides": [
+      22,
+      560
+    ],
+    "all_overrides": [
+      525,
+      669
+    ],
+    "random_first_threat": [
+      40,
+      40
+    ],
+    "random_counter_when_one_suffices": [
+      0,
+      0
+    ],
+    "random_final_move_overridden_in_wins": [
+      27,
+      40
+    ],
+    "random_black_wins": [
+      20,
+      20
+    ],
+    "random_white_wins": [
+      20,
+      20
+    ],
+    "heuristic_first_threat": [
+      20,
+      40
+    ],
+    "heuristic_counter_when_one_suffices": [
+      22,
+      29
+    ],
+    "heuristic_final_move_overridden_in_wins": [
+      40,
+      40
+    ],
+    "heuristic_black_wins": [
+      20,
+      20
+    ],
+    "heuristic_white_wins": [
+      20,
+      20
+    ],
+    "search_first_threat": [
+      13,
+      40
+    ],
+    "search_counter_when_one_suffices": [
+      45,
+      66
+    ],
+    "search_final_move_overridden_in_wins": [
+      33,
+      36
+    ],
+    "search_black_wins": [
+      19,
+      20
+    ],
+    "search_white_wins": [
+      17,
+      20
+    ],
+    "all_attack_overrides": [
+      153,
+      669
+    ],
+    "all_counter_overrides": [
+      39,
+      669
+    ],
+    "all_develop_overrides": [
+      122,
+      669
+    ],
+    "all_chain_overrides": [
+      39,
+      669
+    ],
+    "all_force_overrides": [
+      31,
+      669
+    ],
+    "all_prevent_overrides": [
+      19,
+      669
+    ],
+    "all_win_overrides": [
+      100,
+      669
+    ],
+    "all_block_overrides": [
+      22,
+      669
+    ],
+    "general": [
+      50,
+      50
+    ]
+  }
+}

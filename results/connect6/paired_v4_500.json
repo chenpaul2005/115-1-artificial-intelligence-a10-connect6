@@ -1,0 +1,42 @@
+{
+  "dir_v4scan_2000": {
+    "solved": 362,
+    "illegal": 15,
+    "only_v4": 0,
+    "only_baseline": 0,
+    "both": 362,
+    "neither": 138
+  },
+  "list_v2scan_10000": {
+    "solved": 285,
+    "illegal": 29,
+    "only_v4": 130,
+    "only_baseline": 53,
+    "both": 232,
+    "neither": 85
+  },
+  "list_v31scan_2000": {
+    "solved": 214,
+    "illegal": 31,
+    "only_v4": 176,
+    "only_baseline": 28,
+    "both": 186,
+    "neither": 110
+  },
+  "list_v2scan_2000": {
+    "solved": 203,
+    "illegal": 35,
+    "only_v4": 184,
+    "only_baseline": 25,
+    "both": 178,
+    "neither": 113
+  },
+  "v2_control": {
+    "solved": 255,
+    "illegal": 20,
+    "only_v4": 141,
+    "only_baseline": 34,
+    "both": 221,
+    "neither": 104
+  }
+}

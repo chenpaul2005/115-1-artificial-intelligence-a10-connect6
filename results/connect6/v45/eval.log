@@ -1,0 +1,74 @@
+results/connect6/v45/test_v1.jsonl：從已完成的 0 筆繼續
+22:40:34 test_v1 20/200
+22:40:34 test_v1 40/200
+22:40:34 test_v1 60/200
+22:40:34 test_v1 80/200
+22:40:34 test_v1 100/200
+22:40:34 test_v1 120/200
+22:40:34 test_v1 140/200
+22:40:34 test_v1 160/200
+22:40:34 test_v1 180/200
+22:40:35 test_v1 200/200
+test_v1 200 / 200
+results/connect6/v45/test_v2.jsonl：從已完成的 0 筆繼續
+22:40:35 test_v2 20/300
+22:40:35 test_v2 40/300
+22:40:35 test_v2 60/300
+22:40:35 test_v2 80/300
+22:40:36 test_v2 100/300
+22:40:36 test_v2 120/300
+22:40:36 test_v2 140/300
+22:40:36 test_v2 160/300
+22:40:36 test_v2 180/300
+22:40:36 test_v2 200/300
+22:40:36 test_v2 220/300
+22:40:36 test_v2 240/300
+22:40:36 test_v2 260/300
+22:40:36 test_v2 280/300
+22:40:36 test_v2 300/300
+test_v2 300 / 300
+results/connect6/v45/dev.jsonl：從已完成的 0 筆繼續
+22:40:37 dev 20/300
+22:40:37 dev 40/300
+22:40:37 dev 60/300
+22:40:37 dev 80/300
+22:40:37 dev 100/300
+22:40:37 dev 120/300
+22:40:37 dev 140/300
+22:40:38 dev 160/300
+22:40:38 dev 180/300
+22:40:38 dev 200/300
+22:40:38 dev 220/300
+22:40:38 dev 240/300
+22:40:38 dev 260/300
+22:40:39 dev 280/300
+22:40:39 dev 300/300
+dev 296 / 300
+results/connect6/v45/early.jsonl：從已完成的 0 筆繼續
+22:40:39 early 20/200
+22:40:39 early 40/200
+22:40:39 early 60/200
+22:40:39 early 80/200
+22:40:40 early 100/200
+22:40:40 early 120/200
+22:40:40 early 140/200
+22:40:40 early 160/200
+22:40:40 early 180/200
+22:40:41 early 200/200
+early 199 / 200
+results/connect6/v45/games.jsonl：從已完成的 0 筆繼續
+results/connect6/v45/test_v1.jsonl：從已完成的 200 筆繼續
+test_v1 200 / 200
+results/connect6/v45/test_v2.jsonl：從已完成的 300 筆繼續
+test_v2 300 / 300
+results/connect6/v45/dev.jsonl：從已完成的 300 筆繼續
+dev 296 / 300
+results/connect6/v45/early.jsonl：從已完成的 200 筆繼續
+early 199 / 200
+results/connect6/v45/games.jsonl：從已完成的 0 筆繼續
+22:49:19 games 20/120
+23:01:49 games 40/120
+23:22:30 games 60/120
+23:31:43 games 80/120
+23:42:51 games 100/120
+23:51:13 games 120/120

@@ -1,0 +1,11 @@
+# A10 專題：LLM 微調環境（MLX，只支援 Apple Silicon Mac）
+# 與 TensorFlow 環境（.venv、requirements.txt）分開，不要混用。
+# 建立：uv venv -p 3.12 .venv-mlx && uv pip install --python .venv-mlx/bin/python -r requirements-mlx.txt
+#
+# 版本與 2026-11-03 試驗時相同（由 uv 快取的安裝紀錄確認）。
+
+mlx-lm==0.32.2
+mlx==0.32.4
+transformers==5.22.1
+tokenizers==0.23.3
+huggingface-hub==2.4.0

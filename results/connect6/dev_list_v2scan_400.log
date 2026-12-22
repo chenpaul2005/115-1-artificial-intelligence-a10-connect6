@@ -1,0 +1,304 @@
+settings: {"model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/list_v2scan_400", "data": "data/connect6/dev_v2.jsonl", "max_tokens": 300, "out": "results/connect6/dev_list_v2scan_400.jsonl"}
+d001 win win ['P10', 'P14']  -
+d002 block block ['D10', 'F15']  -
+d003 block2 block ['M6', 'P7']  -
+d004 race win ['H3', 'I10']  -
+d005 force force ['M6', 'P5']  -
+d006 play quiet ['J12', 'K12']  SOLVED
+d007 win win ['J10', 'K11']  -
+d008 block block ['J12', 'K13']  -
+d009 block2 block ['M5', 'N9']  -
+d010 race win ['H9', 'M12']  -
+d011 force force ['P5', 'F13']  -
+d012 play quiet ['L8', 'K9'] L8 已有棋子 -
+d013 win win ['L11', 'O11']  -
+d014 block block ['M13', 'M14']  -
+d015 block2 block ['N4', 'C6']  SOLVED
+d016 race win ['E7', 'H10']  -
+d017 force force ['I12', 'L11']  -
+d018 play quiet ['I13', 'K11']  SOLVED
+d019 play quiet ['I8', 'I14']  SOLVED
+d020 play quiet ['I8', 'I7'] I7 已有棋子 -
+d021 win win ['I8', 'N7'] N7 已有棋子 -
+d022 block block ['J11', 'J13']  -
+d023 block2 block ['C10', 'H7']  SOLVED
+d024 race win ['I16', 'K16']  SOLVED
+d025 force force ['I12', 'L12']  -
+d026 play quiet ['K10', 'M10'] M10 已有棋子 -
+d027 win win ['C10', 'C11']  -
+d028 block block ['R3', 'M13']  -
+d029 block2 block ['L15', 'J14']  -
+d030 race win ['M10', 'R14']  -
+d031 force force ['I11', 'K11']  -
+d032 play quiet ['K10', 'M10'] M10 已有棋子 -
+d033 win win ['N7', 'O8']  -
+d034 block block ['M11', 'M12']  -
+d035 block2 block ['J4', 'Q11']  -
+d036 race win ['F14', 'F15']  -
+d037 force force ['E15', 'G15']  -
+d038 play block ['L11', 'L13']  SOLVED
+d039 play block ['H13', 'K11']  -
+d040 play block ['K12', 'K10'] K12 已有棋子 -
+d041 win win ['N11', 'N12']  -
+d042 block block ['P3', 'P1']  -
+d043 block2 block ['L8', 'O12'] L8 已有棋子 -
+d044 race win ['L14', 'L13']  -
+d045 force force ['H6', 'H8']  SOLVED
+d046 play block ['F13', 'F17']  -
+d047 win win ['L11', 'L12']  -
+d048 block block ['I13', 'J12']  -
+d049 block2 block ['L13', 'N10']  -
+d050 race win ['L12', 'N12']  -
+d051 force force ['I18', 'M18'] I18 已有棋子 -
+d052 play quiet ['I13', 'F13'] I13 已有棋子 -
+d053 win win ['H3', 'H7']  -
+d054 block block ['I12', 'L11']  -
+d055 block2 block ['D8', 'L14']  -
+d056 race win ['I8', 'J8']  -
+d057 force force ['I13', 'L11']  -
+d058 play quiet ['I13', 'F13'] I13 已有棋子 -
+d059 play quiet ['O17', 'P16']  SOLVED
+d060 play quiet ['I13', 'F17'] I13 已有棋子 -
+d061 win win ['O3', 'O6']  SOLVED
+d062 block block ['E9', 'F14']  -
+d063 block2 block ['E15', 'E16']  -
+d064 race win ['C3', 'E12']  -
+d065 force force ['K7', 'K8']  -
+d066 play block ['L17', 'L16']  -
+d067 win win ['J11', 'J12']  -
+d068 block block ['I4', 'N4']  -
+d069 block2 block ['H13', 'H14']  -
+d070 race win ['I7', 'H8'] H8 已有棋子 -
+d071 force force ['E6', 'I6']  -
+d072 play block ['M17', 'N16']  SOLVED
+d073 win win ['G13', 'G14']  -
+d074 block block ['K6', 'K7']  -
+d075 block2 block ['J10', 'I8']  SOLVED
+d076 race win ['J9', 'K10'] J9 已有棋子 -
+d077 force force ['L10', 'L11']  -
+d078 play block ['L13', 'L15']  SOLVED
+d079 play quiet ['L11', 'L15']  SOLVED
+d080 play quiet ['L11', 'L15']  SOLVED
+d081 win win ['O13', 'P14']  -
+d082 block block ['D10', 'E11']  -
+d083 block2 block ['L10', 'P12']  -
+d084 race win ['O3', 'O8']  -
+d085 force force ['G7', 'J7']  -
+d086 play block ['O11', 'P12']  -
+d087 win win ['E12', 'E14']  -
+d088 block block ['K14', 'K17']  -
+d089 block2 block ['Q4', 'R4']  -
+d090 race win ['J8', 'K9']  -
+d091 force force ['E14', 'J14']  -
+d092 play block ['I17', 'F13'] I17 已有棋子 -
+d093 win win ['R11', 'Q13']  -
+d094 block block ['G3', 'I10']  -
+d095 block2 block ['C6', 'D7'] C6 已有棋子 -
+d096 race win ['C6', 'D6']  SOLVED
+d097 force force ['J5', 'O5']  -
+d098 play quiet ['L11', 'N11']  SOLVED
+d099 play quiet ['L11', 'N10']  SOLVED
+d100 play quiet ['L12', 'L13']  SOLVED
+d101 win win ['F8', 'F9']  -
+d102 block block ['L12', 'N12']  -
+d103 block2 block ['J5', 'M13']  SOLVED
+d104 race win ['J3', 'J5']  SOLVED
+d105 force force ['E13', 'J13']  -
+d106 play quiet ['L12', 'N11']  SOLVED
+d107 win win ['K4', 'K8']  SOLVED
+d108 block block ['L13', 'P9']  -
+d109 block2 block ['D7', 'E13']  -
+d110 race win ['M12', 'M15']  -
+d111 force force ['I14', 'K14']  -
+d112 play quiet ['L14', 'L15']  -
+d113 win win ['O10', 'O15']  -
+d114 block block ['J15', 'I15'] J15 已有棋子 -
+d115 block2 block ['L9', 'N14'] L9 已有棋子 -
+d116 race win ['L11', 'N12']  -
+d117 force force ['M12', 'O12']  -
+d118 play block ['L1', 'L2']  -
+d119 play block ['I7', 'L13'] I7 已有棋子 -
+d120 play block ['O7', 'P11']  SOLVED
+d121 win win ['L11', 'N12']  -
+d122 block block ['G6', 'G9'] G9 已有棋子 -
+d123 block2 block ['C10', 'J12']  SOLVED
+d124 race win ['K4', 'K10']  -
+d125 force force ['I11', 'K11']  -
+d126 play block ['L1', 'L2']  -
+d127 win win ['D4', 'H12']  -
+d128 block block ['I18', 'L12']  -
+d129 block2 block ['I11', 'L13']  -
+d130 race win ['C17', 'D17']  SOLVED
+d131 force force ['L12', 'L14']  -
+d132 play quiet ['L1', 'L2']  SOLVED
+d133 win win ['S10', 'S12'] S10 已有棋子 -
+d134 block block ['L11', 'N12']  -
+d135 block2 block ['M3', 'M4']  -
+d136 race win ['I5', 'N5']  -
+d137 force force ['L13', 'N13']  -
+d138 play block ['H12', 'L13']  -
+d139 play block ['I11', 'L12']  -
+d140 play block ['L1', 'L2']  -
+d141 win win ['H13', 'I13']  SOLVED
+d142 block block ['I9', 'L12']  -
+d143 block2 block ['F10', 'F13']  -
+d144 race win ['L17', 'M15']  -
+d145 force force ['F10', 'H10']  -
+d146 play quiet ['F11', 'F12']  SOLVED
+d147 win win ['I13', 'N13']  -
+d148 block block ['L12', 'N12']  -
+d149 block2 block ['L11', 'N12']  -
+d150 race win ['O10', 'O14']  -
+d151 force force ['M6', 'M8']  -
+d152 play quiet ['L13', 'L14']  SOLVED
+d153 win win ['H10', 'M10']  -
+d154 block block ['E2', 'E4']  -
+d155 block2 block ['H17', 'P3']  -
+d156 race win ['L10', 'N10']  SOLVED
+d157 force force ['F11', 'E12']  -
+d158 play quiet ['L12', 'L14']  SOLVED
+d159 play block ['M11', 'N12']  -
+d160 play block ['L13', 'L14'] L13 已有棋子 -
+d161 win win ['E6', 'J10']  -
+d162 block block ['H14', 'I14']  -
+d163 block2 block ['C9', 'O13']  -
+d164 race win ['J5', 'L5']  SOLVED
+d165 force force ['N17', 'O17']  -
+d166 play block ['L13', 'L16'] L13 已有棋子 -
+d167 win win ['J13', 'K14']  -
+d168 block block ['L12', 'N12']  -
+d169 block2 block ['F13', 'G13']  -
+d170 race win ['B17', 'F17']  SOLVED
+d171 force force ['H3', 'H4']  -
+d172 play block ['F11', 'F12']  -
+d173 win win ['G5', 'G9'] G5 已有棋子 -
+d174 block block ['L10', 'M12']  -
+d175 block2 block ['Q7', 'R8']  -
+d176 race win ['D9', 'L11']  -
+d177 force force ['F12', 'F13']  -
+d178 play block ['O11', 'O13']  -
+d179 play quiet ['I12', 'L16']  SOLVED
+d180 play quiet ['F11', 'F12']  -
+d181 win win ['P11', 'P12']  -
+d182 block block ['E11', 'H11']  -
+d183 block2 block ['K3', 'K4']  -
+d184 race win ['D8', 'H8']  SOLVED
+d185 force force ['I12', 'L12']  -
+d186 play block ['L16', 'L17']  -
+d187 win win ['L11', 'L12']  -
+d188 block block ['I13', 'N15']  -
+d189 block2 block ['F12', 'N12']  -
+d190 race win ['I16', 'J16']  -
+d191 force force ['J10', 'L10']  -
+d192 play block ['H15', 'H17']  -
+d193 win win ['L11', 'N12']  -
+d194 block block ['M12', 'P12']  -
+d195 block2 block ['I15', 'K15']  -
+d196 race win ['M11', 'M12']  -
+d197 force force ['L11', 'N13']  -
+d198 play block ['F17', 'F12']  -
+d199 play block ['O17', 'O14']  -
+d200 play block ['P14', 'P16']  -
+d201 win win ['I13', 'K13']  -
+d202 block block ['G13', 'G14']  -
+d203 block2 block ['M13', 'P12']  -
+d204 race win ['L13', 'N13']  -
+d205 force force ['E9', 'E13']  -
+d206 play quiet ['F17', 'F18']  SOLVED
+d207 win win ['L11', 'L12']  -
+d208 block block ['H3', 'N3']  SOLVED
+d209 block2 block ['I12', 'M13']  -
+d210 race win ['H3', 'H4']  SOLVED
+d211 force force ['F5', 'F7']  -
+d212 play quiet ['F17', 'F18']  SOLVED
+d213 win win ['E8', 'I8'] E8 已有棋子 -
+d214 block block ['I15', 'I14'] I15 已有棋子 -
+d215 block2 block ['J10', 'N8']  -
+d216 race win ['J8', 'K9']  SOLVED
+d217 force force ['P5', 'R5']  -
+d218 play quiet ['F17', 'F19']  SOLVED
+d219 play quiet ['P10', 'P14']  SOLVED
+d220 play quiet ['L17', 'L18']  -
+d221 win win ['M10', 'P10']  -
+d222 block block ['I10', 'P14']  -
+d223 block2 block ['I13', 'O13']  -
+d224 race win ['H11', 'K12']  -
+d225 force force ['N1', 'N2']  -
+d226 play block ['P14', 'P16']  -
+d227 win win ['H1', 'H2']  -
+d228 block block ['Q6', 'R6']  -
+d229 block2 block ['K12', 'K13']  -
+d230 race win ['E9', 'J9']  -
+d231 force force ['J11', 'K11']  -
+d232 play block ['E11', 'F12']  -
+d233 win win ['D7', 'D9']  SOLVED
+d234 block block ['I11', 'K11']  -
+d235 block2 block ['N10', 'O10']  -
+d236 race win ['E8', 'K8']  -
+d237 force force ['F11', 'F12']  -
+d238 play block ['F11', 'F12']  -
+d239 play block ['E1', 'E2']  -
+d240 play block ['F1', 'F2']  -
+d241 win win ['E4', 'E5']  SOLVED
+d242 block block ['L11', 'N11']  -
+d243 block2 block ['J9', 'N14'] N14 已有棋子 -
+d244 race win ['I16', 'K16']  -
+d245 force force ['L11', 'P13']  -
+d246 play block ['P10', 'P14']  SOLVED
+d247 win win ['P11', 'P12']  -
+d248 block block ['H11', 'H12']  -
+d249 block2 block ['D8', 'H17']  SOLVED
+d250 race win ['J13', 'P12']  -
+d251 force force ['M11', 'N11']  -
+d252 play quiet ['I10', 'N10']  SOLVED
+d253 win win ['I13', 'L13']  -
+d254 block block ['K7', 'L13']  -
+d255 block2 block ['I11', 'G6']  SOLVED
+d256 race win ['I13', 'M17']  SOLVED
+d257 force force ['J5', 'K9']  -
+d258 play quiet ['I10', 'N10']  SOLVED
+d259 play quiet ['I10', 'N10']  SOLVED
+d260 play block ['L12', 'N11']  -
+d261 win win ['F5', 'J9']  -
+d262 block block ['I12', 'K12']  -
+d263 block2 block ['I14', 'L14']  -
+d264 race win ['J5', 'O12']  -
+d265 force force ['G5', 'G7']  -
+d266 play block ['L12', 'N12']  -
+d267 win win ['N5', 'N7']  -
+d268 block block ['K9', 'M11']  -
+d269 block2 block ['M5', 'N15']  -
+d270 race win ['J4', 'K5']  SOLVED
+d271 force force ['I12', 'I14']  -
+d272 play block ['H12', 'L12']  -
+d273 win win ['I12', 'N12']  -
+d274 block block ['I11', 'M13']  -
+d275 block2 block ['F9', 'H9']  -
+d276 race win ['H11', 'J11']  SOLVED
+d277 force force ['L11', 'N12']  -
+d278 play block ['L12', 'N12']  -
+d279 play block ['I12', 'L12']  -
+d280 play block ['L12', 'N12']  -
+d281 win win ['J12', 'J13']  -
+d282 block block ['L11', 'N12']  -
+d283 block2 block ['P13', 'P15']  -
+d284 race win ['G7', 'G9']  SOLVED
+d285 force force ['M11', 'N12']  -
+d286 play quiet ['I14', 'L12']  SOLVED
+d287 win win ['L13', 'L14']  -
+d288 block block ['M8', 'E15']  -
+d289 block2 block ['P11', 'P12']  -
+d290 race win ['L8', 'N8']  -
+d291 force force ['N3', 'N7']  -
+d292 play block ['L12', 'L14']  -
+d293 win win ['G12', 'G14']  SOLVED
+d294 block block ['I11', 'J12']  -
+d295 block2 block ['D3', 'D5']  -
+d296 race win ['D9', 'M11']  -
+d297 force force ['I11', 'K11']  -
+d298 play block ['H14', 'G15']  -
+d299 play block ['I14', 'L12']  -
+d300 play block ['E15', 'E17']  -
+win 6/45  block 1/45  block2 7/45  race 14/45  force 1/45  play-quiet 23/33  play-block 5/42
+tactical 34/267  all 57/300  illegal 26/300  scan correct 83/299
+total 1832 s, peak memory 16.1 GB

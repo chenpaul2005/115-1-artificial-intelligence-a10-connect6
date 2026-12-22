@@ -1,0 +1,7 @@
+V4 Counter({'block2': 220, 'race': 220, 'win': 220, 'force': 220, 'block': 220})
+50 局，尚缺 Counter({'attack': 156, 'defend': 141, 'crowded': 135, 'counter': 57, 'finish': 39})
+100 局，尚缺 Counter({'defend': 77, 'crowded': 72, 'attack': 52, 'counter': 50, 'finish': 23})
+150 局，尚缺 Counter({'counter': 29, 'defend': 19, 'crowded': 10, 'finish': 7})
+200 局，尚缺 Counter({'counter': 17})
+250 局，尚缺 Counter()
+2000 Counter({'replay': 1100, 'attack': 250, 'defend': 220, 'crowded': 200, 'setup': 100, 'counter': 80, 'finish': 50}) Counter({'block': 830, 'win': 504, 'quiet': 423, 'force': 243})

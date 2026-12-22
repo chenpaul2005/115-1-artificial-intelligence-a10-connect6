@@ -1,0 +1,4 @@
+random llm=黑 winner: draw(turn cap) illegal 18/20
+random llm=白 winner: draw(turn cap) illegal 19/20
+bot llm=黑 winner: bot illegal 2/4
+bot llm=白 winner: bot illegal 1/3

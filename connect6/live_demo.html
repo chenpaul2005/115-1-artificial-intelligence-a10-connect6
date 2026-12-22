@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1b1917">
+<title>六子棋：挑戰 V5</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/live_demo.css">
+</head>
+<body>
+<main>
+  <nav class="rail" aria-label="主選單">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="12" r="8" fill="#fbfbf9"/><circle cx="21" cy="20" r="8" fill="#0d0c0b" stroke="#8b857b"/></svg><b>六子棋</b></div>
+    <button type="button" data-view="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16M8 4v16M16 4v16"/><circle cx="8" cy="16" r="3" fill="currentColor"/><circle cx="16" cy="8" r="3" fill="currentColor"/></svg>對弈</button>
+    <button type="button" data-view="puzzle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.5 15c-1.800-1.300-3-3.300-3-5.500a6.500 6.500 0 0 1 13 0c0 2.200-1.200 4.200-3 5.500z"/></svg>考考 V5</button>
+    <button type="button" data-view="replay"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.200v5.600l5-2.800z" fill="currentColor"/></svg>精彩棋局</button>
+    <button type="button" id="help"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.600 2.200c-.8.4-1.100.9-1.100 1.800M12 16.800v.2"/></svg>怎麼玩</button>
+    <span id="service" role="status"></span>
+  </nav>
+
+  <div id="boards">
+    <div class="board" id="board-play"></div>
+    <div class="board" id="board-puzzle" hidden></div>
+    <div class="board" id="board-replay" hidden></div>
+    <p id="caption" hidden></p>
+    <section id="result" aria-label="對局結果" hidden></section>
+  </div>
+
+  <aside>
+    <p id="notice" class="notice warn" role="alert" hidden></p>
+
+    <!-- 對弈：開始前 -->
+    <form class="panel" id="setup" hidden>
+      <div class="hero"><span id="hero-face"></span>
+        <div><h1>你能贏過 V5 嗎？</h1><p>V5 是我們微調訓練的 AI。先把 <b>6 顆棋</b>連成一線的人獲勝。</p></div></div>
+      <fieldset>
+        <legend>選擇對手</legend>
+        <label class="option"><input type="radio" name="mode" value="V5-assisted" checked>
+          <span class="faces" data-faces="v5 aide"></span>
+          <span><b>V5 ＋ 軍師<em class="level hard">較強</em></b>V5 先想，軍師檢查，必要時換掉。<small>軍師是會推算棋步的搜尋程式</small></span></label>
+        <label class="option"><input type="radio" name="mode" value="V5">
+          <span class="faces" data-faces="v5"></span>
+          <span><b>V5 單獨上場<em class="level">較弱</em></b>全靠 AI 自己想，沒有人幫忙。<small>想贏的話，先從這個開始</small></span></label>
+      </fieldset>
+      <fieldset>
+        <legend>選擇棋子</legend>
+        <div class="sides">
+          <label class="option"><input type="radio" name="human" value="black" checked><i class="stone black"></i><span><b>黑棋</b>你先下</span></label>
+          <label class="option"><input type="radio" name="human" value="white"><i class="stone white"></i><span><b>白棋</b>V5 先下</span></label>
+        </div>
+      </fieldset>
+      <div class="controls">
+        <p id="setup-note" class="meta"></p>
+        <button type="submit" class="primary big" id="start">開始對弈</button>
+        <button type="button" id="back-game" hidden>回到目前棋局</button>
+      </div>
+    </form>
+
+    <!-- 對弈：進行中。V5 在上，你在下 -->
+    <section class="panel" id="game" aria-label="對局" hidden>
+      <div class="player" id="play-v5"></div>
+      <div class="status" id="game-status" role="status"></div>
+      <div class="notice error" id="game-error" role="alert" hidden></div>
+      <div class="card" id="game-card"></div>
+      <ol class="history" id="history" aria-label="棋譜"></ol>
+      <div class="controls">
+        <div class="row">
+          <button type="button" class="icon" id="back-one" aria-label="看上一手" title="看上一手"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="icon" id="ahead-one" aria-label="看下一手" title="看下一手"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button type="button" id="undo">悔棋</button>
+          <button type="button" id="hint" aria-pressed="true">提示線</button>
+          <button type="button" id="new-game">新對局</button>
+          <button type="button" class="icon" id="keys" aria-label="輸入座標下棋" title="輸入座標下棋" aria-expanded="false" aria-controls="coord-form"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="6" width="19" height="12" rx="2.500"/><path d="M6.500 10v.1M10 10v.1M14 10v.1M17.500 10v.1M8 14h8"/></svg></button>
+        </div>
+        <form class="row" id="coord-form" hidden>
+          <label for="coord">座標</label>
+          <input id="coord" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="K10 L11" aria-describedby="coord-error">
+          <button type="submit" id="coord-go">下棋</button>
+        </form>
+        <p id="coord-error" role="alert"></p>
+      </div>
+      <div class="player" id="play-you"></div>
+    </section>
+
+    <!-- 考考 V5 -->
+    <section class="panel" id="puzzle" aria-label="考考 V5" hidden>
+      <div class="segments" id="puzzle-tabs" role="group" aria-label="題目"></div>
+      <div class="status" id="puzzle-status" role="status"></div>
+      <div class="notice error" id="puzzle-error" role="alert" hidden></div>
+      <div class="segments duel" id="mode-tabs" role="group" aria-label="切換 V5 單獨作答與加上軍師" hidden></div>
+      <div class="card" id="puzzle-card"></div>
+      <div class="controls">
+        <button type="button" class="primary big" id="compare">換 V5 作答</button>
+        <div class="row">
+          <button type="button" id="recorded">看之前的作答紀錄</button>
+          <button type="button" id="hide-answer" hidden>重新猜</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精彩棋局 -->
+    <section class="panel" id="replay" aria-label="精彩棋局" hidden>
+      <div class="segments" id="game-tabs" role="group" aria-label="選擇棋局"></div>
+      <div class="player" id="replay-v5"></div>
+      <div class="status" id="replay-status" role="status"></div>
+      <div class="card" id="replay-card"></div>
+      <div class="controls">
+        <div class="row" id="key-turns" role="group" aria-label="跳到關鍵的一手"></div>
+        <div class="row">
+          <button type="button" class="icon" id="prev" aria-label="上一手" title="上一手"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" class="primary" id="next">下一手</button>
+          <button type="button" id="auto" aria-pressed="false">自動播放</button>
+          <button type="button" id="restart">從頭看</button>
+        </div>
+      </div>
+      <div class="player" id="replay-foe"></div>
+    </section>
+  </aside>
+</main>
+
+<dialog id="rules" aria-labelledby="rules-title">
+  <h2 id="rules-title">六子棋怎麼玩？</h2>
+  <ol>
+    <li><span class="demo"><i class="stone black"></i></span><p><b>黑棋先下 1 顆</b>只有第一手是 1 顆。</p></li>
+    <li><span class="demo"><i class="stone white"></i><i class="stone white"></i></span><p><b>之後每人每次下 2 顆</b>下在格線的交叉點，下好就不能移動。</p></li>
+    <li><span class="demo six"><i class="stone black"></i><i class="stone black"></i><i class="stone black"></i><i class="stone black"></i><i class="stone black"></i><i class="stone black"></i></span><p><b>先連成 6 顆的人獲勝</b>橫、直、斜都可以。</p></li>
+  </ol>
+  <p class="tip"><b>看懂棋盤：</b><i class="swatch you"></i>綠線代表你快連成了，<i class="swatch v5"></i>紅線代表 V5 快連成了。</p>
+  <form method="dialog"><button class="primary big">知道了</button></form>
+</dialog>
+<canvas id="fx" aria-hidden="true"></canvas>
+<script src="/live_demo.js"></script>
+</body>
+</html>

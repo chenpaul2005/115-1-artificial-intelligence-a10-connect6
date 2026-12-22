@@ -1,0 +1,1 @@
+settings: {"test": ["data/connect6/test_v1.jsonl", "data/connect6/test_v2.jsonl"], "fmt": "directional", "model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "models/adapters/list_v2scan_10000", "max_tokens": 300, "out": "results/connect6/control_v4_list_v2scan_10000.jsonl"}

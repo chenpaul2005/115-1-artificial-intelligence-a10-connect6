@@ -1,0 +1,24 @@
+settings: {"mode": "puzzles", "base_url": "http://localhost:8888/v1", "model": "unsloth/Qwen4-35B-A3B-MLX-4bit", "max_tokens": 32768, "workers": 4, "test": "data/connect6/test_v1.jsonl", "per_type": 10, "opp": ["random", "heuristic"], "games": 4, "api_key_file": "/tmp/unsloth_key", "out": "/tmp/q4_test_v1.jsonl"}
+t002 win ['I9', 'I14']  SOLVED 38.8s 1107tok stop
+t003 win ['F14', 'K14']  SOLVED 42.6s 1222tok stop
+t001 win ['Q11', 'Q16']  SOLVED 46.4s 1328tok stop
+t005 win ['L10', 'O10']  SOLVED 28.6s 869tok stop
+t008 win ['Q7', 'Q8']  SOLVED 34.6s 1035tok stop
+t007 win ['P6', 'P10']  SOLVED 93.2s 2812tok stop
+t009 win ['K4', 'P9']  SOLVED 45.4s 1330tok stop
+t010 win ['P5', 'Q5']  SOLVED 45.4s 1242tok stop
+t006 win ['G14', 'K14']  SOLVED 303.9s 8541tok stop
+t022 block ['E5', 'J5']  SOLVED 169.2s 4544tok stop
+t024 block ['F4', 'K9']  SOLVED 190.2s 4290tok stop
+t025 block ['I10', 'I15']  SOLVED 110.6s 2312tok stop
+t023 block ['J15', 'O10']  SOLVED 336.9s 7351tok stop
+t026 block ['F8', 'K3']  SOLVED 265.5s 5117tok stop
+t028 block ['C14', 'H9']  SOLVED 515.5s 8836tok stop
+t004 win [] 座標數量錯誤（需要 2 個，得到 0 個） - 1592.2s 32768tok length
+t029 block ['E6', 'J6']  SOLVED 201.4s 2968tok stop
+t030 block ['H11', 'M11']  SOLVED 169.2s 2977tok stop
+t021 block ['F11', 'K16']  SOLVED 1629.6s 31880tok stop
+t027 block [] 座標數量錯誤（需要 2 個，得到 0 個） - 1337.6s 32768tok length
+win: 9/10 solved, 1 illegal
+block: 9/10 solved, 1 illegal
+total 18/20

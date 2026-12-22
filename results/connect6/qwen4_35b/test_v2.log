@@ -1,0 +1,35 @@
+settings: {"mode": "puzzles", "base_url": "http://localhost:8888/v1", "model": "unsloth/Qwen4-35B-A3B-MLX-4bit", "max_tokens": 32768, "workers": 4, "test": "data/connect6/test_v2.jsonl", "per_type": 10, "opp": ["random", "heuristic"], "games": 4, "api_key_file": "/tmp/unsloth_key", "out": "/tmp/q4_test_v2.jsonl"}
+t202 block2 ['H15', 'I13']  SOLVED 84.8s 2672tok stop
+t203 block2 ['E5', 'L10']  SOLVED 362.5s 10469tok stop
+t205 block2 ['F10', 'O8']  SOLVED 697.8s 16916tok stop
+t206 block2 ['L13', 'K10']  SOLVED 811.8s 16266tok stop
+t204 block2 [] 座標數量錯誤（需要 2 個，得到 0 個） - 1551.1s 32768tok length
+t201 block2 [] 座標數量錯誤（需要 2 個，得到 0 個） - 1551.5s 32768tok length
+t209 block2 ['D6', 'E6']  - 220.3s 4251tok stop
+t301 race ['Q12', 'Q15']  SOLVED 63.3s 1141tok stop
+t302 race ['K7', 'P7']  - 259.8s 3693tok stop
+t303 race ['I9', 'J9']  SOLVED 79.0s 1360tok stop
+t304 race ['K3', 'M5']  SOLVED 151.0s 2487tok stop
+t305 race ['I8', 'J7']  SOLVED 189.5s 3020tok stop
+t208 block2 ['D10', 'P16']  SOLVED 1359.5s 22313tok stop
+t306 race ['G5', 'G7']  SOLVED 89.4s 1376tok stop
+t210 block2 ['M16', 'N12']  SOLVED 1063.8s 17508tok stop
+t308 race ['D7', 'G4']  SOLVED 84.2s 1278tok stop
+t207 block2 [] 座標數量錯誤（需要 2 個，得到 0 個） - 1970.3s 32768tok length
+t310 race ['K14', 'M12']  SOLVED 136.6s 2871tok stop
+t309 race ['N17', 'G13']  - 709.6s 15768tok stop
+t307 race ['F10', 'I13']  SOLVED 858.1s 18116tok stop
+t404 force ['H12', 'K9']  - 219.2s 3903tok stop
+t402 force ['M16', 'L17']  SOLVED 1085.8s 22174tok stop
+t401 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1675.4s 32768tok length
+t406 force ['H9', 'M15']  SOLVED 678.4s 11750tok stop
+t403 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1829.1s 32768tok length
+t405 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1855.1s 32768tok length
+t407 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1732.0s 32768tok length
+t408 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1695.7s 32768tok length
+t409 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1488.9s 32768tok length
+t410 force [] 座標數量錯誤（需要 2 個，得到 0 個） - 1267.4s 32768tok length
+block2: 6/10 solved, 3 illegal
+race: 8/10 solved, 0 illegal
+force: 2/10 solved, 7 illegal
+total 16/30

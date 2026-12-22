@@ -1,0 +1,53 @@
+settings: {"model": "~/.lmstudio/models/lmstudio-community/Qwen3.8-27B-MLX-4bit", "adapter_path": "connect6_pilot/finetune/adapters/list4", "questions": "data/general/general_v1.jsonl", "max_tokens": 300, "out": "results/general/list4.jsonl"}
+g01 O 1.9 s  答案：玉山
+g02 O 1.7 s  答案：H₂O
+g03 O 1.8 s  答案：木星
+g04 O 1.8 s  答案：二氧化碳
+g05 O 1.5 s  答案：東京
+g06 O 1.9 s  答案：64
+g07 O 3.0 s  答案：紅血球
+g08 O 3.7 s  答案：365 天
+g09 O 2.7 s  答案：不能
+g10 O 3.2 s  答案：32 度
+g11 O 3.0 s  答案：391
+g12 O 2.0 s  答案：12
+g13 O 3.6 s  答案：1024
+g14 O 2.2 s  答案：30
+g15 O 1.8 s  答案：180 度
+g16 O 3.8 s  答案：5050
+g17 O 3.0 s  答案：40
+g18 O 1.9 s  答案：0.75
+g19 O 3.5 s  答案：19
+g20 O 2.1 s  答案：7
+g21 O 2.1 s  答案：小美
+g22 O 2.2 s  答案：星期六
+g23 O 2.8 s  答案：32
+g24 O 1.7 s  答案：動物
+g25 O 2.4 s  答案：42
+g26 O 2.6 s  答案：5 年
+g27 O 3.0 s  答案：3/5
+g28 O 1.8 s  答案：丙
+g29 O 2.5 s  答案：4 段
+g30 O 2.1 s  答案：C
+g31 O 3.1 s  答案：做了多餘的事，反而弄巧成拙
+g32 O 1.9 s  答案：下降
+g33 O 1.8 s  答案：蘋果
+g34 O 1.4 s  答案：Thank you
+g35 O 1.4 s  答案：鳥
+g36 O 1.9 s  答案：他
+g37 O 1.6 s  答案：開心
+g38 O 2.7 s  答案：我喜歡貓。
+g39 O 2.6 s  答案：處處聞啼鳥
+g40 O 2.2 s  答案：李白
+g41 O 2.9 s  答案：5
+g42 O 5.4 s  答案：10
+g43 O 2.0 s  答案：未找到
+g44 O 2.7 s  答案：過擬合
+g45 O 3.2 s  答案：1
+g46 O 2.6 s  答案：8
+g47 O 1.8 s  答案：def
+g48 O 2.1 s  答案：堆疊
+g49 O 1.7 s  答案：Large Language Model
+g50 O 2.6 s  答案：O(n log n)
+常識 10/10  數學 10/10  邏輯推理 10/10  語文 10/10  程式與 AI 10/10  total 50/50
+total 121 s, peak memory 14.8 GB

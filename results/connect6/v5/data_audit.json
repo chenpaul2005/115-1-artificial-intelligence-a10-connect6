@@ -1,0 +1,22 @@
+{
+  "teacher_games": 229,
+  "wins_used": 209,
+  "by_opponent": {
+    "heuristic": 402,
+    "search": 998
+  },
+  "groups": {
+    "attack": 369,
+    "win": 206,
+    "setup": 337,
+    "force": 117,
+    "chain": 137,
+    "tactic": 600,
+    "block": 134,
+    "counter": 100
+  },
+  "unique": 2000,
+  "overlap": 0,
+  "mean_tokens": 572.873,
+  "max_tokens": 1009
+}

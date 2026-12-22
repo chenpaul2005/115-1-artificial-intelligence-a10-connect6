@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六子棋：與微調後的語言模型對弈</title>
+<style>
+  :root {
+    --bg: #f6f3ec;
+    --surface: #fffdf8;
+    --ink: #1f1d1a;
+    --muted: #5f5a52;
+    --border: #d9d2c3;
+    --board: #e6bd7e;
+    --board-line: #6b4a1f;
+    --accent: #166534;
+    --accent-ink: #ffffff;
+    --mark: #d92d20;
+    --warn-bg: #fff4d6;
+    --warn-ink: #6f4400;
+    --warn-border: #e6c268;
+    --error-bg: #fde8e6;
+    --error-ink: #8f1d14;
+    --radius: 10px;
+    --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  * { box-sizing: border-box; }
+  html { font-size: clamp(16px, 0.55vw + 11px, 24px); } /* 投影時字跟著畫面放大 */
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, auto) minmax(18rem, 27rem);
+    gap: 28px;
+    justify-content: center;
+    align-items: start;
+    padding: 20px 24px;
+    min-height: 100dvh;
+  }
+  #board-wrap { width: min(calc(100dvh - 40px), calc(100vw - 27rem - 100px)); min-width: 420px; }
+  #board { display: block; width: 100%; height: auto; border-radius: var(--radius); touch-action: manipulation; }
+  .grid-line { stroke: var(--board-line); stroke-width: 1; }
+  .coord { fill: var(--board-line); font-size: 12px; font-variant-numeric: tabular-nums; text-anchor: middle; dominant-baseline: central; }
+  .stone-black { fill: #1b1b1b; }
+  .stone-white { fill: #fbfbf9; stroke: #7d7d7a; stroke-width: 1; }
+  .stone { transform-box: fill-box; transform-origin: center; animation: drop 160ms var(--ease-out); }
+  @keyframes drop { from { transform: scale(0.8); opacity: 0; } }
+  .last-dot { fill: var(--mark); }
+  .win-ring { fill: none; stroke: var(--mark); stroke-width: 3; }
+  .pending-ring { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 4 3; }
+  .spot { fill: transparent; cursor: pointer; }
+  .spot:hover { fill: rgba(31, 29, 26, 0.22); }
+  #board.locked .spot, .spot.taken { cursor: default; pointer-events: none; }
+
+  aside { display: flex; flex-direction: column; gap: 16px; }
+  h1 { font-size: 1.45rem; line-height: 1.3; margin: 0; font-weight: 700; }
+  #label { color: var(--muted); font-size: 0.85rem; margin: 2px 0 0; overflow-wrap: anywhere; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+  h2 { font-size: 0.85rem; font-weight: 600; color: var(--muted); margin: 0 0 6px; }
+  #status { font-size: 1.2rem; font-weight: 600; min-height: 1.6em; display: flex; align-items: center; gap: 10px; }
+  .chip { width: 18px; height: 18px; border-radius: 50%; flex: none; }
+  .chip.black { background: #1b1b1b; }
+  .chip.white { background: #fbfbf9; border: 1px solid #7d7d7a; }
+  .spinner { width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--border); border-top-color: var(--accent); animation: spin 0.8s linear infinite; flex: none; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  #answer { min-height: 13.5rem; } /* 先留好高度，說明出現時下面的按鈕不會跳動 */
+  #answer dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+  #answer dt { color: var(--muted); white-space: nowrap; }
+  #answer dd { margin: 0; overflow-wrap: anywhere; }
+  #answer .move dd { font-weight: 700; font-variant-numeric: tabular-nums; }
+  #answer-meta { color: var(--muted); font-size: 0.85rem; margin: 8px 0 0; }
+  .empty { color: var(--muted); margin: 0; }
+  .notice { display: flex; gap: 10px; border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.92rem; }
+  .notice svg { flex: none; margin-top: 3px; }
+  .notice.warn { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid var(--warn-border); }
+  .notice.error { background: var(--error-bg); color: var(--error-ink); border: 1px solid #f0b4ae; }
+  [hidden] { display: none !important; }
+
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button {
+    font: inherit; font-size: 0.95rem; min-height: 44px; padding: 0 16px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink); cursor: pointer;
+    transition: background-color 150ms ease, transform 120ms var(--ease-out);
+  }
+  button:hover:not(:disabled) { background: #f0ebdf; }
+  button:active:not(:disabled) { transform: scale(0.97); }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  button.primary:hover:not(:disabled) { background: #14532d; }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+  label { font-size: 0.85rem; color: var(--muted); display: block; margin-bottom: 4px; }
+  input[type="text"] {
+    font: inherit; min-height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--border);
+    background: #fff; color: var(--ink); width: 9.5em; text-transform: uppercase;
+  }
+  #coord-error { color: var(--error-ink); font-size: 0.85rem; margin: 6px 0 0; min-height: 1.4em; }
+  #history { margin: 0; padding: 0; list-style: none; max-height: 9.5em; overflow-y: auto; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+  #history li { display: flex; gap: 10px; padding: 2px 0; }
+  #history .n { color: var(--muted); width: 2.2em; text-align: right; flex: none; }
+  #history .who { width: 5.6em; flex: none; }
+  #history .flag { color: var(--warn-ink); }
+
+  @media (max-width: 1020px) {
+    main { grid-template-columns: minmax(0, 1fr); }
+    #board-wrap { width: min(100%, calc(100dvh - 40px)); min-width: 0; margin: 0 auto; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stone { animation: none; }
+    button { transition: none; }
+    .spinner { animation-duration: 2.4s; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div id="board-wrap">
+    <svg id="board" viewBox="0 0 620 620" role="img" aria-label="六子棋棋盤，19 乘 19"></svg>
+  </div>
+
+  <aside>
+    <header>
+      <h1>六子棋：與微調後的語言模型對弈</h1>
+      <p id="label">連線中……</p>
+    </header>
+
+    <section class="card" aria-labelledby="status-title">
+      <h2 id="status-title">目前狀態</h2>
+      <div id="status" role="status" aria-live="polite"></div>
+      <div id="error" class="notice error" role="alert" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5h.01"/></svg>
+        <div><span id="error-text"></span> <button id="retry" type="button">再試一次</button></div>
+      </div>
+    </section>
+
+    <section class="card" id="answer" aria-labelledby="answer-title">
+      <h2 id="answer-title">模型這一手的說明</h2>
+      <p class="empty" id="answer-empty">模型還沒有下子。</p>
+      <dl id="answer-lines" hidden></dl>
+      <p id="answer-meta" hidden></p>
+      <div id="illegal" class="notice warn" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 20h19L12 3.5z"/><path d="M12 10v4.5M12 17.5h.01"/></svg>
+        <div id="illegal-text"></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="controls-title">
+      <h2 id="controls-title">操作</h2>
+      <div class="row">
+        <button id="new-black" class="primary" type="button">新對局：我執黑（先下）</button>
+        <button id="new-white" type="button">新對局：我執白</button>
+      </div>
+      <div class="row" style="margin-top: 8px">
+        <button id="undo" type="button">悔棋</button>
+        <button id="bot" type="button">程式代下這一手</button>
+      </div>
+      <form id="coord-form" style="margin-top: 12px">
+        <label for="coord">用座標下子（例如 K10 L11）</label>
+        <div class="row">
+          <input id="coord" type="text" autocomplete="off" spellcheck="false" aria-describedby="coord-error">
+          <button type="submit">下子</button>
+        </div>
+        <p id="coord-error" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="card" aria-labelledby="history-title">
+      <h2 id="history-title">棋譜</h2>
+      <ol id="history"></ol>
+      <p class="empty" id="history-empty">還沒有著手。</p>
+    </section>
+  </aside>
+</main>
+
+<script>
+"use strict";
+// ───── 棋盤座標：欄 A–S（不跳過 I）、列 1–19，第 1 列在最下面 ─────
+const N = 19, COLS = "ABCDEFGHIJKLMNOPQRS", STEP = 30, PAD = 40;
+const SIDE_TEXT = { black: "黑棋", white: "白棋" };
+const SVG = "http://www.w3.org/2000/svg";
+const $ = (id) => document.getElementById(id);
+const xy = (name) => [PAD + COLS.indexOf(name[0]) * STEP, PAD + (N - Number(name.slice(1))) * STEP];
+const other = (side) => (side === "black" ? "white" : "black");
+
+// ───── 棋局狀態（伺服器不記錄，全部在這裡）─────
+// turns：已經下完的每一手 { side, cells, by: "human" | "model" | "bot", info }
+// pending：我這一手已經點了、但還沒下滿的子
+let S = { human: "black", turns: [], pending: [], busy: false, winner: null, line: [], failed: null };
+
+function toMove() { return S.turns.length % 2 === 0 ? "black" : "white"; }
+function need() { return S.turns.length === 0 ? 1 : 2; }
+function occupied() { return new Set(S.turns.flatMap((t) => t.cells).concat(S.pending)); }
+function myTurn() { return !S.busy && !S.winner && !S.failed && toMove() === S.human; }
+
+// ───── 畫棋盤 ─────
+function el(tag, attrs, parent) {
+  const e = document.createElementNS(SVG, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function drawBoard() {
+  const svg = $("board"), end = PAD + (N - 1) * STEP;
+  el("rect", { x: 0, y: 0, width: 620, height: 620, fill: "var(--board)" }, svg);
+  for (let i = 0; i < N; i++) {
+    const p = PAD + i * STEP;
+    el("line", { x1: PAD, y1: p, x2: end, y2: p, class: "grid-line" }, svg);
+    el("line", { x1: p, y1: PAD, x2: p, y2: end, class: "grid-line" }, svg);
+    el("text", { x: p, y: 16, class: "coord" }, svg).textContent = COLS[i];
+    el("text", { x: p, y: 604, class: "coord" }, svg).textContent = COLS[i];
+    el("text", { x: 16, y: p, class: "coord" }, svg).textContent = N - i;
+    el("text", { x: 604, y: p, class: "coord" }, svg).textContent = N - i;
+  }
+  for (const c of [3, 9, 15]) for (const r of [3, 9, 15])
+    el("circle", { cx: PAD + c * STEP, cy: PAD + r * STEP, r: 3.5, fill: "var(--board-line)" }, svg);
+  el("g", { id: "stones" }, svg);
+  const spots = el("g", { id: "spots" }, svg);
+  for (let r = 1; r <= N; r++) for (const c of COLS) {
+    const [x, y] = xy(c + r);
+    const s = el("circle", { cx: x, cy: y, r: 14, class: "spot", "data-name": c + r }, spots);
+    el("title", {}, s).textContent = c + r;
+  }
+  spots.addEventListener("click", (e) => {
+    const name = e.target.getAttribute("data-name");
+    if (name) placeStones([name]);
+  });
+}
+let drawn = new Set(); // 已經畫過的子，只有新下的子才播放動畫
+function drawStones() {
+  const g = $("stones");
+  g.replaceChildren();
+  const now = new Set();
+  const lastTurn = S.turns[S.turns.length - 1];
+  const put = (name, side, extra) => {
+    const [x, y] = xy(name), key = side + name;
+    now.add(key);
+    el("circle", { cx: x, cy: y, r: 13, class: "stone-" + side + (drawn.has(key) ? "" : " stone") }, g);
+    if (extra === "last") el("circle", { cx: x, cy: y, r: 4, class: "last-dot" }, g);
+    if (extra === "pending") el("circle", { cx: x, cy: y, r: 16, class: "pending-ring" }, g);
+    if (S.line.includes(name)) el("circle", { cx: x, cy: y, r: 16, class: "win-ring" }, g);
+  };
+  for (const t of S.turns) for (const c of t.cells) put(c, t.side, t === lastTurn ? "last" : "");
+  for (const c of S.pending) put(c, S.human, "pending");
+  drawn = now;
+  const used = occupied();
+  for (const s of $("spots").children) s.classList.toggle("taken", used.has(s.getAttribute("data-name")));
+  $("board").classList.toggle("locked", !myTurn());
+}
+
+// ───── 右側的文字 ─────
+function render() {
+  drawStones();
+  const st = $("status");
+  st.replaceChildren();
+  const add = (cls, text) => {
+    if (cls) { const i = document.createElement("span"); i.className = cls; i.setAttribute("aria-hidden", "true"); st.appendChild(i); }
+    st.appendChild(document.createTextNode(text));
+  };
+  const model = other(S.human);
+  if (S.winner === "draw") add("", "棋盤下滿了，和局。");
+  else if (S.winner) add("chip " + S.winner, S.winner === S.human ? `你（${SIDE_TEXT[S.human]}）獲勝！` : `模型（${SIDE_TEXT[model]}）獲勝。`);
+  else if (S.busy) add("spinner", S.busy);
+  else if (S.failed) add("", "暫停：等待重試。");
+  else if (toMove() === S.human) {
+    const left = need() - S.pending.length;
+    add("chip " + S.human, `輪到你（${SIDE_TEXT[S.human]}）：${S.pending.length ? `還要再下 ${left} 子` : `請下 ${left} 子`}`);
+  } else add("spinner", "模型思考中……");
+
+  $("error").hidden = !S.failed;
+  if (S.failed) $("error-text").textContent = S.failed.message;
+
+  const canUndo = !S.busy && (S.pending.length > 0 || S.turns.some((t) => t.side === S.human));
+  $("undo").disabled = !canUndo;
+  $("bot").disabled = !myTurn() || S.pending.length > 0;
+  $("coord").disabled = !myTurn();
+  $("coord-form").querySelector("button").disabled = !myTurn();
+  $("new-black").disabled = $("new-white").disabled = Boolean(S.busy);
+
+  // 模型最近一手的說明
+  const last = [...S.turns].reverse().find((t) => t.by === "model");
+  $("answer-empty").hidden = Boolean(last);
+  $("answer-lines").hidden = $("answer-meta").hidden = !last;
+  $("illegal").hidden = !(last && last.info.illegal);
+  if (last) {
+    const dl = $("answer-lines");
+    dl.replaceChildren();
+    for (const line of last.info.output.split("\n").map((s) => s.trim()).filter(Boolean)) {
+      const cut = line.indexOf("：");
+      const row = document.createElement("div");
+      row.style.display = "contents";
+      if (cut > 0 && line.startsWith("落子")) row.className = "move";
+      const dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = cut > 0 ? line.slice(0, cut) : "";
+      dd.textContent = cut > 0 ? line.slice(cut + 1) : line;
+      row.append(dt, dd);
+      dl.appendChild(row);
+    }
+    $("answer-meta").textContent = `第 ${S.turns.indexOf(last) + 1} 手・回答時間 ${last.info.seconds} 秒`;
+    if (last.info.illegal) {
+      const said = last.info.answer.length ? last.info.answer.join("、") : "沒有給出座標";
+      $("illegal-text").textContent =
+        `模型的回答違規（${last.info.illegal}；原本回答：${said}）。` +
+        `已保留合法的子，其餘由啟發式程式補下，實際落子：${last.cells.join("、")}。`;
+    }
+  }
+
+  const ol = $("history");
+  ol.replaceChildren();
+  S.turns.forEach((t, i) => {
+    const li = document.createElement("li");
+    const who = t.by === "model" ? "模型" : t.by === "bot" ? "程式代下" : "你";
+    const cells = [["n", `${i + 1}.`], ["who", `${SIDE_TEXT[t.side][0]}（${who}）`], ["", t.cells.join(" ")]];
+    if (t.info && t.info.illegal) cells.push(["flag", "違規，已補下"]);
+    for (const [cls, text] of cells) { const s = document.createElement("span"); s.className = cls; s.textContent = text; li.appendChild(s); }
+    ol.appendChild(li);
+  });
+  $("history-empty").hidden = S.turns.length > 0;
+  ol.scrollTop = ol.scrollHeight;
+}
+
+// ───── 和伺服器溝通 ─────
+function payload() {
+  const lastTurn = S.turns[S.turns.length - 1];
+  return {
+    human: S.human,
+    black: S.turns.filter((t) => t.side === "black").flatMap((t) => t.cells),
+    white: S.turns.filter((t) => t.side === "white").flatMap((t) => t.cells),
+    last: lastTurn ? lastTurn.cells : null,
+  };
+}
+async function post(path) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 180000);
+  try {
+    const res = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload()), signal: ctl.signal });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || `伺服器回應 ${res.status}`);
+    return data;
+  } catch (e) {
+    if (e.name === "AbortError") throw new Error("等了 3 分鐘沒有回應。");
+    if (e instanceof TypeError) throw new Error("連不上伺服器，請確認 Demo 程式還在執行。");
+    throw e;
+  } finally { clearTimeout(timer); }
+}
+// 每開一局就換一個編號；舊棋局晚到的回應直接丟掉
+let gameId = 0;
+async function ask(path, message, apply) {
+  const id = gameId;
+  S.busy = message; S.failed = null; render();
+  try {
+    const data = await post(path);
+    if (id !== gameId) return;
+    S.busy = false;
+    apply(data);
+  } catch (e) {
+    if (id !== gameId) return;
+    S.busy = false;
+    S.failed = { message: e.message, retry: () => ask(path, message, apply) };
+  }
+  render();
+}
+// 請伺服器判斷勝負；輪到模型時順便請模型下一手
+function modelTurn() {
+  return ask("/api/play", "模型思考中……", (data) => {
+    if (data.move) S.turns.push({ side: data.side, cells: data.move, by: "model", info: data });
+    S.winner = data.winner; S.line = data.line || [];
+  });
+}
+
+// ───── 我的著手 ─────
+function placeStones(names, by = "human") {
+  if (!myTurn()) return "現在不能下子。";
+  if (S.pending.length + names.length > need()) return `這一手只能下 ${need()} 子。`;
+  const used = occupied();
+  for (const n of names) {
+    if (!/^[A-S](1[0-9]|[1-9])$/.test(n)) return `座標格式錯誤：${n}`;
+    if (used.has(n)) return `${n} 已經有棋子。`;
+    used.add(n);
+  }
+  S.pending.push(...names);
+  if (S.pending.length === need()) {
+    S.turns.push({ side: S.human, cells: S.pending, by });
+    S.pending = [];
+    modelTurn();
+  } else render();
+  return "";
+}
+function undo() {
+  if (S.busy) return;
+  if (S.pending.length) S.pending.pop();
+  else {
+    // 退回到我上一手之前：拿掉模型的回應和我的那一手
+    while (S.turns.length && S.turns[S.turns.length - 1].side !== S.human) S.turns.pop();
+    S.turns.pop();
+    S.winner = null; S.line = []; S.failed = null;
+  }
+  render();
+}
+function newGame(human) {
+  gameId++;
+  S = { human, turns: [], pending: [], busy: false, winner: null, line: [], failed: null };
+  drawn = new Set();
+  $("coord-error").textContent = "";
+  if (human === "white") modelTurn(); else render();
+}
+
+// ───── 按鈕 ─────
+$("new-black").addEventListener("click", () => newGame("black"));
+$("new-white").addEventListener("click", () => newGame("white"));
+$("undo").addEventListener("click", undo);
+$("retry").addEventListener("click", () => S.failed && S.failed.retry());
+$("bot").addEventListener("click", () => {
+  if (!myTurn() || S.pending.length) return;
+  ask("/api/bot", "程式計算中……", (data) => {
+    S.turns.push({ side: data.side, cells: data.move, by: "bot" });
+    queueMicrotask(modelTurn);
+  });
+});
+$("coord-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const names = $("coord").value.toUpperCase().match(/[A-Z]+\d+/g) || [];
+  const err = names.length ? placeStones(names) : "請輸入座標，例如 K10 L11。";
+  $("coord-error").textContent = err;
+  if (!err) $("coord").value = "";
+});
+
+drawBoard();
+render();
+fetch("/api/info").then((r) => r.json()).then((d) => { $("label").textContent = `對手：${d.label}・本機離線執行`; })
+  .catch(() => { $("label").textContent = "連不上伺服器"; });
+</script>
+</body>
+</html>

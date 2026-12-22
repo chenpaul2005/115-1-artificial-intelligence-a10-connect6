@@ -1,0 +1,50 @@
+{"id": "g01", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 2.1, "output": "理由：臺灣最高的山是玉山，其海拔約為3,952米，是臺灣的屋脊，也是中國東部地區的最高峰。\n答案：玉山"}
+{"id": "g02", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 1.7, "output": "理由：水是由兩個氫原子和一個氧原子組成的化合物，因此其化學式為 H₂O。\n答案：H₂O"}
+{"id": "g03", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 2.0, "output": "理由：太陽系中最大的行星是木星，它的體積和質量都遠超其他行星，甚至超過其他七顆行星的總和。\n答案：木星"}
+{"id": "g04", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 2.5, "output": "理由：植物在進行光合作用時，需要利用光能將二氧化碳和水轉化為葡萄糖和氧氣。因此，植物主要從空氣中吸收二氧化碳，並釋放氧氣。\n答案：二氧化碳"}
+{"id": "g05", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 1.6, "output": "理由：日本的首都是東京，它是日本最大的城市，也是政治、經濟、文化和交通的中心。\n答案：東京"}
+{"id": "g06", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 2.1, "output": "理由：西洋棋棋盤是 8×8 的方格，所以總共有 8×8＝64 個格子。\n答案：64"}
+{"id": "g07", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 3.1, "output": "理由：人體血液中的血球主要分為紅血球、白血球和血小板。其中，紅血球含有血紅素，能夠與氧氣結合，負責將氧氣從肺部運送到全身各組織，並帶回二氧化碳。\n答案：紅血球"}
+{"id": "g08", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 3.2, "output": "理由：地球繞太陽公轉一圈的時間稱為一個回歸年，大約是 365.24 天，因此通常說成 365 天，每四年補上 1 天（閏年）。\n答案：365 天"}
+{"id": "g09", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 2.8, "output": "理由：聲音是機械波，需要介質（如空氣、水、固體）的振動才能傳播。真空中沒有物質粒子，因此無法傳遞振動，聲音就無法在真空中傳播。\n答案：不能"}
+{"id": "g10", "category": "常識", "correct": true, "has_answer_line": true, "seconds": 3.3, "output": "理由：華氏溫度與攝氏溫度的換算公式為 F = C × 9/5 + 32。將 C = 0 代入，得到 F = 0 × 9/5 + 32 = 32。\n答案：32 度"}
+{"id": "g11", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.6, "output": "理由：17 乘以 23 可以拆解為 17 × (20 + 3) = 340 + 51 = 391。\n答案：391"}
+{"id": "g12", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.1, "output": "理由：12 乘以 12 等於 144，因此 144 的平方根是 12。\n答案：12"}
+{"id": "g13", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.2, "output": "理由：2 的 10 次方等於 2 連乘 10 次，即 1024。\n答案：1024"}
+{"id": "g14", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.0, "output": "理由：計算 200 的 15%，即 200 × 0.15 = 30。\n答案：30"}
+{"id": "g15", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 1.9, "output": "理由：在平面幾何中，任何三角形的三個內角之和恆為 180 度。\n答案：180度"}
+{"id": "g16", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 5.5, "output": "理由：從 1 加到 100 的總和可以用等差數列求和公式計算：$ \\frac{n(a_1 + a_n)}{2} $，其中 $ n = 100 $，$ a_1 = 1 $，$ a_n = 100 $。代入得 $ \\frac{100(1 + 100)}{2} = 5050 $。\n答案：5050"}
+{"id": "g17", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.8, "output": "理由：長方形的面積計算公式為「長 × 寬」。將題目中的數值代入，即 8 公分 × 5 公分 = 40 平方公分。\n答案：40"}
+{"id": "g18", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.1, "output": "理由：將分數的分子除以分母，即 3 ÷ 4，結果為 0.75。\n答案：0.75"}
+{"id": "g19", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.5, "output": "理由：20 以下的質數有 2、3、5、7、11、13、17、19，其中最大的是 19。\n答案：19"}
+{"id": "g20", "category": "數學", "correct": true, "has_answer_line": true, "seconds": 2.4, "output": "理由：將等式兩邊同時減去 6，得到 2x = 14，再將兩邊同時除以 2，得到 x = 7。\n答案：7"}
+{"id": "g21", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 2.3, "output": "理由：已知小明比小華高，小華比小美高，因此身高順序為：小明 > 小華 > 小美。\n答案：小美"}
+{"id": "g22", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 2.4, "output": "理由：一週有 7 天，10 天等於 1 週加 3 天。從星期三開始，再過 3 天就是星期六。\n答案：星期六"}
+{"id": "g23", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 3.0, "output": "理由：這個數列的規律是每一項都是前一項的兩倍（2×2=4，4×2=8，8×2=16），因此下一項是 16×2=32。\n答案：32"}
+{"id": "g24", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 1.9, "output": "理由：既然所有的貓都是動物，而咪咪是一隻貓，那麼咪咪自然屬於動物。\n答案：動物"}
+{"id": "g25", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 2.5, "output": "理由：一打等於 12 顆，三打半就是 3.5 打。計算方式為 12 × 3.5 = 42。\n答案：42 顆"}
+{"id": "g26", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 3.0, "output": "理由：設 x 年後，爸爸年齡為 40 + x，兒子年齡為 10 + x。根據题意，40 + x = 3(10 + x)，解得 x = 5。\n答案：5"}
+{"id": "g27", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 3.2, "output": "理由：袋子裡總共有 3 顆紅球和 2 顆藍球，所以總共有 5 顆球。拿到紅球的機率就是紅球數量除以總球數，即 3/5。\n答案：3/5"}
+{"id": "g28", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 2.0, "output": "理由：乙比甲快，所以乙不是最後一名；甲也不是最後一名。因此，最後一名只能是丙。\n答案：丙"}
+{"id": "g29", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 2.8, "output": "理由：每剪一刀，繩子的段數就增加 1 段。原本只有 1 段，剪 3 刀後，段數為 1 + 3 = 4 段。\n答案：4 段"}
+{"id": "g30", "category": "邏輯推理", "correct": true, "has_answer_line": true, "seconds": 2.3, "output": "理由：根據邏輯的傳遞性，如果所有 A 都是 B，且所有 B 都是 C，那麼所有 A 必然也是 C。\n答案：C"}
+{"id": "g31", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 3.5, "output": "理由：「畫蛇添足」原意是畫蛇時多畫了腳，反而弄巧成拙。這個成語比喻做了多餘的事，反而把事情弄糟，或指做事畫蛇添足、多此一舉。\n答案：做了多餘的事，反而弄巧成拙。"}
+{"id": "g32", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 1.8, "output": "理由：「上升」指位置、程度、數量等由低到高，其反義詞為「下降」。\n答案：下降"}
+{"id": "g33", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 1.8, "output": "理由：英文單字 \"apple\" 在中文裡對應的翻譯是「蘋果」，指那種常見的水果。\n答案：蘋果"}
+{"id": "g34", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 1.6, "output": "理由：「謝謝你」是中文的感謝語，對應的英文是「Thank you」。\n答案：Thank you"}
+{"id": "g35", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 1.4, "output": "理由：成語「一石二鳥」比喻做一件事達到兩個目的。\n答案：鳥"}
+{"id": "g36", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 2.0, "output": "理由：在句子「他昨天去圖書館借了三本書。」中，「他」是執行動作的主體，因此是主詞。\n答案：他"}
+{"id": "g37", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 2.0, "output": "理由：「快樂」表示心情愉快、高興，「歡喜」有相同的意思，都是指內心感到開心、喜悅。\n答案：歡喜"}
+{"id": "g38", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 2.1, "output": "理由：「I」翻譯為「我」，「like」翻譯為「喜歡」，「cats」翻譯為「貓」。\n答案：我喜歡貓。"}
+{"id": "g39", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 2.9, "output": "理由：「春眠不覺曉」出自唐代詩人孟浩然的《春曉》，全詩為：春眠不覺曉，處處聞啼鳥。夜來風雨聲，花落知多少。\n答案：處處聞啼鳥"}
+{"id": "g40", "category": "語文", "correct": true, "has_answer_line": true, "seconds": 2.1, "output": "理由：「床前明月光，疑是地上霜」出自唐代詩人李白的著名詩作《靜夜思》。\n答案：李白"}
+{"id": "g41", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 3.4, "output": "理由：在 Python 中，`len()` 函數用於計算序列的長度，對於字串而言，就是計算其中包含的字符數。\"hello\" 由 h、e、l、l、o 五個字符組成，因此結果為 5。\n答案：5"}
+{"id": "g42", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 4.4, "output": "理由：二進位數 1010 換算成十進位，可以將每一位的數字乘以對應的 2 的冪次，然後相加：\n1×2³ + 0×2² + 1×2¹ + 0×2⁰ = 8 + 0 + 2 + 0 = 10。\n答案：10"}
+{"id": "g43", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 2.6, "output": "理由：HTTP 狀態碼 404 表示伺服器無法找到客戶端所請求的資源，通常因為 URL 錯誤、資源已被刪除或從未存在。\n答案：找不到頁面（Not Found）"}
+{"id": "g44", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 2.4, "output": "理由：這種現象表示模型過度學習了訓練資料中的細節和雜訊，導致其泛化能力不足，無法有效處理未見過的資料。\n答案：過擬合"}
+{"id": "g45", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 3.3, "output": "理由：在 Python 中，`//` 是整數除法（地板除）運算符，它會返回商的整數部分，捨去小數。因此，3 除以 2 等於 1.5，取整後為 1。\n答案：1"}
+{"id": "g46", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 2.5, "output": "理由：位元（bit）是資料的最小單位，而位元組（byte）是由 8 個位元組成的，用於表示一個字元或數字。\n答案：8"}
+{"id": "g47", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 2.6, "output": "理由：在 Python 中，使用 `def` 關鍵字來定義函式（function）。例如：`def my_function():`。\n答案：def"}
+{"id": "g48", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 4.1, "output": "理由：在資料結構中，「後進先出」（Last In, First Out，簡稱 LIFO）是堆疊（Stack）的核心特性。新加入的資料會放在頂部，而移除資料時也是從頂部開始，就像一疊盤子，最後放上去的盤子會最先被拿走。\n答案：堆疊（Stack）"}
+{"id": "g49", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 1.9, "output": "理由：LLM 是 Large Language Model 的縮寫，中文通常翻譯為「大型語言模型」。\n答案：Large Language Model"}
+{"id": "g50", "category": "程式與 AI", "correct": true, "has_answer_line": true, "seconds": 2.8, "output": "理由：合併排序在每一層遞迴中都需要 O(n) 的時間來合併子陣列，而遞迴的層數為 O(log n)，因此總時間複雜度為 O(n log n)。\n答案：O(n log n)"}

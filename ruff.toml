@@ -1,0 +1,3 @@
+# A10 專題的 Ruff 設定（只檢查正式程式 connect6/）
+line-length = 100
+include = ["connect6/*.py"]

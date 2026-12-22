@@ -1,0 +1,10 @@
+12-14 12:34:22 attempt 1 starts, free 71 GB, checkpoint: none
+12-14 13:23:58 attempt 1 ended with code 1: RuntimeError: [METAL] Command buffer execution failed: Caused GPU Hang Error (00000003:kIOGPUCommandBufferCallbackErrorHang).
+12-14 13:24:58 attempt 2 starts, free 68 GB, checkpoint: {"done": 400, "seconds": 2676}
+12-14 16:26:22 attempt 2 ended with code 0: total 13557s, peak memory 26.0 GB
+12-14 16:26:22 TRAINING DONE
+12-14 17:05:06 results/connect6/dev_list_v3scan_2000.jsonl try 1: tactical 50/267  all 60/300  illegal 72/300  scan correct 88/300 total 2260 s, peak memory 16.1 GB 
+12-14 17:28:46 results/connect6/list_v3scan_2000_all.jsonl try 1: win 26/100  block 43/100  illegal 19/200  solved 69/200 total 1357 s, peak memory 15.5 GB 
+12-14 18:05:57 results/connect6/list_v3scan_2000_v2.jsonl try 1: block2 36/100  race 21/100  force 4/100  illegal 25/300  solved 61/300 total 2169 s, peak memory 15.6 GB 
+12-14 18:09:01 results/general/list_v3scan_2000.jsonl try 1: 常識 10/10  數學 10/10  邏輯推理 9/10  語文 10/10  程式與 AI 10/10  total 49/50 total 121 s, peak memory 14.8 GB 
+12-14 18:09:01 ALL DONE
