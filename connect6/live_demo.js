@@ -8,7 +8,9 @@ const CELL = /^[A-S](1[0-9]|[1-9])$/;
 const SIDE_TEXT = { black: "黑棋", white: "白棋" };
 const MODE_TEXT = { V5: "單獨上場", "V5-assisted": "＋ 軍師" };
 // 簡報與報告使用的正式名稱，放在「技術細節」裡對照
+const BASE = "A"; // 微調前的模型。答案是事先錄好的，只在「考考 V5」出現
 const MODE_NOTE = {
+  A: "微調前：原本的 Qwen3.8-27B，題目、提示詞與合法座標限制都和 V5 相同。回答上限是 1,000 token，V5 是 300。",
   V5: "V5 自選模式：模型自己選點，程式只排除不合法的座標。",
   "V5-assisted": "V5 輔助模式：模型先提案，搜尋程式（畫面上的軍師）檢查後保留或改下。",
 };
@@ -192,11 +194,12 @@ const EYES = {
 };
 const HEADS = {
   v5: (e, mood) => `<path d="M24 9V4" stroke="#ff9068" stroke-width="3"/><circle cx="24" cy="4" r="3" fill="#ffd061"/><rect x="1" y="20" width="5" height="11" rx="2.500" fill="#d9683f"/><rect x="42" y="20" width="5" height="11" rx="2.500" fill="#d9683f"/><rect x="4" y="9" width="40" height="34" rx="12" fill="#ff9068"/><rect x="9" y="15" width="30" height="21" rx="9" fill="${mood === "cool" ? "#ff9068" : "#2b1710"}"/>${e}`,
+  base: (e) => `<path d="M24 9V4" stroke="#8f877c" stroke-width="3"/><circle cx="24" cy="4" r="3" fill="#6f685f"/><rect x="1" y="20" width="5" height="11" rx="2.500" fill="#6f685f"/><rect x="42" y="20" width="5" height="11" rx="2.500" fill="#6f685f"/><rect x="4" y="9" width="40" height="34" rx="12" fill="#a79f93"/><rect x="9" y="15" width="30" height="21" rx="9" fill="#24211e"/>${e}`,
   aide: (e) => `<rect x="5" y="10" width="38" height="33" rx="14" fill="#82baff"/><path d="M8 17L11 3h26l3 14z" fill="#234a7c"/><path d="M18 3v13M30 3v13" stroke="#82baff" stroke-width="1.600"/><rect x="4" y="14" width="40" height="5" rx="2.500" fill="#ffd061"/>${e}<path d="M12.500 25a5.500 5.500 0 1 0 11 0 5.500 5.500 0 1 0-11 0M24.500 25a5.500 5.500 0 1 0 11 0 5.500 5.500 0 1 0-11 0" fill="none" stroke="#234a7c" stroke-width="1.800"/><path d="M20 34q4 3 8 0" fill="none" stroke="#234a7c" stroke-width="2.400" stroke-linecap="round"/><path d="M21 42h6l-3 6z" fill="#234a7c"/>`,
   you: (e, mood) => `<rect x="2" y="2" width="44" height="44" rx="14" fill="#86cf5f"/><rect x="8" y="9" width="32" height="32" rx="15" fill="#fff3d9"/><path d="M8 24Q7 6 24 6t16 18Q38 15 29 14 20 19 8 24z" fill="#33521f"/>${e}${mood === "idle" ? '<path d="M20 32.500q4 3 8 0" fill="none" stroke="#1c3510" stroke-width="2.200" stroke-linecap="round"/>' : ""}`,
   bot: (e) => `<rect x="4" y="8" width="40" height="34" rx="6" fill="#ffd061"/><path d="M12 42v4M36 42v4" stroke="#a87b16" stroke-width="4"/>${e}`,
 };
-const INK = { v5: "#fff", aide: "#12294a", you: "#1c3510", bot: "#4a3500" };
+const INK = { v5: "#fff", base: "#e4ddd2", aide: "#12294a", you: "#1c3510", bot: "#4a3500" };
 function face(kind, mood = "idle") {
   const s = svg("svg", { viewBox: "0 0 48 48", class: `face${mood === "thinking" ? " thinking" : ""}`, "aria-hidden": "true" });
   s.innerHTML = HEADS[kind]((EYES[mood] || EYES.idle)(INK[kind]), mood);
@@ -249,6 +252,36 @@ function decision(info, mode, meta) {
   d.addEventListener("toggle", () => { textOpen = d.open; });
   box.append(d);
   return box;
+}
+// 微調前的模型保存的答案。它常常寫到上限還沒選好，所以引用最後幾句，看得出停在哪裡
+function beforeTuning(info) {
+  const box = document.createDocumentFragment(), text = info.model_text.split("\n落子：")[0];
+  const lines = text.split("\n").map((x) => x.replace(/^[\s*]+/, "").replace(/\*\*/g, "")).filter(Boolean);
+  let tail = lines.pop() || "";
+  while (lines.length && tail.length < 45) tail = `${lines.pop()} ${tail}`;
+  box.append(bubble("base", "微調前（原本的模型）", h("div", "", "我下 ", ...chips(info.move)), h("p", "quote", info.forced_line ? `……${tail}……` : tail)),
+    info.forced_line ? h("p", "meta", `寫到長度上限（${info.token_limit.toLocaleString("en-US")} token）還沒選好，程式請它立刻作答。用了 ${info.seconds.toFixed(1)} 秒。`)
+      : h("p", "meta", `用了 ${info.seconds.toFixed(1)} 秒。`));
+  const d = h("details", "", h("summary", "", "技術細節"), h("p", "meta", MODE_NOTE[BASE]), h("p", "model-text", info.model_text));
+  d.open = textOpen;
+  d.addEventListener("toggle", () => { textOpen = d.open; });
+  box.append(d);
+  return box;
+}
+// V5 作答時，把它正在寫的原文直接顯示出來。寫完後換成整理過的說明
+function showWriting(card, wait) {
+  if (card.dataset.key !== wait.id) {
+    card.dataset.key = wait.id;
+    card.replaceChildren(h("div", "msg v5", face("v5", "thinking"), h("div", "say", h("span", "name", "V5（AI）正在作答"), h("div", "live"))));
+    card.classList.remove("old");
+  }
+  const lines = wait.text.split("\n").filter(Boolean).map((line) => {
+    const [, label, rest] = /^([^：]{1,12}：)?(.*)$/.exec(line);
+    return h("p", label === "落子：" ? "move" : "", label ? h("b", "", label) : null, rest);
+  });
+  if (lines.length) lines[lines.length - 1].append(h("i", "caret"));
+  card.querySelector(".live").replaceChildren(...lines);
+  card.scrollTop = card.scrollHeight;
 }
 
 // ───── 慶祝效果 ─────
@@ -332,7 +365,8 @@ async function api(path, body, signal) {
 }
 // 送出一次需要模型計算的請求。owner 是發出請求的狀態，同時只能等一個回應。
 // check 確認回應屬於目前的局面；重新開始、停止等待之後才到的回應都會被丟掉。
-async function ask(owner, path, body, check, apply, redraw) {
+// typed 在 V5 多寫了一段文字時呼叫，只更新說明卡，不重畫棋盤。
+async function ask(owner, path, body, check, apply, redraw, typed) {
   const wait = { id: uid(), start: Date.now(), control: new AbortController(), queued: false };
   const live = () => owner.wait === wait;
   owner.wait = wait;
@@ -342,6 +376,7 @@ async function ask(owner, path, body, check, apply, redraw) {
     redraw();
   }, 1000);
   redraw();
+  follow(wait, live, typed);
   try {
     for (;;) {
       try {
@@ -370,6 +405,20 @@ async function ask(owner, path, body, check, apply, redraw) {
   }
   redraw();
 }
+// 每 0.1 秒問一次 V5 寫到哪裡。這裡失敗也不影響棋局，落子仍以正式的回應為準
+async function follow(wait, live, typed) {
+  while (live()) {
+    await new Promise((r) => setTimeout(r, 100));
+    if (!live()) return;
+    try {
+      const { text } = await api("/api/writing", { request_id: wait.id }, wait.control.signal);
+      if (live() && text && text !== wait.text) {
+        wait.text = text;
+        typed(wait);
+      }
+    } catch { /* 下一次再問 */ }
+  }
+}
 function endWait(owner) {
   if (owner.wait) clearInterval(owner.wait.timer);
   owner.wait = null;
@@ -387,7 +436,7 @@ function waiting(owner, redraw) {
   const dots = h("span", "dots", h("i"), h("i"), h("i"));
   const out = [owner.wait.queued ? "等 V5 準備好" : "V5 思考中", dots, clock,
     button("停止等待", () => { stopWait(owner, "已停止等待。棋局沒有改變。"); redraw(); }),
-    h("small", "", s >= SLOW ? "仍在計算。可以繼續等，或先看「精彩棋局」。" : "V5 正在看棋盤，通常 6 秒左右就會下")];
+    h("small", "", s >= SLOW ? "仍在計算。可以繼續等，或先看「精彩棋局」。" : owner.wait.text ? "V5 正在邊想邊寫，寫完就作答" : "V5 正在看棋盤，通常 6 秒左右就會下")];
   return out;
 }
 function showError(box, message, ...actions) {
@@ -453,7 +502,7 @@ function modelTurn() {
       game.line = d.line;
       game.fresh = Boolean(d.winner); // 剛分出勝負才播放慶祝效果
       save();
-    }, renderPlay);
+    }, renderPlay, (wait) => { if (G === game) showWriting($("game-card"), wait); });
 }
 // 下子。整批檢查通過才放上棋盤，錯誤時回傳原因且局面不變
 function place(cells) {
@@ -629,7 +678,8 @@ function renderPlay() {
   // 說明卡：回看時顯示那一手，否則顯示 V5 最近一手
   const shown = G.review === null ? G.turns.findLastIndex((t) => t.by === "v5") : at - 1, t = G.turns[shown];
   const card = $("game-card"), key = `${G.id}/${shown}/${G.turns.length > shown}`;
-  if (card.dataset.key !== key) {
+  if (G.wait && G.wait.text) showWriting(card, G.wait);
+  else if (card.dataset.key !== key) {
     card.dataset.key = key;
     if (!t) card.replaceChildren(h("ol", "steps", h("li", "", h("i", "", "1"), h("span", "", h("b", "", "輪流下棋"), "，黑棋第一手 1 顆，之後每次 2 顆")),
       h("li", "", h("i", "", "2"), h("span", "", h("b", "", "先連成 6 顆就贏"), "，橫、直、斜都可以")), h("li", "", h("i", "", "3"), h("span", "", "V5 下完，會在這裡", h("b", "", "說明它的想法")))));
@@ -642,7 +692,7 @@ function renderPlay() {
     card.scrollTop = 0;
   }
 
-  card.classList.toggle("old", Boolean(G.wait)); // V5 還在想，先把上一手的說明變淡
+  card.classList.toggle("old", Boolean(G.wait && !G.wait.text)); // V5 還在想，先把上一手的說明變淡
 
   const list = $("history"), stamp = `${G.id}/${G.turns.length}/${G.review}`;
   if (list.dataset.key !== stamp) {
@@ -714,6 +764,7 @@ async function restore() {
 // 每一題各自保存題目、觀眾選的兩點與結果。切換模式只重畫，不會再計算
 const P = { id: "t304", items: {} };
 const PUZZLE_TEXT = { t304: "第 1 題：一步獲勝", t404: "第 2 題：讓對手擋不完" };
+const DUEL = { A: "微調前", V5: "微調後 V5", "V5-assisted": "V5 ＋ 軍師" };
 const PUZZLE_ASK = { t304: ["白棋下 2 顆，怎麼直接獲勝？", "win"], t404: ["白棋下 2 顆，怎麼讓黑棋擋不完？", "force"] };
 const Q = () => P.items[P.id];
 async function openPuzzle(id) {
@@ -729,7 +780,8 @@ function compareNow() {
   const q = Q(), id = P.id;
   if (!q || q.wait) return;
   q.result = null;
-  ask(q, "/api/compare", { id }, (d) => d.id === id && !d.recorded, (d) => setResult(q, d), renderPuzzle);
+  ask(q, "/api/compare", { id }, (d) => d.id === id && !d.recorded, (d) => setResult(q, d), renderPuzzle,
+    (wait) => { if (Q() === q) showWriting($("puzzle-card"), wait); });
 }
 async function showRecorded() {
   const q = Q(), id = P.id;
@@ -757,7 +809,7 @@ function renderPuzzle() {
   $("recorded").disabled = !q;
   $("recorded").classList.toggle("primary", Boolean(SAVED));
   $("hide-answer").hidden = !q || !q.result;
-  $("mode-tabs").hidden = !q || !q.result;
+  $("mode-tabs").hidden = $("totals").hidden = !q || !q.result;
   showError($("puzzle-error"), q ? q.failed : "題目還沒載入。", ...(q ? [] : [button("再試一次", () => openPuzzle(P.id))]));
   if (!q || !q.data) { puzzleBoard.draw({ black: [], white: [], locked: true }); return; }
 
@@ -767,31 +819,42 @@ function renderPuzzle() {
   if (!q.result) {
     puzzleBoard.draw({ ...add(start, side, q.picks), pending: q.picks, locked: Boolean(q.wait) });
     setStatus($("puzzle-status"), q.wait ? waiting(q, renderPuzzle) : [asking, h("small", "", q.picks.length ? `你們選了 ${q.picks.join("、")}` : "你們先猜，在棋盤上點 2 個位置")]);
+    if (q.wait && q.wait.text) return showWriting(card, q.wait);
+    delete card.dataset.key;
     const step = (n, title, text) => h("li", "", h("i", "", n), h("span", "", h("b", "", title), text));
-    card.replaceChildren(h("ol", "steps", step("1", "大家先猜", "：點棋盤上的 2 個交叉點"), step("2", SAVED ? "看 V5 的答案" : "換 V5 作答", SAVED ? "：這裡是之前的作答紀錄" : "：它看不到你們的答案"), step("3", "比一比", "：有沒有軍師，差在哪裡？")));
+    card.replaceChildren(h("ol", "steps", step("1", "大家先猜", "：點棋盤上的 2 個交叉點"), step("2", SAVED ? "看 V5 的答案" : "換 V5 作答", SAVED ? "：這裡是之前的作答紀錄" : "：它看不到你們的答案"), step("3", "比一比", "：微調前、微調後，差在哪裡？")));
     return;
   }
   const r = q.result, one = r.results[q.mode], pic = one.picture, after = add(start, side, one.move);
   puzzleBoard.draw({ ...(q.defend && pic.defense ? add(after, other(side), pic.defense) : after), locked: true, last: one.move, line: pic.line, threats: pic.threats.map((t) => t.cells), defense: q.defend ? pic.defense : [], ...shiftMarks(one) });
-  setStatus($("puzzle-status"), [asking, h("small", "", r.recorded ? "這是之前的作答紀錄，不是現場計算" : `V5 現場作答，用了 ${r.seconds} 秒`)]);
+  delete card.dataset.key;
+  setStatus($("puzzle-status"), [asking, q.mode === BASE ? h("small", "record", "微調前的答案是事先錄好的，不是現場計算") : h("small", "", r.recorded ? "這是之前的作答紀錄，不是現場計算" : `V5 現場作答，用了 ${r.seconds} 秒`)]);
   $("mode-tabs").replaceChildren(...Object.keys(r.results).map((mode) => {
     const x = r.results[mode], b = button("", () => { q.mode = mode; q.defend = false; renderPuzzle(); });
-    b.append(h("span", "faces", face("v5"), mode === "V5" ? null : face("aide")), h("span", "", h("b", "", mode === "V5" ? "V5 單獨作答" : "V5 ＋ 軍師"), h("span", x.solved ? "good" : "wrong", x.solved ? "✓ 答對了" : "✗ 沒答對")));
+    b.append(h("span", "faces", face(mode === BASE ? "base" : "v5"), mode === "V5-assisted" ? face("aide") : null), h("span", "", h("b", "", DUEL[mode]), h("span", x.solved ? "good" : "wrong", x.solved ? "✓ 答對了" : "✗ 沒答對")));
     b.dataset.key = mode;
     return b;
   }));
   press($("mode-tabs"), q.mode);
+  if (!$("totals").children.length) $("totals").append(h("p", "", `同樣 ${r.totals.count} 題，各答對幾題`),
+    ...Object.keys(DUEL).map((mode, i) => {
+      const bar = h("i", mode === BASE ? "base" : mode === "V5" ? "v5" : "aide");
+      bar.style.width = `${(r.totals[mode] / r.totals.count) * 100}%`;
+      bar.style.setProperty("--i", i);
+      return h("div", "", h("span", "", DUEL[mode]), h("span", "track", bar), h("b", "", String(r.totals[mode])));
+    }), h("p", "meta", "前兩條是微調的效果，第三條多了搜尋程式幫忙"));
   const act = describe(start, side, one.move, foe);
+  const missed = act.kind === "oops"; // 已經錯過獲勝或漏擋，再看對手怎麼擋沒有意義
   if (pic.winner) act.sub = `${me}直接連成 6 顆。`;
   else if (pic.need > 2) act.sub = `${me}有 ${pic.lines} 條線快連成了。${foe}要 ${pic.need} 顆才擋得完，但一次只能下 2 顆。`;
-  else if (pic.defense) act.sub = `可惜，${foe}下 ${pic.defense.join("、")} 就全部擋住了。`;
+  else if (pic.defense && !missed) act.sub = `可惜，${foe}下 ${pic.defense.join("、")} 就全部擋住了。`;
   card.replaceChildren(actLine(act));
-  if (pic.defense) card.append(button(q.defend ? "收起防守" : `看${foe}怎麼擋`, () => { q.defend = !q.defend; renderPuzzle(); }));
+  if (pic.defense && !missed) card.append(button(q.defend ? "收起防守" : `看${foe}怎麼擋`, () => { q.defend = !q.defend; renderPuzzle(); }));
   if (q.picks.length === 2) {
     const right = describe(start, side, q.picks, foe).kind === goal;
     card.append(h("p", right ? "good" : "", right ? "✓ 你們也答對了！" : "你們的答案沒有達成目標：", ...(right ? [" "] : []), ...chips(q.picks)));
   }
-  card.append(decision(one, q.mode, r.recorded ? `紀錄用時 ${r.seconds} 秒` : `現場計算 ${r.seconds} 秒，兩種模式共用同一次生成`));
+  card.append(q.mode === BASE ? beforeTuning(one) : decision(one, q.mode, r.recorded ? `紀錄用時 ${r.seconds} 秒` : `現場計算 ${r.seconds} 秒，兩種模式共用同一次生成`));
 }
 
 // ───── 棋譜重播 ─────

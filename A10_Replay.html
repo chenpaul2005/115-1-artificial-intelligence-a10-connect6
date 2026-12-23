@@ -164,6 +164,10 @@ legend { color: var(--muted); font-size: 0.92rem; font-weight: 600; padding: 0 0
 .say { position: relative; flex: 1; min-width: 0; background: var(--raised); border-radius: 4px 14px 14px 14px; padding: 8px 14px; font-size: 1.05rem; line-height: 1.45; }
 .msg.aide .say { background: #22344b; }
 .say > .name { font-size: 0.82rem; font-weight: 700; color: var(--v5); display: block; } .msg.aide .name { color: var(--aide); }
+.msg.base .name { color: #c9c1b5; }
+.live p { overflow-wrap: anywhere; } .live p + p { margin-top: 5px; } .live b { color: var(--muted); font-weight: 600; } .live .move, .live .move b { color: var(--gold); font-weight: 700; }
+.caret { display: inline-block; width: 0.5em; height: 1.05em; margin-left: 3px; vertical-align: -0.15em; border-radius: 2px; background: var(--v5); animation: caret 900ms steps(2, jump-none) infinite; }
+@keyframes caret { from { opacity: 1; } to { opacity: 0.2; } }
 .say .quote { color: #ded7cb; font-size: 0.98rem; margin-top: 3px; overflow-wrap: anywhere; }
 .chip { display: inline-block; font-weight: 700; padding: 0 9px; margin: 2px 2px; border-radius: 7px; background: #f6f2ea; color: #1b1917; font-variant-numeric: tabular-nums; line-height: 1.5; }
 .chip.out { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 2px #77706a; text-decoration: line-through; }
@@ -182,8 +186,24 @@ details summary { cursor: pointer; font-size: 0.88rem; color: var(--muted); padd
 .steps li { display: flex; gap: 12px; align-items: center; color: var(--muted); }
 .steps i { flex: none; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-weight: 700; background: var(--raised); color: var(--ink); }
 .steps b { color: var(--ink); }
-.duel button { display: flex; align-items: center; gap: 10px; text-align: left; padding: 8px 12px; }
-.duel .faces { width: auto; } .duel .face { width: 2.3rem; height: 2.3rem; } .duel b { display: block; font-size: 1.02rem; }
+.duel button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 8px 6px; }
+.duel .faces { width: auto; } .duel .face { width: 2.3rem; height: 2.3rem; } .duel b { display: block; font-size: 1.02rem; white-space: nowrap; }
+
+/* 500 題的成績。顏色跟著角色：灰＝微調前，橘紅＝V5，藍＝加上軍師 */
+#totals { display: grid; gap: 6px; padding: 10px 14px 12px; border-radius: var(--radius); background: var(--surface); }
+#totals > p:first-child { font-weight: 700; }
+#totals div { display: grid; grid-template-columns: 6.2rem 1fr 2.6rem; gap: 10px; align-items: center; font-size: 0.98rem; white-space: nowrap; }
+#totals .track { height: 0.8rem; border-radius: 4px; background: var(--rail); }
+#totals i { display: block; height: 100%; border-radius: 0 4px 4px 0; transform-origin: left; animation: grow 700ms var(--ease-out) both; animation-delay: calc(var(--i) * 140ms); }
+#totals i.base { background: #a79f93; } #totals i.v5 { background: var(--v5); } #totals i.aide { background: var(--aide); }
+#totals b { text-align: right; font-size: 1.2rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+@media (max-height: 899px) and (min-width: 1001px) { /* 720p 投影機：省下的高度留給 V5 與軍師的對話 */
+  .duel .faces { display: none; } .duel button { padding: 5px 6px; gap: 0; }
+  #totals { gap: 2px; padding: 8px 14px; } #totals > p, #totals div { font-size: 0.9rem; line-height: 1.35; } #totals b { font-size: 1.05rem; }
+  #puzzle { gap: 8px; } #puzzle .status { min-height: 0; } #puzzle .act svg { width: 2rem; height: 2rem; padding: 0.4rem; } #puzzle .card > * + * { margin-top: 7px; }
+  #puzzle .say { padding: 5px 12px; font-size: 0.95rem; } #puzzle .say .quote { font-size: 0.93rem; } #puzzle .say > .name { float: left; margin: 0.2rem 8px 0 0; } #puzzle .msg.v5 .quote { -webkit-line-clamp: 2; }
+}
+@keyframes grow { from { transform: scaleX(0); } }
 
 /* 棋譜：左欄黑棋、右欄白棋 */
 .history { list-style: none; margin: 0; padding: 0; flex: 0 0 auto; max-height: 4.1rem; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 2px 6px; font-variant-numeric: tabular-nums; scrollbar-color: var(--border) transparent; }
@@ -246,7 +266,7 @@ dialog .big { width: 100%; }
   #caption { font-size: 1rem; padding: 6px 14px; }
   dialog li { grid-template-columns: 6.5rem 1fr; } .demo .stone { width: 0.85rem; height: 0.85rem; }
 }
-@media (max-width: 460px) { .sides { grid-template-columns: 1fr; } .duel { flex-direction: column; } .race { font-size: 0.82rem; } .pips i { width: 0.7rem; height: 0.7rem; } }
+@media (max-width: 460px) { .sides { grid-template-columns: 1fr; } .race { font-size: 0.82rem; } .pips i { width: 0.7rem; height: 0.7rem; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { animation: none !important; transition: none !important; }
   button:active:not(:disabled) { transform: none; }
@@ -333,9 +353,10 @@ dialog .big { width: 100%; }
       <div class="segments" id="puzzle-tabs" role="group" aria-label="題目"></div>
       <div class="status" id="puzzle-status" role="status"></div>
       <div class="notice error" id="puzzle-error" role="alert" hidden></div>
-      <div class="segments duel" id="mode-tabs" role="group" aria-label="切換 V5 單獨作答與加上軍師" hidden></div>
+      <div class="segments duel" id="mode-tabs" role="group" aria-label="切換微調前、微調後與加上軍師的答案" hidden></div>
       <div class="card" id="puzzle-card"></div>
       <div class="controls">
+        <section id="totals" aria-label="500 題的成績" hidden></section>
         <button type="button" class="primary big" id="compare">換 V5 作答</button>
         <div class="row">
           <button type="button" id="recorded">看之前的作答紀錄</button>
@@ -375,7 +396,7 @@ dialog .big { width: 100%; }
   <form method="dialog"><button class="primary big">知道了</button></form>
 </dialog>
 <canvas id="fx" aria-hidden="true"></canvas>
-<script>window.A10_DATA = {"games": [{"id": "V5-assisted / search / 1", "title": "V5＋軍師 打敗搜尋程式", "mode": "V5-assisted", "opponent": "搜尋程式", "side": "white", "start": 11, "notes": {"11": "輪到 V5 了。按「下一手」看它怎麼贏。", "12": "V5 開始進攻，黑棋這次 2 顆都要用來防守。", "14": "黑棋下 2 顆也擋不完了！", "16": "V5 沿著斜線，從 D5 到 I10 連成 6 顆。"}, "turns": [{"side": "black", "cells": ["K12"], "by": "opening"}, {"side": "white", "cells": ["G10", "G8"], "by": "opening"}, {"side": "black", "cells": ["G9", "F9"], "by": "opponent"}, {"side": "white", "cells": ["I8", "H9"], "by": "v5", "info": {"proposal": ["H8", "H10"], "move": ["I8", "H9"], "override": "develop", "reason": "發展我方連線，同時限制對手的棋形。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 H8、H10 發展我方的連線並限制對手。\n落子：H8 H10", "seconds": null}}, {"side": "black", "cells": ["K6", "F11"], "by": "opponent"}, {"side": "white", "cells": ["F8", "H8"], "by": "v5", "info": {"proposal": ["H7", "H10"], "move": ["F8", "H8"], "override": "attack", "reason": "製造新的威脅，迫使對手防守（不保證獲勝）。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 H7、H10 發展我方的連線並限制對手。\n落子：H7 H10", "seconds": 5.16}}, {"side": "black", "cells": ["E8", "K8"], "by": "opponent"}, {"side": "white", "cells": ["H7", "H10"], "by": "v5", "info": {"proposal": ["H7", "H10"], "move": ["H7", "H10"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 H7、H10 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：H7 H10", "seconds": 5.48}}, {"side": "black", "cells": ["H6", "H11"], "by": "opponent"}, {"side": "white", "cells": ["I10", "J10"], "by": "v5", "info": {"proposal": ["I7", "I9"], "move": ["I10", "J10"], "override": "attack", "reason": "製造新的威脅，迫使對手防守（不保證獲勝）。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 I7、I9 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：I7 I9", "seconds": 5.77}}, {"side": "black", "cells": ["E10", "K10"], "by": "opponent"}, {"side": "white", "cells": ["I9", "K11"], "by": "v5", "info": {"proposal": ["I9", "I11"], "move": ["I9", "K11"], "override": "chain", "reason": "連續製造威脅：對手就算全部擋住，下一手仍能製造擋不完的威脅。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 I9、I11 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：I9 I11", "seconds": 6.2}}, {"side": "black", "cells": ["F6", "L12"], "by": "opponent"}, {"side": "white", "cells": ["E6", "I11"], "by": "v5", "info": {"proposal": ["I7", "J7"], "move": ["E6", "I11"], "override": "force", "reason": "製造對手兩子擋不完的威脅，下一手必勝。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 I7、J7 可以在橫線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：I7 J7", "seconds": 6.34}}, {"side": "black", "cells": ["I6", "J6"], "by": "opponent"}, {"side": "white", "cells": ["D5", "F7"], "by": "v5", "info": {"proposal": ["J8", "G6"], "move": ["D5", "F7"], "override": "win", "reason": "這一手可以直接連成六子獲勝。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：橫線（F6、H6、I6、J6、K6）\n理由：對手在橫線上已有五子（F6、H6、I6、J6、K6），下 G6 就能擋住，另一子下在 J8 發展我方的連線。同時在直線上形成我方的威脅。\n落子：J8 G6", "seconds": 8.57}}], "winner": "white", "line": ["D5", "E6", "F7", "G8", "H9", "I10"]}, {"id": "V5 / heuristic / 28", "title": "V5 單獨 打敗規則程式", "mode": "V5", "opponent": "規則程式", "side": "black", "start": 10, "notes": {"10": "兩邊都快贏了！現在輪到 V5。", "11": "搶先連成 6 顆。V5 單獨對規則程式 40 盤，只贏了這一盤。"}, "turns": [{"side": "black", "cells": ["J7"], "by": "opening"}, {"side": "white", "cells": ["K10", "I9"], "by": "opening"}, {"side": "black", "cells": ["J8", "J9"], "by": "v5", "info": {"proposal": ["J8", "J9"], "move": ["J8", "J9"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 J8、J9 發展我方的連線並限制對手。\n落子：J8 J9", "seconds": 4.24}}, {"side": "white", "cells": ["J10", "J6"], "by": "opponent"}, {"side": "black", "cells": ["K8", "K9"], "by": "v5", "info": {"proposal": ["K8", "K9"], "move": ["K8", "K9"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 K8、K9 發展我方的連線並限制對手。\n落子：K8 K9", "seconds": 4.57}}, {"side": "white", "cells": ["I10", "L10"], "by": "opponent"}, {"side": "black", "cells": ["H10", "M10"], "by": "v5", "info": {"proposal": ["H10", "M10"], "move": ["H10", "M10"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：橫線（I10、J10、K10、L10）\n理由：對手在橫線上已有四子（I10、J10、K10、L10），擋在 H10、M10，對手就無法連成六子。\n落子：H10 M10", "seconds": 6.62}}, {"side": "white", "cells": ["L9", "L8"], "by": "opponent"}, {"side": "black", "cells": ["K7", "K6"], "by": "v5", "info": {"proposal": ["K7", "K6"], "move": ["K7", "K6"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：下 K7、K6 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：K7 K6", "seconds": 5.39}}, {"side": "white", "cells": ["L7", "L6"], "by": "opponent"}, {"side": "black", "cells": ["K4", "K5"], "by": "v5", "info": {"proposal": ["K4", "K5"], "move": ["K4", "K5"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：直線（K6、K7、K8、K9）\n對手（白棋）的威脅：直線（L6、L7、L8、L9、L10）\n理由：對手雖然也有威脅，但輪到我方，可以先獲勝。我方在直線上已有四子（K6、K7、K8、K9），補上 K4、K5 連成六子獲勝。\n落子：K4 K5", "seconds": 8.24}}], "winner": "black", "line": ["K4", "K5", "K6", "K7", "K8", "K9"]}], "puzzles": {"t304": {"id": "t304", "objective": "白棋這一手能不能直接連成六子？", "side": "white", "need": 2, "black": ["C1", "F2", "E5", "I5", "D8", "E9", "Q9", "F10", "R10", "G11", "C12", "N14", "C16", "R16"], "white": ["L4", "N6", "R6", "O7", "C8", "P8", "O9", "B10", "G10", "L10", "Q11", "B14", "B15"]}, "t404": {"id": "t404", "objective": "白棋下哪兩子，黑棋下一手就擋不完？", "side": "white", "need": 2, "black": ["I1", "D4", "S4", "K5", "S5", "K6", "L7", "E8", "H8", "J9", "G11", "P12", "D13", "F16"], "white": ["O3", "C7", "Q8", "E9", "F9", "G10", "J10", "I11", "N11", "O11", "N12", "G13", "N15"]}}, "recorded": {"t304": {"id": "t304", "recorded": true, "seconds": 7.9, "generate_seconds": null, "results": {"V5": {"proposal": ["K3", "M5"], "move": ["K3", "M5"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：右上斜線（L4、N6、O7、P8）\n對手（黑棋）的威脅：右上斜線（D8、E9、F10、G11）\n理由：對手雖然也有威脅，但輪到我方，可以先獲勝。我方在右上斜線上已有四子（L4、N6、O7、P8），補上 K3、M5 連成六子獲勝。\n落子：K3 M5", "solved": true, "picture": {"winner": "white", "line": ["K3", "L4", "M5", "N6", "O7", "P8"], "threats": [], "lines": 0, "need": 0, "defense": null}}, "V5-assisted": {"proposal": ["K3", "M5"], "move": ["K3", "M5"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：右上斜線（L4、N6、O7、P8）\n對手（黑棋）的威脅：右上斜線（D8、E9、F10、G11）\n理由：對手雖然也有威脅，但輪到我方，可以先獲勝。我方在右上斜線上已有四子（L4、N6、O7、P8），補上 K3、M5 連成六子獲勝。\n落子：K3 M5", "solved": true, "picture": {"winner": "white", "line": ["K3", "L4", "M5", "N6", "O7", "P8"], "threats": [], "lines": 0, "need": 0, "defense": null}}}}, "t404": {"id": "t404", "recorded": true, "seconds": 7.35, "generate_seconds": null, "results": {"V5": {"proposal": ["N13", "N14"], "move": ["N13", "N14"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 N13、N14 之後，我方同時有兩條威脅：直線（N11、N12、N13、N14、N15）、橫線（I11、N11、O11）。對手 2 子無法全部擋住，下一回合我方必勝。\n落子：N13 N14", "solved": false, "picture": {"winner": null, "line": [], "threats": [{"cells": ["N9", "N10", "N11", "N12", "N13", "N14"], "gaps": ["N10", "N9"]}, {"cells": ["N10", "N11", "N12", "N13", "N14", "N15"], "gaps": ["N10"]}, {"cells": ["N11", "N12", "N13", "N14", "N15", "N16"], "gaps": ["N16"]}, {"cells": ["N12", "N13", "N14", "N15", "N16", "N17"], "gaps": ["N16", "N17"]}], "lines": 1, "need": 2, "defense": ["N10", "N16"]}}, "V5-assisted": {"proposal": ["N13", "N14"], "move": ["H12", "N13"], "override": "force", "reason": "製造對手兩子擋不完的威脅，下一手必勝。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 N13、N14 之後，我方同時有兩條威脅：直線（N11、N12、N13、N14、N15）、橫線（I11、N11、O11）。對手 2 子無法全部擋住，下一回合我方必勝。\n落子：N13 N14", "solved": true, "picture": {"winner": null, "line": [], "threats": [{"cells": ["L8", "K9", "J10", "I11", "H12", "G13"], "gaps": ["K9", "L8"]}, {"cells": ["K9", "J10", "I11", "H12", "G13", "F14"], "gaps": ["F14", "K9"]}, {"cells": ["J10", "I11", "H12", "G13", "F14", "E15"], "gaps": ["E15", "F14"]}, {"cells": ["N10", "N11", "N12", "N13", "N14", "N15"], "gaps": ["N10", "N14"]}, {"cells": ["N11", "N12", "N13", "N14", "N15", "N16"], "gaps": ["N14", "N16"]}], "lines": 2, "need": 3, "defense": null}}}}}};</script>
+<script>window.A10_DATA = {"games": [{"id": "V5-assisted / search / 1", "title": "V5＋軍師 打敗搜尋程式", "mode": "V5-assisted", "opponent": "搜尋程式", "side": "white", "start": 11, "notes": {"11": "輪到 V5 了。按「下一手」看它怎麼贏。", "12": "V5 開始進攻，黑棋這次 2 顆都要用來防守。", "14": "黑棋下 2 顆也擋不完了！", "16": "V5 沿著斜線，從 D5 到 I10 連成 6 顆。"}, "turns": [{"side": "black", "cells": ["K12"], "by": "opening"}, {"side": "white", "cells": ["G10", "G8"], "by": "opening"}, {"side": "black", "cells": ["G9", "F9"], "by": "opponent"}, {"side": "white", "cells": ["I8", "H9"], "by": "v5", "info": {"proposal": ["H8", "H10"], "move": ["I8", "H9"], "override": "develop", "reason": "發展我方連線，同時限制對手的棋形。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 H8、H10 發展我方的連線並限制對手。\n落子：H8 H10", "seconds": null}}, {"side": "black", "cells": ["K6", "F11"], "by": "opponent"}, {"side": "white", "cells": ["F8", "H8"], "by": "v5", "info": {"proposal": ["H7", "H10"], "move": ["F8", "H8"], "override": "attack", "reason": "製造新的威脅，迫使對手防守（不保證獲勝）。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 H7、H10 發展我方的連線並限制對手。\n落子：H7 H10", "seconds": 5.16}}, {"side": "black", "cells": ["E8", "K8"], "by": "opponent"}, {"side": "white", "cells": ["H7", "H10"], "by": "v5", "info": {"proposal": ["H7", "H10"], "move": ["H7", "H10"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 H7、H10 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：H7 H10", "seconds": 5.48}}, {"side": "black", "cells": ["H6", "H11"], "by": "opponent"}, {"side": "white", "cells": ["I10", "J10"], "by": "v5", "info": {"proposal": ["I7", "I9"], "move": ["I10", "J10"], "override": "attack", "reason": "製造新的威脅，迫使對手防守（不保證獲勝）。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 I7、I9 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：I7 I9", "seconds": 5.77}}, {"side": "black", "cells": ["E10", "K10"], "by": "opponent"}, {"side": "white", "cells": ["I9", "K11"], "by": "v5", "info": {"proposal": ["I9", "I11"], "move": ["I9", "K11"], "override": "chain", "reason": "連續製造威脅：對手就算全部擋住，下一手仍能製造擋不完的威脅。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 I9、I11 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：I9 I11", "seconds": 6.2}}, {"side": "black", "cells": ["F6", "L12"], "by": "opponent"}, {"side": "white", "cells": ["E6", "I11"], "by": "v5", "info": {"proposal": ["I7", "J7"], "move": ["E6", "I11"], "override": "force", "reason": "製造對手兩子擋不完的威脅，下一手必勝。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 I7、J7 可以在橫線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：I7 J7", "seconds": 6.34}}, {"side": "black", "cells": ["I6", "J6"], "by": "opponent"}, {"side": "white", "cells": ["D5", "F7"], "by": "v5", "info": {"proposal": ["J8", "G6"], "move": ["D5", "F7"], "override": "win", "reason": "這一手可以直接連成六子獲勝。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：橫線（F6、H6、I6、J6、K6）\n理由：對手在橫線上已有五子（F6、H6、I6、J6、K6），下 G6 就能擋住，另一子下在 J8 發展我方的連線。同時在直線上形成我方的威脅。\n落子：J8 G6", "seconds": 8.57}}], "winner": "white", "line": ["D5", "E6", "F7", "G8", "H9", "I10"]}, {"id": "V5 / heuristic / 28", "title": "V5 單獨 打敗規則程式", "mode": "V5", "opponent": "規則程式", "side": "black", "start": 10, "notes": {"10": "兩邊都快贏了！現在輪到 V5。", "11": "搶先連成 6 顆。V5 單獨對規則程式 40 盤，只贏了這一盤。"}, "turns": [{"side": "black", "cells": ["J7"], "by": "opening"}, {"side": "white", "cells": ["K10", "I9"], "by": "opening"}, {"side": "black", "cells": ["J8", "J9"], "by": "v5", "info": {"proposal": ["J8", "J9"], "move": ["J8", "J9"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 J8、J9 發展我方的連線並限制對手。\n落子：J8 J9", "seconds": 4.24}}, {"side": "white", "cells": ["J10", "J6"], "by": "opponent"}, {"side": "black", "cells": ["K8", "K9"], "by": "v5", "info": {"proposal": ["K8", "K9"], "move": ["K8", "K9"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：目前雙方都沒有可以直接獲勝的威脅，下 K8、K9 發展我方的連線並限制對手。\n落子：K8 K9", "seconds": 4.57}}, {"side": "white", "cells": ["I10", "L10"], "by": "opponent"}, {"side": "black", "cells": ["H10", "M10"], "by": "v5", "info": {"proposal": ["H10", "M10"], "move": ["H10", "M10"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：橫線（I10、J10、K10、L10）\n理由：對手在橫線上已有四子（I10、J10、K10、L10），擋在 H10、M10，對手就無法連成六子。\n落子：H10 M10", "seconds": 6.62}}, {"side": "white", "cells": ["L9", "L8"], "by": "opponent"}, {"side": "black", "cells": ["K7", "K6"], "by": "v5", "info": {"proposal": ["K7", "K6"], "move": ["K7", "K6"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：無\n對手（白棋）的威脅：無\n理由：下 K7、K6 可以在直線上形成威脅，若對手不擋，我方下一手就能連成六子。\n落子：K7 K6", "seconds": 5.39}}, {"side": "white", "cells": ["L7", "L6"], "by": "opponent"}, {"side": "black", "cells": ["K4", "K5"], "by": "v5", "info": {"proposal": ["K4", "K5"], "move": ["K4", "K5"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（黑棋）的威脅：直線（K6、K7、K8、K9）\n對手（白棋）的威脅：直線（L6、L7、L8、L9、L10）\n理由：對手雖然也有威脅，但輪到我方，可以先獲勝。我方在直線上已有四子（K6、K7、K8、K9），補上 K4、K5 連成六子獲勝。\n落子：K4 K5", "seconds": 8.24}}], "winner": "black", "line": ["K4", "K5", "K6", "K7", "K8", "K9"]}], "puzzles": {"t304": {"id": "t304", "objective": "白棋這一手能不能直接連成六子？", "side": "white", "need": 2, "black": ["C1", "F2", "E5", "I5", "D8", "E9", "Q9", "F10", "R10", "G11", "C12", "N14", "C16", "R16"], "white": ["L4", "N6", "R6", "O7", "C8", "P8", "O9", "B10", "G10", "L10", "Q11", "B14", "B15"]}, "t404": {"id": "t404", "objective": "白棋下哪兩子，黑棋下一手就擋不完？", "side": "white", "need": 2, "black": ["I1", "D4", "S4", "K5", "S5", "K6", "L7", "E8", "H8", "J9", "G11", "P12", "D13", "F16"], "white": ["O3", "C7", "Q8", "E9", "F9", "G10", "J10", "I11", "N11", "O11", "N12", "G13", "N15"]}}, "recorded": {"t304": {"id": "t304", "recorded": true, "seconds": 7.9, "generate_seconds": null, "results": {"A": {"proposal": ["C7", "H12"], "move": ["C7", "H12"], "override": null, "reason": null, "decode_adjusted": true, "forced_line": true, "model_text": "**局面分析：**\n\n1.  **黑棋威脅**：\n    *   黑棋在 D8-E9-F10-G11 形成一條 4 連斜線。\n    *   這條線的兩端是 C7 和 H12。\n    *   如果黑棋下一手能同時佔據 C7 和 H12，或者佔據其中一點並形成「活四」（兩端皆空），白棋將面臨極大壓力。\n    *   目前 C7 和 H12 都是空點。黑棋若下 C7, H12，則形成 C7-D8-E9-F10-G11-H12 的 6 連，直接獲勝。\n    *   因此，白棋**必須**阻擋黑棋的這條 4 連線。白棋可以佔據 C7 或 H12 中的任意一點來破壞黑棋的連成 6 子的可能性（因為 Connect6 規則下，只要有一端被擋，黑棋無法再延伸成 6 連，除非黑棋能同時下兩子形成新的威脅，但通常單點阻擋活四/沖四是首選）。\n    *   讓我們檢查 C7 和 H12 的狀態：\n        *   C7：空。\n        *   H12：空。\n    *   白棋必須下其中一個點來防守。\n\n2.  **白棋機會**：\n    *   白棋在 L4-N6-O7-P8 有一條 4 連斜線（右上斜）。\n    *   這條線的兩端是 K5 和 Q9。\n    *   Q9 已經被黑棋佔據（黑棋 Q9）。\n    *   K5 是空點。\n    *   如果白棋佔據 K5，則形成 K5-L4-M5-N6-O7-P8 的 6 連？\n        *   讓我們檢查 K5-L4-M5-N6-O7-P8 是否共線。\n        *   L4 (12, 4), M5 (13, 5), N6 (14, 6), O7 (15, 7), P8 (16, 8)。\n        *   斜率是 1。\n        *   K5 是 (11, 5)。\n        *   L4 是 (12, 4)。\n        *   K5 和 L4 不在同一條斜率為 1 的線上。K5-L4 的斜率是 (4-5)/(12-11) = -1。\n        *   所以 K5 不在 L4-N6-O7-P8 這條線上。\n        *   這條線的延伸點應該是：\n            *   左上端：K5? 不，L4 的左上鄰居是 K5 (11,5) 嗎？\n                *   L=12, 4. 左上 (11, 5) 是 K5。\n                *   但是 L4, M5, N6... 是右下方向。\n                *   所以 L4 的「左上」方向是 K5。\n                *   讓我們確認 L4, M5, N6, O7, P8 是否共線。\n                *   L(12,4), M(13,5), N(14,6), O(15,7), P(16,8)。是的，斜率 1。\n                *   這條線的兩端是 K5 (11,5) 和 Q9 (17,9)。\n                *   Q9 是黑棋。\n                *   K5 是空點。\n                *   如果白棋下 K5，則形成 K5-L4-M5-N6-O7-P8 的 6 連？\n                *   等等，K5 是 (11,5)。L4 是 (12,4)。\n                *   K5 和 L4 相鄰嗎？是的，對角線相鄰。\n                *   但是 K5, L4, M5... 這條線是斜率 -1 還是 1？\n                *   K(11,5) -> L(12,4) -> M(13,3)... 這是斜率\n落子：C7 H12", "solved": false, "picture": {"winner": null, "line": [], "threats": [{"cells": ["K3", "L4", "M5", "N6", "O7", "P8"], "gaps": ["K3", "M5"]}], "lines": 1, "need": 1, "defense": ["K3"]}, "seconds": 42.67, "token_limit": 1000}, "V5": {"proposal": ["K3", "M5"], "move": ["K3", "M5"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：右上斜線（L4、N6、O7、P8）\n對手（黑棋）的威脅：右上斜線（D8、E9、F10、G11）\n理由：對手雖然也有威脅，但輪到我方，可以先獲勝。我方在右上斜線上已有四子（L4、N6、O7、P8），補上 K3、M5 連成六子獲勝。\n落子：K3 M5", "solved": true, "picture": {"winner": "white", "line": ["K3", "L4", "M5", "N6", "O7", "P8"], "threats": [], "lines": 0, "need": 0, "defense": null}}, "V5-assisted": {"proposal": ["K3", "M5"], "move": ["K3", "M5"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：右上斜線（L4、N6、O7、P8）\n對手（黑棋）的威脅：右上斜線（D8、E9、F10、G11）\n理由：對手雖然也有威脅，但輪到我方，可以先獲勝。我方在右上斜線上已有四子（L4、N6、O7、P8），補上 K3、M5 連成六子獲勝。\n落子：K3 M5", "solved": true, "picture": {"winner": "white", "line": ["K3", "L4", "M5", "N6", "O7", "P8"], "threats": [], "lines": 0, "need": 0, "defense": null}}}, "totals": {"A": 194, "V5": 382, "V5-assisted": 500, "count": 500}}, "t404": {"id": "t404", "recorded": true, "seconds": 7.35, "generate_seconds": null, "results": {"A": {"proposal": ["K7", "N13"], "move": ["K7", "N13"], "override": null, "reason": null, "decode_adjusted": true, "forced_line": true, "model_text": "**局勢分析：**\n\n1.  **檢查對手（黑棋 X）的威脅：**\n    *   黑棋目前沒有形成「五連」或「活四」的立即勝利威脅。\n    *   黑棋在 K5, K6 有兩子，L7 有一子。如果黑棋下 K7 和 K8，會形成 K5-K6-K7-K8 的四連，但兩端 K4 和 K9 都是空的，這將構成「活四」，下一手必勝。\n    *   目前 K4 和 K9 都是空點。黑棋尚未下出 K7 或 K8。\n    *   黑棋在 D4, D13 等處較為分散。\n    *   黑棋在 J9, K5, K6, L7 區域有潛在發展，但尚未形成直接殺招。\n\n2.  **檢查己方（白棋 O）的機會：**\n    *   白棋在 N11, N12, N15 有直線三子（N11-N12-...-N15，中間 N13, N14 是空的）。這不是連成六子，因為中間有間隔。規則要求「連成 6 子」，通常指連續無間隔。題目提示「同色三子以上共線（含間隔或被擋住的線）」是為了讓我知道這些是潛在的線，但勝利條件是「連成 6 子」。\n    *   白棋在 I11, N11, O11 有橫線三子（I11-...-N11-O11，中間 J11, K11, L11, M11 是空的）。\n    *   白棋在 J10, I11, G13 有左上斜線三子（G13-H12-I11-J10，中間 H12 是空的）。\n    *   目前白棋沒有直接的「活四」或「活三」能立即威脅勝利，因為間隔太多。\n\n3.  **策略選擇：**\n    *   由於黑棋沒有立即的「活四」或「五連」威脅（黑棋 K5-K6 是兩連，K7, K8 空，K4, K9 空，黑棋若下 K7, K8 則成活四，但那是黑棋的下一步），我應該優先發展自己的棋形，或者阻擋黑棋的潛在發展。\n    *   黑棋在 K5, K6 的垂直方向比較強。如果黑棋下 K7, K8，將形成 K5-K6-K7-K8 的活四（因為 K4, K9 空）。\n    *   為了防止黑棋形成活四，我應該佔據 K7 或 K8 中的一個，或者佔據 K4 或 K9 中的一個來封鎖。\n    *   佔據 **K7** 是一個好選擇。如果白棋下 K7，黑棋 K5-K6-K7 被擋住（K7 是白棋），黑棋無法在 K8 形成活四（因為 K7 被佔，K5-K6 只有兩子，且 K7 是異色，所以 K5-K6 無法延伸成四連）。\n    *   同時，我可以利用第二子來發展自己的棋形。\n    *   白棋在 N11, N12 有兩子。如果下 **N13**，則形成 N11-N12-N13 的三連。N10 和 N14 是空的。這將形成「活三」。如果黑棋不擋，白棋下一手可以下 N10 或 N14 形成活四。\n    *   或者，白棋在 I11, N11, O11 有橫線。如果下 **M11**，則形成 I11-...-M11-N11-O11。中間 J11, K11, L11 空。這只是增加一個子，沒有形成連續三子。\n    *   比較之下，**N13** 能形成連續的活三（N11-N12-N13），威脅更大。\n    *   所以，第一子下 **K7** 以\n落子：K7 N13", "solved": false, "picture": {"winner": null, "line": [], "threats": [{"cells": ["N10", "N11", "N12", "N13", "N14", "N15"], "gaps": ["N10", "N14"]}, {"cells": ["N11", "N12", "N13", "N14", "N15", "N16"], "gaps": ["N14", "N16"]}], "lines": 1, "need": 1, "defense": ["N14"]}, "seconds": 42.05, "token_limit": 1000}, "V5": {"proposal": ["N13", "N14"], "move": ["N13", "N14"], "override": null, "reason": null, "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 N13、N14 之後，我方同時有兩條威脅：直線（N11、N12、N13、N14、N15）、橫線（I11、N11、O11）。對手 2 子無法全部擋住，下一回合我方必勝。\n落子：N13 N14", "solved": false, "picture": {"winner": null, "line": [], "threats": [{"cells": ["N9", "N10", "N11", "N12", "N13", "N14"], "gaps": ["N10", "N9"]}, {"cells": ["N10", "N11", "N12", "N13", "N14", "N15"], "gaps": ["N10"]}, {"cells": ["N11", "N12", "N13", "N14", "N15", "N16"], "gaps": ["N16"]}, {"cells": ["N12", "N13", "N14", "N15", "N16", "N17"], "gaps": ["N16", "N17"]}], "lines": 1, "need": 2, "defense": ["N10", "N16"]}}, "V5-assisted": {"proposal": ["N13", "N14"], "move": ["H12", "N13"], "override": "force", "reason": "製造對手兩子擋不完的威脅，下一手必勝。", "decode_adjusted": false, "forced_line": false, "model_text": "我方（白棋）的威脅：無\n對手（黑棋）的威脅：無\n理由：下 N13、N14 之後，我方同時有兩條威脅：直線（N11、N12、N13、N14、N15）、橫線（I11、N11、O11）。對手 2 子無法全部擋住，下一回合我方必勝。\n落子：N13 N14", "solved": true, "picture": {"winner": null, "line": [], "threats": [{"cells": ["L8", "K9", "J10", "I11", "H12", "G13"], "gaps": ["K9", "L8"]}, {"cells": ["K9", "J10", "I11", "H12", "G13", "F14"], "gaps": ["F14", "K9"]}, {"cells": ["J10", "I11", "H12", "G13", "F14", "E15"], "gaps": ["E15", "F14"]}, {"cells": ["N10", "N11", "N12", "N13", "N14", "N15"], "gaps": ["N10", "N14"]}, {"cells": ["N11", "N12", "N13", "N14", "N15", "N16"], "gaps": ["N14", "N16"]}], "lines": 2, "need": 3, "defense": null}}}, "totals": {"A": 194, "V5": 382, "V5-assisted": 500, "count": 500}}}};</script>
 <script>
 "use strict";
 // 三個畫面（挑戰、解題、重播）各有自己的棋盤與狀態，互不影響。
@@ -387,7 +408,9 @@ const CELL = /^[A-S](1[0-9]|[1-9])$/;
 const SIDE_TEXT = { black: "黑棋", white: "白棋" };
 const MODE_TEXT = { V5: "單獨上場", "V5-assisted": "＋ 軍師" };
 // 簡報與報告使用的正式名稱，放在「技術細節」裡對照
+const BASE = "A"; // 微調前的模型。答案是事先錄好的，只在「考考 V5」出現
 const MODE_NOTE = {
+  A: "微調前：原本的 Qwen3.8-27B，題目、提示詞與合法座標限制都和 V5 相同。回答上限是 1,000 token，V5 是 300。",
   V5: "V5 自選模式：模型自己選點，程式只排除不合法的座標。",
   "V5-assisted": "V5 輔助模式：模型先提案，搜尋程式（畫面上的軍師）檢查後保留或改下。",
 };
@@ -571,11 +594,12 @@ const EYES = {
 };
 const HEADS = {
   v5: (e, mood) => `<path d="M24 9V4" stroke="#ff9068" stroke-width="3"/><circle cx="24" cy="4" r="3" fill="#ffd061"/><rect x="1" y="20" width="5" height="11" rx="2.500" fill="#d9683f"/><rect x="42" y="20" width="5" height="11" rx="2.500" fill="#d9683f"/><rect x="4" y="9" width="40" height="34" rx="12" fill="#ff9068"/><rect x="9" y="15" width="30" height="21" rx="9" fill="${mood === "cool" ? "#ff9068" : "#2b1710"}"/>${e}`,
+  base: (e) => `<path d="M24 9V4" stroke="#8f877c" stroke-width="3"/><circle cx="24" cy="4" r="3" fill="#6f685f"/><rect x="1" y="20" width="5" height="11" rx="2.500" fill="#6f685f"/><rect x="42" y="20" width="5" height="11" rx="2.500" fill="#6f685f"/><rect x="4" y="9" width="40" height="34" rx="12" fill="#a79f93"/><rect x="9" y="15" width="30" height="21" rx="9" fill="#24211e"/>${e}`,
   aide: (e) => `<rect x="5" y="10" width="38" height="33" rx="14" fill="#82baff"/><path d="M8 17L11 3h26l3 14z" fill="#234a7c"/><path d="M18 3v13M30 3v13" stroke="#82baff" stroke-width="1.600"/><rect x="4" y="14" width="40" height="5" rx="2.500" fill="#ffd061"/>${e}<path d="M12.500 25a5.500 5.500 0 1 0 11 0 5.500 5.500 0 1 0-11 0M24.500 25a5.500 5.500 0 1 0 11 0 5.500 5.500 0 1 0-11 0" fill="none" stroke="#234a7c" stroke-width="1.800"/><path d="M20 34q4 3 8 0" fill="none" stroke="#234a7c" stroke-width="2.400" stroke-linecap="round"/><path d="M21 42h6l-3 6z" fill="#234a7c"/>`,
   you: (e, mood) => `<rect x="2" y="2" width="44" height="44" rx="14" fill="#86cf5f"/><rect x="8" y="9" width="32" height="32" rx="15" fill="#fff3d9"/><path d="M8 24Q7 6 24 6t16 18Q38 15 29 14 20 19 8 24z" fill="#33521f"/>${e}${mood === "idle" ? '<path d="M20 32.500q4 3 8 0" fill="none" stroke="#1c3510" stroke-width="2.200" stroke-linecap="round"/>' : ""}`,
   bot: (e) => `<rect x="4" y="8" width="40" height="34" rx="6" fill="#ffd061"/><path d="M12 42v4M36 42v4" stroke="#a87b16" stroke-width="4"/>${e}`,
 };
-const INK = { v5: "#fff", aide: "#12294a", you: "#1c3510", bot: "#4a3500" };
+const INK = { v5: "#fff", base: "#e4ddd2", aide: "#12294a", you: "#1c3510", bot: "#4a3500" };
 function face(kind, mood = "idle") {
   const s = svg("svg", { viewBox: "0 0 48 48", class: `face${mood === "thinking" ? " thinking" : ""}`, "aria-hidden": "true" });
   s.innerHTML = HEADS[kind]((EYES[mood] || EYES.idle)(INK[kind]), mood);
@@ -628,6 +652,36 @@ function decision(info, mode, meta) {
   d.addEventListener("toggle", () => { textOpen = d.open; });
   box.append(d);
   return box;
+}
+// 微調前的模型保存的答案。它常常寫到上限還沒選好，所以引用最後幾句，看得出停在哪裡
+function beforeTuning(info) {
+  const box = document.createDocumentFragment(), text = info.model_text.split("\n落子：")[0];
+  const lines = text.split("\n").map((x) => x.replace(/^[\s*]+/, "").replace(/\*\*/g, "")).filter(Boolean);
+  let tail = lines.pop() || "";
+  while (lines.length && tail.length < 45) tail = `${lines.pop()} ${tail}`;
+  box.append(bubble("base", "微調前（原本的模型）", h("div", "", "我下 ", ...chips(info.move)), h("p", "quote", info.forced_line ? `……${tail}……` : tail)),
+    info.forced_line ? h("p", "meta", `寫到長度上限（${info.token_limit.toLocaleString("en-US")} token）還沒選好，程式請它立刻作答。用了 ${info.seconds.toFixed(1)} 秒。`)
+      : h("p", "meta", `用了 ${info.seconds.toFixed(1)} 秒。`));
+  const d = h("details", "", h("summary", "", "技術細節"), h("p", "meta", MODE_NOTE[BASE]), h("p", "model-text", info.model_text));
+  d.open = textOpen;
+  d.addEventListener("toggle", () => { textOpen = d.open; });
+  box.append(d);
+  return box;
+}
+// V5 作答時，把它正在寫的原文直接顯示出來。寫完後換成整理過的說明
+function showWriting(card, wait) {
+  if (card.dataset.key !== wait.id) {
+    card.dataset.key = wait.id;
+    card.replaceChildren(h("div", "msg v5", face("v5", "thinking"), h("div", "say", h("span", "name", "V5（AI）正在作答"), h("div", "live"))));
+    card.classList.remove("old");
+  }
+  const lines = wait.text.split("\n").filter(Boolean).map((line) => {
+    const [, label, rest] = /^([^：]{1,12}：)?(.*)$/.exec(line);
+    return h("p", label === "落子：" ? "move" : "", label ? h("b", "", label) : null, rest);
+  });
+  if (lines.length) lines[lines.length - 1].append(h("i", "caret"));
+  card.querySelector(".live").replaceChildren(...lines);
+  card.scrollTop = card.scrollHeight;
 }
 
 // ───── 慶祝效果 ─────
@@ -711,7 +765,8 @@ async function api(path, body, signal) {
 }
 // 送出一次需要模型計算的請求。owner 是發出請求的狀態，同時只能等一個回應。
 // check 確認回應屬於目前的局面；重新開始、停止等待之後才到的回應都會被丟掉。
-async function ask(owner, path, body, check, apply, redraw) {
+// typed 在 V5 多寫了一段文字時呼叫，只更新說明卡，不重畫棋盤。
+async function ask(owner, path, body, check, apply, redraw, typed) {
   const wait = { id: uid(), start: Date.now(), control: new AbortController(), queued: false };
   const live = () => owner.wait === wait;
   owner.wait = wait;
@@ -721,6 +776,7 @@ async function ask(owner, path, body, check, apply, redraw) {
     redraw();
   }, 1000);
   redraw();
+  follow(wait, live, typed);
   try {
     for (;;) {
       try {
@@ -749,6 +805,20 @@ async function ask(owner, path, body, check, apply, redraw) {
   }
   redraw();
 }
+// 每 0.1 秒問一次 V5 寫到哪裡。這裡失敗也不影響棋局，落子仍以正式的回應為準
+async function follow(wait, live, typed) {
+  while (live()) {
+    await new Promise((r) => setTimeout(r, 100));
+    if (!live()) return;
+    try {
+      const { text } = await api("/api/writing", { request_id: wait.id }, wait.control.signal);
+      if (live() && text && text !== wait.text) {
+        wait.text = text;
+        typed(wait);
+      }
+    } catch { /* 下一次再問 */ }
+  }
+}
 function endWait(owner) {
   if (owner.wait) clearInterval(owner.wait.timer);
   owner.wait = null;
@@ -766,7 +836,7 @@ function waiting(owner, redraw) {
   const dots = h("span", "dots", h("i"), h("i"), h("i"));
   const out = [owner.wait.queued ? "等 V5 準備好" : "V5 思考中", dots, clock,
     button("停止等待", () => { stopWait(owner, "已停止等待。棋局沒有改變。"); redraw(); }),
-    h("small", "", s >= SLOW ? "仍在計算。可以繼續等，或先看「精彩棋局」。" : "V5 正在看棋盤，通常 6 秒左右就會下")];
+    h("small", "", s >= SLOW ? "仍在計算。可以繼續等，或先看「精彩棋局」。" : owner.wait.text ? "V5 正在邊想邊寫，寫完就作答" : "V5 正在看棋盤，通常 6 秒左右就會下")];
   return out;
 }
 function showError(box, message, ...actions) {
@@ -832,7 +902,7 @@ function modelTurn() {
       game.line = d.line;
       game.fresh = Boolean(d.winner); // 剛分出勝負才播放慶祝效果
       save();
-    }, renderPlay);
+    }, renderPlay, (wait) => { if (G === game) showWriting($("game-card"), wait); });
 }
 // 下子。整批檢查通過才放上棋盤，錯誤時回傳原因且局面不變
 function place(cells) {
@@ -1008,7 +1078,8 @@ function renderPlay() {
   // 說明卡：回看時顯示那一手，否則顯示 V5 最近一手
   const shown = G.review === null ? G.turns.findLastIndex((t) => t.by === "v5") : at - 1, t = G.turns[shown];
   const card = $("game-card"), key = `${G.id}/${shown}/${G.turns.length > shown}`;
-  if (card.dataset.key !== key) {
+  if (G.wait && G.wait.text) showWriting(card, G.wait);
+  else if (card.dataset.key !== key) {
     card.dataset.key = key;
     if (!t) card.replaceChildren(h("ol", "steps", h("li", "", h("i", "", "1"), h("span", "", h("b", "", "輪流下棋"), "，黑棋第一手 1 顆，之後每次 2 顆")),
       h("li", "", h("i", "", "2"), h("span", "", h("b", "", "先連成 6 顆就贏"), "，橫、直、斜都可以")), h("li", "", h("i", "", "3"), h("span", "", "V5 下完，會在這裡", h("b", "", "說明它的想法")))));
@@ -1021,7 +1092,7 @@ function renderPlay() {
     card.scrollTop = 0;
   }
 
-  card.classList.toggle("old", Boolean(G.wait)); // V5 還在想，先把上一手的說明變淡
+  card.classList.toggle("old", Boolean(G.wait && !G.wait.text)); // V5 還在想，先把上一手的說明變淡
 
   const list = $("history"), stamp = `${G.id}/${G.turns.length}/${G.review}`;
   if (list.dataset.key !== stamp) {
@@ -1093,6 +1164,7 @@ async function restore() {
 // 每一題各自保存題目、觀眾選的兩點與結果。切換模式只重畫，不會再計算
 const P = { id: "t304", items: {} };
 const PUZZLE_TEXT = { t304: "第 1 題：一步獲勝", t404: "第 2 題：讓對手擋不完" };
+const DUEL = { A: "微調前", V5: "微調後 V5", "V5-assisted": "V5 ＋ 軍師" };
 const PUZZLE_ASK = { t304: ["白棋下 2 顆，怎麼直接獲勝？", "win"], t404: ["白棋下 2 顆，怎麼讓黑棋擋不完？", "force"] };
 const Q = () => P.items[P.id];
 async function openPuzzle(id) {
@@ -1108,7 +1180,8 @@ function compareNow() {
   const q = Q(), id = P.id;
   if (!q || q.wait) return;
   q.result = null;
-  ask(q, "/api/compare", { id }, (d) => d.id === id && !d.recorded, (d) => setResult(q, d), renderPuzzle);
+  ask(q, "/api/compare", { id }, (d) => d.id === id && !d.recorded, (d) => setResult(q, d), renderPuzzle,
+    (wait) => { if (Q() === q) showWriting($("puzzle-card"), wait); });
 }
 async function showRecorded() {
   const q = Q(), id = P.id;
@@ -1136,7 +1209,7 @@ function renderPuzzle() {
   $("recorded").disabled = !q;
   $("recorded").classList.toggle("primary", Boolean(SAVED));
   $("hide-answer").hidden = !q || !q.result;
-  $("mode-tabs").hidden = !q || !q.result;
+  $("mode-tabs").hidden = $("totals").hidden = !q || !q.result;
   showError($("puzzle-error"), q ? q.failed : "題目還沒載入。", ...(q ? [] : [button("再試一次", () => openPuzzle(P.id))]));
   if (!q || !q.data) { puzzleBoard.draw({ black: [], white: [], locked: true }); return; }
 
@@ -1146,31 +1219,42 @@ function renderPuzzle() {
   if (!q.result) {
     puzzleBoard.draw({ ...add(start, side, q.picks), pending: q.picks, locked: Boolean(q.wait) });
     setStatus($("puzzle-status"), q.wait ? waiting(q, renderPuzzle) : [asking, h("small", "", q.picks.length ? `你們選了 ${q.picks.join("、")}` : "你們先猜，在棋盤上點 2 個位置")]);
+    if (q.wait && q.wait.text) return showWriting(card, q.wait);
+    delete card.dataset.key;
     const step = (n, title, text) => h("li", "", h("i", "", n), h("span", "", h("b", "", title), text));
-    card.replaceChildren(h("ol", "steps", step("1", "大家先猜", "：點棋盤上的 2 個交叉點"), step("2", SAVED ? "看 V5 的答案" : "換 V5 作答", SAVED ? "：這裡是之前的作答紀錄" : "：它看不到你們的答案"), step("3", "比一比", "：有沒有軍師，差在哪裡？")));
+    card.replaceChildren(h("ol", "steps", step("1", "大家先猜", "：點棋盤上的 2 個交叉點"), step("2", SAVED ? "看 V5 的答案" : "換 V5 作答", SAVED ? "：這裡是之前的作答紀錄" : "：它看不到你們的答案"), step("3", "比一比", "：微調前、微調後，差在哪裡？")));
     return;
   }
   const r = q.result, one = r.results[q.mode], pic = one.picture, after = add(start, side, one.move);
   puzzleBoard.draw({ ...(q.defend && pic.defense ? add(after, other(side), pic.defense) : after), locked: true, last: one.move, line: pic.line, threats: pic.threats.map((t) => t.cells), defense: q.defend ? pic.defense : [], ...shiftMarks(one) });
-  setStatus($("puzzle-status"), [asking, h("small", "", r.recorded ? "這是之前的作答紀錄，不是現場計算" : `V5 現場作答，用了 ${r.seconds} 秒`)]);
+  delete card.dataset.key;
+  setStatus($("puzzle-status"), [asking, q.mode === BASE ? h("small", "record", "微調前的答案是事先錄好的，不是現場計算") : h("small", "", r.recorded ? "這是之前的作答紀錄，不是現場計算" : `V5 現場作答，用了 ${r.seconds} 秒`)]);
   $("mode-tabs").replaceChildren(...Object.keys(r.results).map((mode) => {
     const x = r.results[mode], b = button("", () => { q.mode = mode; q.defend = false; renderPuzzle(); });
-    b.append(h("span", "faces", face("v5"), mode === "V5" ? null : face("aide")), h("span", "", h("b", "", mode === "V5" ? "V5 單獨作答" : "V5 ＋ 軍師"), h("span", x.solved ? "good" : "wrong", x.solved ? "✓ 答對了" : "✗ 沒答對")));
+    b.append(h("span", "faces", face(mode === BASE ? "base" : "v5"), mode === "V5-assisted" ? face("aide") : null), h("span", "", h("b", "", DUEL[mode]), h("span", x.solved ? "good" : "wrong", x.solved ? "✓ 答對了" : "✗ 沒答對")));
     b.dataset.key = mode;
     return b;
   }));
   press($("mode-tabs"), q.mode);
+  if (!$("totals").children.length) $("totals").append(h("p", "", `同樣 ${r.totals.count} 題，各答對幾題`),
+    ...Object.keys(DUEL).map((mode, i) => {
+      const bar = h("i", mode === BASE ? "base" : mode === "V5" ? "v5" : "aide");
+      bar.style.width = `${(r.totals[mode] / r.totals.count) * 100}%`;
+      bar.style.setProperty("--i", i);
+      return h("div", "", h("span", "", DUEL[mode]), h("span", "track", bar), h("b", "", String(r.totals[mode])));
+    }), h("p", "meta", "前兩條是微調的效果，第三條多了搜尋程式幫忙"));
   const act = describe(start, side, one.move, foe);
+  const missed = act.kind === "oops"; // 已經錯過獲勝或漏擋，再看對手怎麼擋沒有意義
   if (pic.winner) act.sub = `${me}直接連成 6 顆。`;
   else if (pic.need > 2) act.sub = `${me}有 ${pic.lines} 條線快連成了。${foe}要 ${pic.need} 顆才擋得完，但一次只能下 2 顆。`;
-  else if (pic.defense) act.sub = `可惜，${foe}下 ${pic.defense.join("、")} 就全部擋住了。`;
+  else if (pic.defense && !missed) act.sub = `可惜，${foe}下 ${pic.defense.join("、")} 就全部擋住了。`;
   card.replaceChildren(actLine(act));
-  if (pic.defense) card.append(button(q.defend ? "收起防守" : `看${foe}怎麼擋`, () => { q.defend = !q.defend; renderPuzzle(); }));
+  if (pic.defense && !missed) card.append(button(q.defend ? "收起防守" : `看${foe}怎麼擋`, () => { q.defend = !q.defend; renderPuzzle(); }));
   if (q.picks.length === 2) {
     const right = describe(start, side, q.picks, foe).kind === goal;
     card.append(h("p", right ? "good" : "", right ? "✓ 你們也答對了！" : "你們的答案沒有達成目標：", ...(right ? [" "] : []), ...chips(q.picks)));
   }
-  card.append(decision(one, q.mode, r.recorded ? `紀錄用時 ${r.seconds} 秒` : `現場計算 ${r.seconds} 秒，兩種模式共用同一次生成`));
+  card.append(q.mode === BASE ? beforeTuning(one) : decision(one, q.mode, r.recorded ? `紀錄用時 ${r.seconds} 秒` : `現場計算 ${r.seconds} 秒，兩種模式共用同一次生成`));
 }
 
 // ───── 棋譜重播 ─────

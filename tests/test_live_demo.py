@@ -203,6 +203,20 @@ class PuzzleTest(unittest.TestCase):
             self.assertTrue(out["results"]["V5-assisted"]["solved"])
             self.assertFalse(out["recorded"])
 
+    def test_before_tuning_is_a_labelled_record(self):
+        demo = Demo(Predictor("K3 M5"))
+        for out in (demo.compare("t304"), demo.recorded("t304")):
+            self.assertEqual(list(out["results"]), ["A", "V5", "V5-assisted"])
+            before = out["results"]["A"]
+            self.assertEqual((before["move"], before["solved"]), (["C7", "H12"], False))
+            self.assertEqual((before["seconds"], before["token_limit"]), (42.67, 1000))
+            self.assertTrue(before["forced_line"])
+            self.assertIsNone(before["override"], "微調前的答案不能由程式改下")
+            totals = {"A": 194, "V5": 382, "V5-assisted": 500, "count": 500}
+            self.assertEqual(out["totals"], totals)
+        self.assertFalse(demo.recorded("t404")["results"]["A"]["solved"])
+        self.assertEqual(demo.predict.calls, 1, "微調前的答案不應該呼叫模型")
+
     def test_puzzle_hides_answers(self):
         demo = Demo(Predictor("A1"))
         for key in live_demo.PUZZLES:
@@ -274,6 +288,30 @@ class ServerTest(unittest.TestCase):
         self.assertEqual({json.loads(b)["request_id"] for _, b in out}, {0, 1, 2, 3})
         self.call("/api/play", body)  # 停止等待後重試，沿用已算完的結果
         self.assertEqual(self.predict.calls, 1)
+
+    def test_writing_goes_only_to_the_request_being_answered(self):
+        def slow(prompt, board, need):
+            self.worker.write("理由：寫到一半")
+            time.sleep(0.4)
+            return {"output": "理由：測試。\n落子：Q17 Q18", "changes": [], "forced_line": None}
+
+        def writing(key):
+            code, body = self.call("/api/writing", {"request_id": key})
+            self.assertEqual(code, 200)
+            return json.loads(body)["text"]
+
+        self.demo.predict = slow
+        self.worker.write("暖機時沒有題目，不應該出錯")
+        self.assertIsNone(writing("r"))
+        body = request(turns("J10"))
+        t = threading.Thread(target=lambda: self.call("/api/play", body))
+        t.start()
+        time.sleep(0.15)
+        self.assertEqual(writing("r"), "理由：寫到一半")
+        self.assertIsNone(writing("other"))
+        t.join()
+        self.assertIsNone(writing("r"), "算完之後不應該再送出舊的文字")
+        self.assertEqual(self.call("/api/writing", {"request_id": ["r"]})[0], 400)
 
     def test_error_then_retry(self):
         self.predict.moves = ["J10 K10", "Q17 Q18"]  # 第一次回答下在已有棋子的點

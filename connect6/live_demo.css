@@ -154,6 +154,10 @@ legend { color: var(--muted); font-size: 0.92rem; font-weight: 600; padding: 0 0
 .say { position: relative; flex: 1; min-width: 0; background: var(--raised); border-radius: 4px 14px 14px 14px; padding: 8px 14px; font-size: 1.05rem; line-height: 1.45; }
 .msg.aide .say { background: #22344b; }
 .say > .name { font-size: 0.82rem; font-weight: 700; color: var(--v5); display: block; } .msg.aide .name { color: var(--aide); }
+.msg.base .name { color: #c9c1b5; }
+.live p { overflow-wrap: anywhere; } .live p + p { margin-top: 5px; } .live b { color: var(--muted); font-weight: 600; } .live .move, .live .move b { color: var(--gold); font-weight: 700; }
+.caret { display: inline-block; width: 0.5em; height: 1.05em; margin-left: 3px; vertical-align: -0.15em; border-radius: 2px; background: var(--v5); animation: caret 900ms steps(2, jump-none) infinite; }
+@keyframes caret { from { opacity: 1; } to { opacity: 0.2; } }
 .say .quote { color: #ded7cb; font-size: 0.98rem; margin-top: 3px; overflow-wrap: anywhere; }
 .chip { display: inline-block; font-weight: 700; padding: 0 9px; margin: 2px 2px; border-radius: 7px; background: #f6f2ea; color: #1b1917; font-variant-numeric: tabular-nums; line-height: 1.5; }
 .chip.out { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 2px #77706a; text-decoration: line-through; }
@@ -172,8 +176,24 @@ details summary { cursor: pointer; font-size: 0.88rem; color: var(--muted); padd
 .steps li { display: flex; gap: 12px; align-items: center; color: var(--muted); }
 .steps i { flex: none; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-weight: 700; background: var(--raised); color: var(--ink); }
 .steps b { color: var(--ink); }
-.duel button { display: flex; align-items: center; gap: 10px; text-align: left; padding: 8px 12px; }
-.duel .faces { width: auto; } .duel .face { width: 2.3rem; height: 2.3rem; } .duel b { display: block; font-size: 1.02rem; }
+.duel button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 8px 6px; }
+.duel .faces { width: auto; } .duel .face { width: 2.3rem; height: 2.3rem; } .duel b { display: block; font-size: 1.02rem; white-space: nowrap; }
+
+/* 500 題的成績。顏色跟著角色：灰＝微調前，橘紅＝V5，藍＝加上軍師 */
+#totals { display: grid; gap: 6px; padding: 10px 14px 12px; border-radius: var(--radius); background: var(--surface); }
+#totals > p:first-child { font-weight: 700; }
+#totals div { display: grid; grid-template-columns: 6.2rem 1fr 2.6rem; gap: 10px; align-items: center; font-size: 0.98rem; white-space: nowrap; }
+#totals .track { height: 0.8rem; border-radius: 4px; background: var(--rail); }
+#totals i { display: block; height: 100%; border-radius: 0 4px 4px 0; transform-origin: left; animation: grow 700ms var(--ease-out) both; animation-delay: calc(var(--i) * 140ms); }
+#totals i.base { background: #a79f93; } #totals i.v5 { background: var(--v5); } #totals i.aide { background: var(--aide); }
+#totals b { text-align: right; font-size: 1.2rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+@media (max-height: 899px) and (min-width: 1001px) { /* 720p 投影機：省下的高度留給 V5 與軍師的對話 */
+  .duel .faces { display: none; } .duel button { padding: 5px 6px; gap: 0; }
+  #totals { gap: 2px; padding: 8px 14px; } #totals > p, #totals div { font-size: 0.9rem; line-height: 1.35; } #totals b { font-size: 1.05rem; }
+  #puzzle { gap: 8px; } #puzzle .status { min-height: 0; } #puzzle .act svg { width: 2rem; height: 2rem; padding: 0.4rem; } #puzzle .card > * + * { margin-top: 7px; }
+  #puzzle .say { padding: 5px 12px; font-size: 0.95rem; } #puzzle .say .quote { font-size: 0.93rem; } #puzzle .say > .name { float: left; margin: 0.2rem 8px 0 0; } #puzzle .msg.v5 .quote { -webkit-line-clamp: 2; }
+}
+@keyframes grow { from { transform: scaleX(0); } }
 
 /* 棋譜：左欄黑棋、右欄白棋 */
 .history { list-style: none; margin: 0; padding: 0; flex: 0 0 auto; max-height: 4.1rem; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 2px 6px; font-variant-numeric: tabular-nums; scrollbar-color: var(--border) transparent; }
@@ -236,7 +256,7 @@ dialog .big { width: 100%; }
   #caption { font-size: 1rem; padding: 6px 14px; }
   dialog li { grid-template-columns: 6.5rem 1fr; } .demo .stone { width: 0.85rem; height: 0.85rem; }
 }
-@media (max-width: 460px) { .sides { grid-template-columns: 1fr; } .duel { flex-direction: column; } .race { font-size: 0.82rem; } .pips i { width: 0.7rem; height: 0.7rem; } }
+@media (max-width: 460px) { .sides { grid-template-columns: 1fr; } .race { font-size: 0.82rem; } .pips i { width: 0.7rem; height: 0.7rem; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before { animation: none !important; transition: none !important; }
   button:active:not(:disabled) { transform: none; }

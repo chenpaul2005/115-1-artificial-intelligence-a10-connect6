@@ -19,6 +19,10 @@ from .eval_v44 import key as prompt_key
 from .rules import BLACK, COLS, WHITE, Board, check_legal
 
 RESULTS = Path("results/connect6/v5")
+# 未微調模型的公平對照（見 eval_base_fair.py）。A 是只限制合法座標、不由程式改下的模式
+BASE_RESULTS = Path("results/connect6/base_fair")
+BASE, BASE_TOKENS = "A", 1000
+TESTS = ("test_v1.jsonl", "test_v2.jsonl")
 OUTPUT = Path("A10_Replay.html")
 OPPONENT = {"heuristic": "規則程式", "search": "搜尋程式"}
 # 選用的棋譜（模式、對手、編號）與講解重點。手數從 1 開始。
@@ -113,9 +117,23 @@ def load():
         key = (game["mode"], game["opp"], game["game"])
         if key in GAMES:
             found[key] = rebuild(game, GAMES[key])
-    answers = {d["id"]: d for d in read(RESULTS / "test_v2.jsonl") if d.get("id") in PUZZLES}
-    assert set(found) == set(GAMES) and set(answers) == set(PUZZLES)
-    return {"games": [found[key] for key in GAMES], "answers": answers}
+    # 第一列是評測設定，沒有 id
+    v5, base = (
+        {d["id"]: d for test in TESTS for d in read(folder / test) if "id" in d}
+        for folder in (RESULTS, BASE_RESULTS)
+    )
+    assert set(found) == set(GAMES) and set(PUZZLES) <= set(v5)
+    assert set(v5) == set(base) and len(v5) == 500  # 兩邊必須是同一批題目
+    totals = {
+        mode: sum(d[mode]["solved"] for d in rows.values())
+        for mode, rows in ((BASE, base), ("V5", v5), ("V5-assisted", v5))
+    }
+    return {
+        "games": [found[key] for key in GAMES],
+        "answers": {key: v5[key] for key in PUZZLES},
+        "before": {key: base[key] for key in PUZZLES},
+        "totals": totals | {"count": len(v5)},
+    }
 
 
 def build():
